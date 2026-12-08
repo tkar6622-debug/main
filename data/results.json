@@ -271,6 +271,315 @@
    },
    "ai": true,
    "created_at": "2026-12-08T18:31:05.609Z"
+  },
+  "a550d706-df31-415a-b396-4218eb5858a0": {
+   "id": "a550d706-df31-415a-b396-4218eb5858a0",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "4ece3e6d-806c-4403-9502-8b1fa83a218f",
+   "mode": "detailed",
+   "score": 58,
+   "report": {
+    "score": 58,
+    "mode": "general",
+    "categories": {
+     "parsing": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Readable text can be extracted",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "No garbled or unsupported characters",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Lines are a sensible length (no broken or merged text)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Resume is real text, not a scanned image",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Length is 1 to 3 pages",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "structure": {
+      "score": 0,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Has an Experience or Projects section",
+        "passed": false,
+        "points": 0,
+        "max": 6
+       },
+       {
+        "check": "Has an Education section",
+        "passed": false,
+        "points": 0,
+        "max": 4
+       },
+       {
+        "check": "Has a Skills section",
+        "passed": false,
+        "points": 0,
+        "max": 5
+       },
+       {
+        "check": "Has a Summary section",
+        "passed": false,
+        "points": 0,
+        "max": 3
+       },
+       {
+        "check": "Uses clearly labelled section headings (4 or more)",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       }
+      ]
+     },
+     "completeness": {
+      "score": 11,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Email address present",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Phone number present",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Professional link (LinkedIn, GitHub or portfolio)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Dates are given for roles or education",
+        "passed": false,
+        "points": 0,
+        "max": 4
+       },
+       {
+        "check": "Summary is substantial (20+ words)",
+        "passed": false,
+        "points": 0,
+        "max": 3
+       },
+       {
+        "check": "Has projects, certifications or achievements",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Enough content overall (250+ words)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "clarity": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+       {
+        "check": "Uses bullet points for achievements",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Sentences are concise",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Avoids weak phrases ('responsible for', 'worked on', 'etc.')",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Avoids first-person phrasing",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "No long ALL-CAPS passages",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "keywords": {
+      "score": 12,
+      "max": 25,
+      "checks": [
+       {
+        "check": "Bullets start with strong action verbs",
+        "passed": false,
+        "points": 0,
+        "max": 8
+       },
+       {
+        "check": "Some achievements are quantified with real numbers",
+        "passed": true,
+        "points": 8,
+        "max": 8
+       },
+       {
+        "check": "Skills section lists 8+ distinct skills",
+        "passed": false,
+        "points": 0,
+        "max": 5
+       },
+       {
+        "check": "Enough achievement bullets (8+)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       }
+      ],
+      "label": "Content strength (general, not job-specific)"
+     }
+    },
+    "missing_sections": [
+     "summary",
+     "experience",
+     "education",
+     "skills",
+     "projects",
+     "certifications"
+    ],
+    "formatting_issues": [],
+    "keyword_detail": {},
+    "disclaimer": "This is an estimated compatibility score from RK Resume AI's own rubric. It is not an official score from Naukri, Workday, Greenhouse or any other ATS vendor, and real systems may parse your resume differently.",
+    "rubric_version": "1.0"
+   },
+   "advice": {
+    "strengths": [
+     "Resume includes a professional summary, core skills section, professional experience, live AI projects, education, certifications, and languages",
+     "Experience section includes company names, job titles, dates, project descriptions, technologies, and bullet points describing responsibilities and achievements",
+     "Skills section lists many distinct technical skills across test automation, Agentic AI, LLMs, APIs, cloud, languages, tools, and methodologies",
+     "Education section includes degree, institution, location, percentage, and dates",
+     "Certifications section lists certification names and dates where available"
+    ],
+    "issues": [
+     "Section headings use spaced capital letters (e.g., P R O F E S S I O N A L S U M M A R Y) which may not be parsed clearly by ATS as standard headings",
+     "Summary is substantial but could be tightened for impact",
+     "Some bullet points are long and could be broken into shorter, stronger statements",
+     "Certification 'Claude Architect Certification' is marked as currently preparing, which may be misleading if listed as a certification"
+    ],
+    "keyword_suggestions": [
+     "Playwright",
+     "TypeScript",
+     "Selenium",
+     "Python",
+     "Pytest",
+     "Page Object Model",
+     "BDD",
+     "CrewAI",
+     "RAG",
+     "LLM Integration",
+     "Agentic AI",
+     "Multi-Agent Workflows",
+     "Adobe Experience Manager",
+     "Adobe Target",
+     "Jira",
+     "Xray",
+     "REST APIs",
+     "Azure Blob Storage",
+     "AWS S3",
+     "GitHub"
+    ],
+    "recommendations": [
+     {
+      "area": "Formatting",
+      "severity": "high",
+      "issue": "Section headings are formatted with spaced capital letters (e.g., P R O F E S S I O N A L S U M M A R Y) instead of standard clear headings",
+      "why": "ATS and recruiters rely on clearly labelled section headings to parse and navigate resumes quickly",
+      "how": "Change headings to standard title case without internal spacing, such as Professional Summary, Core Skills, Professional Experience, Live AI Projects, Education, Certifications, Languages",
+      "suggested_wording": "Professional Summary"
+     },
+     {
+      "area": "Summary",
+      "severity": "medium",
+      "issue": "Professional Summary is a dense paragraph and may be hard to scan quickly",
+      "why": "Recruiters often spend only a few seconds on the summary; concise, scannable summaries communicate value faster",
+      "how": "Break the summary into 3-4 short sentences or bullet-style lines highlighting years of experience, core domains, key tools, and notable employers or projects",
+      "suggested_wording": "Senior QA Automation Engineer with 5+ years of experience across web, cloud, embedded, and enterprise platforms. Expertise in Selenium + Python + Pytest and Playwright + TypeScript automation. Python-driven Agentic AI engineer building AI agents, multi-agent workflows, RAG systems, and LLM integrations. Delivered enterprise AI-driven QA solutions for Essilor and HP QAma; currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering."
+     },
+     {
+      "area": "Experience",
+      "severity": "medium",
+      "issue": "Several experience bullets are long and combine multiple actions, making achievements harder to identify",
+      "why": "Bullets that start with strong action verbs and focus on one accomplishment each are easier to read and highlight impact more clearly",
+      "how": "Split long bullets into shorter statements, each beginning with a strong action verb such as Built, Owned, Validated, Engineered, Implemented, Designed, Standardized, Created, Delivered, Executed, Automated, Analyzed",
+      "suggested_wording": "Built and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage."
+     },
+     {
+      "area": "Certifications",
+      "severity": "medium",
+      "issue": "Lists 'Claude Architect Certification — currently preparing' as a certification",
+      "why": "Listing a certification as currently preparing may confuse employers about your certified credentials",
+      "how": "Move in-progress certifications to a separate 'In Progress' line or remove until completed; list only earned certifications under Certifications",
+      "suggested_wording": "Claude Associate Certification"
+     },
+     {
+      "area": "Projects",
+      "severity": "low",
+      "issue": "Live AI Projects section lacks dates and measurable outcomes for each project",
+      "why": "Dates and metrics help recruiters understand recency and scale of project work",
+      "how": "Add project dates and, where available, outcomes such as users served, files processed, or time saved; use template placeholders if data is not available",
+      "suggested_wording": "RK Testing Studio | aitestingstudio.streamlit.app/ | [Month Year] – Present AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting. Tech: Python, Streamlit, Playwright, Appium, NVIDIA Nemotron and other LLMs, prompt engineering, guardrails."
+     },
+     {
+      "area": "Skills",
+      "severity": "low",
+      "issue": "Skills section is comprehensive but presented as one dense block under Core Skills",
+      "why": "Grouping skills into clearly labelled subcategories improves readability and helps ATS match keywords",
+      "how": "Keep subcategory labels (Test Automation, Agentic AI & Orchestration, LLMs & Models, etc.) and ensure each subheading is clearly formatted",
+      "suggested_wording": "Core Skills"
+     },
+     {
+      "area": "Education",
+      "severity": "low",
+      "issue": "Education section lists percentage but no graduation honors or relevant coursework",
+      "why": "Adding relevant coursework or honors can strengthen an early-career education section",
+      "how": "Optionally add relevant coursework or academic achievements if space permits",
+      "suggested_wording": "Bachelor's Degree in Computer Science — Aditanar College of Arts & Science, Virapandianpatnam | 86% | 2017 – 2020"
+     }
+    ]
+   },
+   "ai": true,
+   "created_at": "2026-12-08T18:35:12.405Z"
   }
  },
  "matches": {},
@@ -388,8 +697,12 @@
    "id": "3666cb03-6b03-43e8-a0f1-d39ea1d9cc04",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "ats",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "analysis_id": "a550d706-df31-415a-b396-4218eb5858a0",
+    "score": 58,
+    "ai": true
+   },
    "error": "",
    "created_at": "2026-12-08T18:34:44.200Z"
   }

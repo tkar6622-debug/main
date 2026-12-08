@@ -891,7 +891,54 @@
    "created_at": "2026-12-08T15:59:00.691Z"
   }
  },
- "matches": {},
+ "matches": {
+  "3918bc90-cd6e-465f-a89a-634ad14d95ee": {
+   "id": "3918bc90-cd6e-465f-a89a-634ad14d95ee",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "73ed5e5d-5f04-4950-8fd9-8eaa15d51e0d",
+   "job_title": "Senior Agile Test Engineer",
+   "score": 0,
+   "result": {
+    "requirements": {
+     "title": "Senior Agile Test Engineer",
+     "required_skills": [
+      "Software Engineering"
+     ],
+     "preferred_skills": [],
+     "tools": [],
+     "domain": [],
+     "responsibilities": [
+      "Du arbeitest mit dem Entwicklungsteam zusammen, um ."
+     ],
+     "education": [],
+     "min_experience_years": null
+    },
+    "existing_skills": [],
+    "unverified_skills": [
+     "Software Engineering"
+    ],
+    "missing_required": [
+     "Software Engineering"
+    ],
+    "required_coverage": 0,
+    "insight": {
+     "experience_alignment": "The resume shows 5+ years of QA automation experience, but the software found no evidence of Software Engineering skills. Required years of experience were not specified.",
+     "relevant_projects": [],
+     "gaps": [
+      "Software Engineering"
+     ],
+     "suggestions": [
+      {
+       "what": "Confirm Software Engineering experience",
+       "how": "Ask the user to verify whether they have real Software Engineering experience before including it on the resume."
+      }
+     ]
+    },
+    "note": "Existing skills are supported by your resume. Unverified skills appear in the job description but are not established by your resume and will never be added automatically."
+   },
+   "created_at": "2026-12-08T16:21:01.066Z"
+  }
+ },
  "naukri": {},
  "jds": {},
  "jobs": {
@@ -991,8 +1038,11 @@
    "id": "bc190492-4d4b-4a9a-a4d4-48e7dc2fecdd",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "match",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "match_id": "3918bc90-cd6e-465f-a89a-634ad14d95ee",
+    "score": 0
+   },
    "error": "",
    "created_at": "2026-12-08T16:20:50.723Z"
   }

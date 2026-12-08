@@ -36,6 +36,21 @@
    "free_applies": 5,
    "free_ai": 8,
    "country": ""
+  },
+  "e3cb471d-0ab5-47db-b347-0fa977ecb5b3": {
+   "id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "email": "parthi9944194787@gmail.com",
+   "name": "",
+   "created_at": "2026-12-08T15:58:00.634Z",
+   "tier": 0,
+   "plan": "free",
+   "balance": 0,
+   "expires_at": null,
+   "free_ats": 2,
+   "free_applies": 5,
+   "free_ai": 8,
+   "free_dl": 1,
+   "country": ""
   }
  },
  "admins": [],

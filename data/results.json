@@ -982,9 +982,9 @@
    "id": "2c931100-cdee-407a-92d6-3b5c75d516da",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "improve",
-   "status": "running",
+   "status": "failed",
    "result": null,
-   "error": "",
+   "error": "That project has no bullet points to improve.",
    "created_at": "2026-12-08T16:11:19.131Z"
   }
  },
@@ -997,6 +997,12 @@
   },
   {
    "at": "2026-12-08T16:10:25.420Z",
+   "operation": "improve",
+   "model": "ai",
+   "error": "That project has no bullet points to improve."
+  },
+  {
+   "at": "2026-12-08T16:11:23.822Z",
    "operation": "improve",
    "model": "ai",
    "error": "That project has no bullet points to improve."

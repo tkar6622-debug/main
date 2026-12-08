@@ -174,6 +174,15 @@
    "ref": "bc190492-4d4b-4a9a-a4d4-48e7dc2fecdd",
    "balance_after": 26,
    "at": "2026-12-08T16:20:50.723Z"
+  },
+  {
+   "id": "4939b002-a5f0-4f88-ac2f-1acc880401e3",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "apply",
+   "change": 0,
+   "ref": "ro1138680",
+   "balance_after": 26,
+   "at": "2026-12-08T16:22:16.918Z"
   }
  ],
  "audit": []

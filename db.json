@@ -20,7 +20,7 @@
    "plan": "free",
    "balance": 0,
    "expires_at": null,
-   "free_ats": 1
+   "free_ats": 2
   }
  },
  "resumes": {
@@ -66,28 +66,25 @@
    "id": "fd677660-80b7-4e7e-84b2-963ec356fbf9",
    "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
    "kind": "ats",
-   "status": "running",
+   "status": "failed",
    "result": null,
-   "error": "",
+   "error": "The AI service could not complete this request. Your credit has been returned.",
    "created_at": "2026-12-08T12:46:40.951Z"
   }
  },
  "jds": {},
  "orders": {},
  "payments": {},
- "ledger": [
+ "ledger": [],
+ "audit": [],
+ "ai_log": [
   {
-   "id": "e61db56c-5b58-4c42-8b74-990f8330ada1",
-   "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
-   "type": "free_ats",
-   "change": 0,
-   "ref": "fd677660-80b7-4e7e-84b2-963ec356fbf9",
-   "balance_after": 0,
-   "at": "2026-12-08T12:46:40.951Z"
+   "at": "2026-12-08T12:47:48.065Z",
+   "operation": "ats",
+   "model": "ai",
+   "error": "The AI service could not complete this request. Your credit has been returned."
   }
  ],
- "audit": [],
- "ai_log": [],
  "webhook_events": {},
  "admins": []
 }

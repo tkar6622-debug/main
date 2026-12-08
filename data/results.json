@@ -316,6 +316,278 @@
    },
    "ai": true,
    "created_at": "2026-12-08T15:59:00.691Z"
+  },
+  "d84ebf3b-ad6e-44af-b3a5-5e9230d313ad": {
+   "id": "d84ebf3b-ad6e-44af-b3a5-5e9230d313ad",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "resume_id": "d3002c40-431e-4065-b0c8-8b892f804029",
+   "mode": "basic",
+   "score": 90,
+   "report": {
+    "score": 90,
+    "mode": "general",
+    "categories": {
+     "parsing": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Readable text can be extracted",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "No garbled or unsupported characters",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Lines are a sensible length (no broken or merged text)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Resume is real text, not a scanned image",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Length is 1 to 3 pages",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "structure": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Has an Experience or Projects section",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "Has an Education section",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Has a Skills section",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Has a Summary section",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Uses clearly labelled section headings (4 or more)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "completeness": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Email address present",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Phone number present",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Professional link (LinkedIn, GitHub or portfolio)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Dates are given for roles or education",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Summary is substantial (20+ words)",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Has projects, certifications or achievements",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Enough content overall (250+ words)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "clarity": {
+      "score": 13,
+      "max": 15,
+      "checks": [
+       {
+        "check": "Uses bullet points for achievements",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Sentences are concise",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Avoids weak phrases ('responsible for', 'worked on', 'etc.')",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Avoids first-person phrasing",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "No long ALL-CAPS passages",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       }
+      ]
+     },
+     "keywords": {
+      "score": 17,
+      "max": 25,
+      "checks": [
+       {
+        "check": "Bullets start with strong action verbs",
+        "passed": false,
+        "points": 0,
+        "max": 8
+       },
+       {
+        "check": "Some achievements are quantified with real numbers",
+        "passed": true,
+        "points": 8,
+        "max": 8
+       },
+       {
+        "check": "Skills section lists 8+ distinct skills",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Enough achievement bullets (8+)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       }
+      ],
+      "label": "Content strength (general, not job-specific)"
+     }
+    },
+    "missing_sections": [
+     "projects"
+    ],
+    "formatting_issues": [],
+    "keyword_detail": {},
+    "disclaimer": "This is an estimated compatibility score from RK Resume AI's own rubric. It is not an official score from Naukri, Workday, Greenhouse or any other ATS vendor, and real systems may parse your resume differently.",
+    "rubric_version": "1.0"
+   },
+   "advice": {
+    "strengths": [
+     "Clear professional summary with years of experience and key technologies",
+     "Detailed project descriptions with specific tech stacks",
+     "Live AI projects section with URLs and technologies",
+     "Certifications and education listed with dates"
+    ],
+    "issues": [
+     "Professional summary contains long ALL-CAPS passages",
+     "Many experience bullets do not start with strong action verbs",
+     "Missing a dedicated projects section separate from live AI projects"
+    ],
+    "keyword_suggestions": [
+     "CI/CD",
+     "Jenkins",
+     "Docker",
+     "Kubernetes",
+     "TestNG",
+     "Cucumber",
+     "Appium",
+     "Postman",
+     "New Relic",
+     "Datadog",
+     "SonarQube",
+     "Agile",
+     "Scrum",
+     "Kanban"
+    ],
+    "recommendations": [
+     {
+      "area": "Formatting",
+      "severity": "high",
+      "issue": "Professional summary contains long ALL-CAPS passages",
+      "why": "ALL-CAPS text reduces readability and may be flagged by ATS or scoring engines as unprofessional formatting",
+      "how": "Rewrite the professional summary using standard sentence case with normal capitalization",
+      "suggested_wording": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, from functional, regression, system and integration testing to Selenium + Python + Pytest and Playwright + TypeScript automation. Python-driven Agentic AI engineer building AI agents, multi-agent workflows, workflow orchestration, RAG systems, knowledge bases and LLM integrations, delivering enterprise AI-driven QA solutions for Essilor and HP QAma. Currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering; creator of four live AI applications on Str"
+     },
+     {
+      "area": "Experience",
+      "severity": "high",
+      "issue": "Experience bullets do not consistently start with strong action verbs",
+      "why": "Bullets starting with weak verbs or nouns reduce impact and fail to clearly communicate ownership and achievements",
+      "how": "Rewrite each bullet to begin with a strong action verb such as Built, Owned, Validated, Engineered, Enabled, Implemented, Selected, Designed, Standardized, Created, Delivered, Executed, Automated, Analyzed, or Filed",
+      "suggested_wording": "[Replace each bullet with one starting with a strong action verb, e.g., \"Built and maintain Playwright + TypeScript automation suites...\"]"
+     },
+     {
+      "area": "Sections",
+      "severity": "high",
+      "issue": "Missing a dedicated projects section separate from live AI projects",
+      "why": "A dedicated projects section helps highlight academic, personal, or freelance work that demonstrates skills beyond employment history",
+      "how": "Create a separate PROJECTS section listing project name, description, technologies, and outcomes. Move relevant non-live projects here or keep live AI projects in their own section and add other projects to a new PROJECTS section",
+      "suggested_wording": "PROJECTS\n[Project Name] | [URL if available]\n[Brief description of what the project does and its purpose]\nTech: [Technologies used]"
+     },
+     {
+      "area": "Experience",
+      "severity": "medium",
+      "issue": "Some bullets lack measurable outcomes or specific results",
+      "why": "Quantifiable results help hiring managers understand the scale and impact of your work",
+      "how": "Add metrics such as percentage of test coverage, time saved, number of test cases, or defect reduction where available",
+      "suggested_wording": "[Add metrics where available, e.g., \"Increased test coverage by [X]%\" or \"Reduced manual regression effort by [X] hours per week\"]"
+     }
+    ]
+   },
+   "ai": true,
+   "created_at": "2026-12-08T18:31:05.609Z"
   }
  },
  "matches": {
@@ -992,8 +1264,12 @@
    "id": "048eb429-f30c-4903-8f57-4dfbe2c07055",
    "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
    "kind": "ats",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "analysis_id": "d84ebf3b-ad6e-44af-b3a5-5e9230d313ad",
+    "score": 90,
+    "ai": true
+   },
    "error": "",
    "created_at": "2026-12-08T18:30:53.109Z"
   }

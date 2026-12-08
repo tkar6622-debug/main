@@ -147,6 +147,15 @@
    "ref": "dad672a8-8c19-4499-8c6f-ace69e364379",
    "balance_after": 27,
    "at": "2026-12-08T16:10:44.810Z"
+  },
+  {
+   "id": "226b05c3-bc5c-4781-b0e5-ce55be63bc96",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "2c931100-cdee-407a-92d6-3b5c75d516da",
+   "balance_after": 26,
+   "at": "2026-12-08T16:11:19.131Z"
   }
  ],
  "audit": []

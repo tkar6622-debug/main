@@ -10,6 +10,17 @@
    "credits": 5,
    "status": "created",
    "created_at": "2026-12-08T12:49:03.719Z"
+  },
+  "order_U9brfYcE7X89yz": {
+   "id": "order_U9brfYcE7X89yz",
+   "razorpay_order_id": "order_U9brfYcE7X89yz",
+   "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
+   "plan_id": "professional",
+   "amount_paise": 14900,
+   "currency": "INR",
+   "credits": 20,
+   "status": "created",
+   "created_at": "2026-12-08T15:56:45.855Z"
   }
  },
  "payments": {},

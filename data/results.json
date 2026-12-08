@@ -1228,6 +1228,399 @@
    "photo": null,
    "created_at": "2026-12-08T18:42:03.754Z",
    "updated_at": "2026-12-08T18:42:03.754Z"
+  },
+  "d1c4d29a-3e05-46ae-b9b2-93540ec6fb51": {
+   "id": "d1c4d29a-3e05-46ae-b9b2-93540ec6fb51",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "4ece3e6d-806c-4403-9502-8b1fa83a218f",
+   "options": {
+    "role": "",
+    "experience": "",
+    "technologies": "",
+    "industry": "",
+    "location": "",
+    "focus": "balanced",
+    "limits": {
+     "headline": 120,
+     "summary": 1000,
+     "role_desc": 250,
+     "key_skills": 30
+    }
+   },
+   "sections": {
+    "basics": {
+     "name": "Karthik R",
+     "current_role": "Senior Software Test Engineer",
+     "current_company": "Ascendion Engineering Pvt. Ltd.",
+     "location": "Tuticorin, Tamil Nadu, India",
+     "total_experience": "5+ Years",
+     "notice_period": "",
+     "current_ctc": "",
+     "email": "karthikmca6622@gmail.com",
+     "phone": "+91 9944194787"
+    },
+    "resume_headline": "Senior QA Automation Engineer | AI Agents & Playwright TypeScript",
+    "profile_summary": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, spanning functional, regression, system and integration testing to Selenium + Python + Pytest and Playwright + TypeScript automation. Python-driven Agentic AI engineer building AI agents, multi-agent workflows, workflow orchestration, RAG systems, knowledge bases and LLM integrations, delivering enterprise AI-driven QA solutions for Essilor and HP QAma. Currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering; creator of four live AI applications on Streamlit.",
+    "key_skills": [
+     "Playwright (TypeScript)",
+     "Selenium WebDriver (Python)",
+     "Pytest",
+     "Page Object Model (POM)",
+     "Behave BDD",
+     "PyAutoGUI",
+     "Python",
+     "AAVA agents & workflows",
+     "CrewAI",
+     "AI Agents",
+     "Multi-Agent Workflows",
+     "Workflow Orchestration",
+     "Knowledge Base",
+     "RAG Systems",
+     "LLM Integration",
+     "Guardrails",
+     "NVIDIA Nemotron",
+     "Model Selection",
+     "Prompt Engineering",
+     "AI Image-Generation Models",
+     "GitHub Copilot",
+     "LLM-driven test case generation",
+     "AI-assisted debugging",
+     "Adobe Experience Manager (AEM)",
+     "Adobe Target",
+     "Manual and Functional Testing",
+     "Regression Testing",
+     "Sanity Testing",
+     "System Testing",
+     "Integration Testing"
+    ],
+    "employment_description": [
+     {
+      "role": "Senior Software Test Engineer",
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "type": "Full-time",
+      "period": "Jan 2025 to Present",
+      "notice_period": "",
+      "description": "Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage. Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management. Validate Athlete Record identity data across two versions (v1 and v2) and the Deterministic Gateway. Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, managing test cases and execution with the Xray plugin in Jira."
+     },
+     {
+      "role": "Software Test Engineer",
+      "company": "Toshiba Software India Pvt. Ltd., Bangalore",
+      "type": "Full-time",
+      "period": "Aug 2021 to Dec 2024",
+      "notice_period": "",
+      "description": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine. Automated TopAccess (web printer configuration) and Elevate Sky (cloud MFP management) suites using Python, Selenium, Pytest and POM, covering three policy types (08 Code, Build Update, Error Code), device onboarding and message-log checks. Analyzed device logs with PuTTY and WinSCP and filed defects with screenshots, logs and reproduction steps, while automation cut manual regression effort."
+     }
+    ],
+    "it_skills": [
+     {
+      "skill": "Playwright",
+      "version": "TypeScript",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Selenium WebDriver",
+      "version": "Python",
+      "last_used": "Dec 2024",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "Pytest",
+      "version": "Python",
+      "last_used": "Dec 2024",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "Python",
+      "version": "",
+      "last_used": "Present",
+      "experience": "5 Years"
+     },
+     {
+      "skill": "TypeScript",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "AAVA agents & workflows",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "CrewAI",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "RAG Systems",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "LLM Integration",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Adobe Experience Manager",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Adobe Target",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Jira",
+      "version": "Xray",
+      "last_used": "Present",
+      "experience": "5 Years"
+     },
+     {
+      "skill": "Redmine",
+      "version": "",
+      "last_used": "Dec 2024",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "Postman",
+      "version": "REST APIs",
+      "last_used": "Present",
+      "experience": "5 Years"
+     },
+     {
+      "skill": "Azure Blob Storage",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "AWS S3",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "GitHub",
+      "version": "",
+      "last_used": "Present",
+      "experience": "5 Years"
+     },
+     {
+      "skill": "SQL",
+      "version": "SQLite",
+      "last_used": "Present",
+      "experience": "5 Years"
+     },
+     {
+      "skill": "Agile/Scrum",
+      "version": "",
+      "last_used": "Present",
+      "experience": "5 Years"
+     }
+    ],
+    "project_descriptions": [
+     {
+      "name": "DSG Sports Application",
+      "client": "Ascendion Engineering",
+      "duration": "Jan 2025 to Present",
+      "description": "Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage. Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management. Validate Athlete Record identity data across two versions (v1 and v2) and the Deterministic Gateway. Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, managing test cases and execution with the Xray plugin in Jira.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Playwright",
+       "TypeScript",
+       "GitHub Copilot",
+       "Adobe Experience Manager",
+       "Adobe Target",
+       "Jira Xray"
+      ]
+     },
+     {
+      "name": "Essilor — AI-Driven Test Generation",
+      "client": "Philippines Client",
+      "duration": "",
+      "description": "Engineered the end-to-end test scenario and test case generation flow using AAVA agents and workflows, with Python orchestration connecting the agents and passing data between them. Enabled multi-file uploads in any format, including ZIP archives, with all content stored in Azure Blob Storage. Implemented Python logic to read blob content across file types and merge it into one consolidated context, supplied to the agents as knowledge-base context. Selected models, tuned model parameters per agent and added guardrails and output validation so generated scenarios and test cases stay structured and consistent.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Python",
+       "AAVA agents & workflows",
+       "Azure Blob Storage",
+       "Knowledge Base",
+       "LLMs",
+       "REST APIs"
+      ]
+     },
+     {
+      "name": "HP QAma — AI-Powered QA Platform",
+      "client": "HP Inc.",
+      "duration": "",
+      "description": "Designed multi-agent pipelines on AAVA 2.0 that convert Jira stories, attachments and Figma designs into a merged understanding document stored in AWS S3. Standardized conventions across eight AAVA 2.0 workflows covering link fetching, text and image analysis, Excel processing and batch merging. Created a script generation engine that converts Jira manual test steps into executable test cases through AI workflows. Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types, with hierarchical merging in batches of five documents until one final summary remained.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Python",
+       "AAVA 2.0",
+       "CrewAI",
+       "AWS S3",
+       "GitHub REST API",
+       "Jira REST API",
+       "Figma REST API",
+       "Azure Blob Storage"
+      ]
+     },
+     {
+      "name": "RK Testing Studio",
+      "client": "",
+      "duration": "",
+      "description": "AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "Playwright",
+       "Appium",
+       "NVIDIA Nemotron",
+       "LLMs",
+       "Prompt Engineering",
+       "Guardrails"
+      ]
+     },
+     {
+      "name": "RK Code Studio",
+      "client": "",
+      "duration": "",
+      "description": "AI coding studio for repository-aware code generation, file editing, debugging, test execution and GitHub workflows.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "LLMs",
+       "NVIDIA Nemotron",
+       "Repository-aware RAG",
+       "Model Parameter Tuning"
+      ]
+     },
+     {
+      "name": "Personal Partner App",
+      "client": "",
+      "duration": "",
+      "description": "AI personal assistant with contextual conversations, personalized responses and intelligent assistance, backed by a knowledge base and safety guardrails.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "Generative AI",
+       "NVIDIA Nemotron",
+       "LLMs",
+       "RAG",
+       "Guardrails"
+      ]
+     },
+     {
+      "name": "AI eBook Generator",
+      "client": "",
+      "duration": "",
+      "description": "AI platform for eBook and coloring-book creation: stories, chapters, illustrations, coloring pages, cover images and automated content generation.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "LLMs",
+       "AI Image-Generation Models",
+       "Model Parameter Tuning"
+      ]
+     }
+    ],
+    "education": [
+     {
+      "degree": "Bachelor's Degree in Computer Science",
+      "institute": "Aditanar College of Arts & Science, Virapandianpatnam",
+      "year": "2020",
+      "course_type": "Full Time"
+     }
+    ],
+    "certifications": [
+     "Claude Associate Certification",
+     "Claude Architect Certification — currently preparing",
+     "Data Science & Machine Learning — Rajalakshmi Eduverse (Apr 2023 – Jan 2024)",
+     "Software Testing & Automation — Q-Spider Institutions (Apr 2021 – Aug 2021)"
+    ],
+    "accomplishments": [
+     "Creator of four live AI applications on Streamlit",
+     "Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types",
+     "Standardized conventions across eight AAVA 2.0 workflows"
+    ],
+    "career_profile": {
+     "industry": "IT - Software / Software Services",
+     "department": "Quality Assurance / Testing",
+     "role_category": "QA Automation & AI Engineering",
+     "job_role": "Senior Software Test Engineer",
+     "desired_job_type": "Permanent",
+     "desired_employment_type": "Full Time",
+     "desired_shift": "",
+     "desired_location": ""
+    },
+    "personal_details": {
+     "date_of_birth": "",
+     "gender": "",
+     "permanent_address": "",
+     "hometown": "",
+     "pin_code": ""
+    },
+    "languages": [
+     {
+      "language": "English",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     },
+     {
+      "language": "Tamil",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     },
+     {
+      "language": "Kannada",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     }
+    ],
+    "preferred_job_roles": [
+     "Senior QA Automation Engineer",
+     "AI Engineer",
+     "Agentic AI Engineer",
+     "QA Automation Lead"
+    ],
+    "preferred_industry": [
+     "IT - Software / Software Services"
+    ]
+   },
+   "basics": {
+    "name": "Karthik R",
+    "current_role": "Senior Software Test Engineer",
+    "current_company": "Ascendion Engineering Pvt. Ltd.",
+    "location": "Tuticorin, Tamil Nadu, India",
+    "total_experience": "5+ Years",
+    "notice_period": "",
+    "current_ctc": "",
+    "email": "karthikmca6622@gmail.com",
+    "phone": "+91 9944194787"
+   },
+   "photo": null,
+   "created_at": "2026-12-08T18:43:06.700Z",
+   "updated_at": "2026-12-08T18:43:06.700Z"
   }
  },
  "jds": {},
@@ -1604,8 +1997,11 @@
    "id": "25dfb396-e958-4211-8ddd-1e7e57183f8d",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "naukri",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "naukri_id": "d1c4d29a-3e05-46ae-b9b2-93540ec6fb51",
+    "updated": false
+   },
    "error": "",
    "created_at": "2026-12-08T18:42:45.426Z"
   }

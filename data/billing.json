@@ -183,6 +183,15 @@
    "ref": "ro1138680",
    "balance_after": 26,
    "at": "2026-12-08T16:22:16.918Z"
+  },
+  {
+   "id": "740b9c09-4732-4d7b-8079-5ffb7da3ee7c",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "562645db-0c48-4a58-80f3-827610c8788a",
+   "balance_after": 25,
+   "at": "2026-12-08T16:24:02.591Z"
   }
  ],
  "audit": []

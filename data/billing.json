@@ -22,6 +22,15 @@
    "ref": "d161aab5-d709-4f9b-af4c-f28e90aa67e2",
    "balance_after": 0,
    "at": "2026-12-08T14:10:35.881Z"
+  },
+  {
+   "id": "ae7b7905-5902-4559-bb95-b57d78c1800d",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "type": "free_ats",
+   "change": 0,
+   "ref": "4df66ec3-4361-48ab-b388-b03478145b67",
+   "balance_after": 0,
+   "at": "2026-12-08T15:03:58.351Z"
   }
  ],
  "audit": []

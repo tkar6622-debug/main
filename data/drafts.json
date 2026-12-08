@@ -465,7 +465,7 @@
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "resume_id": "73ed5e5d-5f04-4950-8fd9-8eaa15d51e0d",
    "title": "K A R T H I K R - draft",
-   "template": "classic_ats",
+   "template": "modern_professional",
    "content": {
     "name": "K A R T H I K R",
     "headline": "Senior Software Test Engineer | QA Automation & Agentic AI",
@@ -688,7 +688,7 @@
    "version_no": 1,
    "history": [],
    "created_at": "2026-12-08T16:28:07.924Z",
-   "updated_at": "2026-12-08T16:28:07.924Z"
+   "updated_at": "2026-12-08T16:29:15.140Z"
   }
  }
 }

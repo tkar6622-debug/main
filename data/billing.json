@@ -1,0 +1,28 @@
+{
+ "orders": {
+  "order_U9YfOXzcYYqmQP": {
+   "id": "order_U9YfOXzcYYqmQP",
+   "razorpay_order_id": "order_U9YfOXzcYYqmQP",
+   "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
+   "plan_id": "starter",
+   "amount_paise": 4900,
+   "currency": "INR",
+   "credits": 5,
+   "status": "created",
+   "created_at": "2026-12-08T12:49:03.719Z"
+  }
+ },
+ "payments": {},
+ "ledger": [
+  {
+   "id": "e29d63ae-3377-4e3e-951e-de899954b461",
+   "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
+   "type": "free_ats",
+   "change": 0,
+   "ref": "d161aab5-d709-4f9b-af4c-f28e90aa67e2",
+   "balance_after": 0,
+   "at": "2026-12-08T14:10:35.881Z"
+  }
+ ],
+ "audit": []
+}

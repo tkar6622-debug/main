@@ -70,15 +70,6 @@
  "payments": {},
  "ledger": [
   {
-   "id": "e29d63ae-3377-4e3e-951e-de899954b461",
-   "user_id": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
-   "type": "free_ats",
-   "change": 0,
-   "ref": "d161aab5-d709-4f9b-af4c-f28e90aa67e2",
-   "balance_after": 0,
-   "at": "2026-12-08T14:10:35.881Z"
-  },
-  {
    "id": "ae7b7905-5902-4559-bb95-b57d78c1800d",
    "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
    "type": "free_ats",
@@ -214,5 +205,14 @@
    "at": "2026-12-08T16:55:03.912Z"
   }
  ],
- "audit": []
+ "audit": [
+  {
+   "id": "ecda0543-3d9b-43db-824a-d5eb4b776c7c",
+   "actor": "3550006e-4395-4ff3-8917-6d670075e479",
+   "action": "delete_user",
+   "target": "f93e7bbf-59e1-42a6-b23e-c093d0f822b1",
+   "detail": "tkar6622@gmail.com",
+   "created_at": "2026-12-08T18:29:57.164Z"
+  }
+ ]
 }

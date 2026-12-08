@@ -111,6 +111,15 @@
    "ref": "test_1408c563-7cb8-4b0b-b0de-d1c5fa1b71ea_pay",
    "balance_after": 29,
    "at": "2026-12-08T16:08:05.886Z"
+  },
+  {
+   "id": "2ea4559e-5778-4561-a957-c96ecdfad2df",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "4154b439-0ca3-4022-baa3-21a14455c38e",
+   "balance_after": 28,
+   "at": "2026-12-08T16:09:44.216Z"
   }
  ],
  "audit": []

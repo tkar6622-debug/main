@@ -459,6 +459,236 @@
    "history": [],
    "created_at": "2026-12-08T15:04:50.437Z",
    "updated_at": "2026-12-08T15:04:50.437Z"
+  },
+  "42c98ba0-e9bc-4c84-85bb-58217d617d6b": {
+   "id": "42c98ba0-e9bc-4c84-85bb-58217d617d6b",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "73ed5e5d-5f04-4950-8fd9-8eaa15d51e0d",
+   "title": "K A R T H I K R - draft",
+   "template": "classic_ats",
+   "content": {
+    "name": "K A R T H I K R",
+    "headline": "Senior Software Test Engineer | QA Automation & Agentic AI",
+    "contact": {
+     "email": "karthikmca6622@gmail.com",
+     "phone": "+91 9944194787",
+     "location": "Tuticorin, Tamil Nadu, India",
+     "links": [
+      "linkedin.com/in/karthik-r-999a21197",
+      "Portfolio: Karthik R — Agentic AI & QA Automation Engineer"
+     ]
+    },
+    "summary": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, from functional,\nregression, system and integration testing to Selenium + Python + Pytest and Playwright + TypeScript automation.\nPython-driven Agentic AI engineer building AI agents, multi-agent workflows, workflow orchestration, RAG systems,\nknowledge bases and LLM integrations, delivering enterprise AI-driven QA solutions for Essilor and HP QAma. Currently\nbuilding Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering; creator of four live AI\napplications on Streamlit.",
+    "experience": [
+     {
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "title": "Senior Software Test Engineer",
+      "location": "",
+      "start": "Jan 2025",
+      "end": "Present",
+      "bullets": [
+       "Project 1: DSG Sports Application CURRENT PROJECT\nTech: Playwright, TypeScript, GitHub Copilot (VS Code), Adobe Experience Manager, Adobe Target, Jira Xray\n• Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script\nauthoring and test coverage\n• Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), log",
+       "Project 2: Essilor — AI-Driven Test Generation PHILIPPINES CLIENT\nTech: Python, AAVA agents & workflows, Azure Blob Storage, Knowledge Base, LLMs, REST APIs\n• Engineered the end-to-end test scenario and test case generation flow using AAVA agents and workflows, with\nPython orchestration connecting the agents and passing data between them\n• Enabled multi-file uploads in any format, including ZIP ar",
+       "Project 3: HP QAma — AI-Powered QA Platform CLIENT: HP INC. | TEAM OF 5\nTech: Python, AAVA 2.0, CrewAI, AWS S3, GitHub / Jira / Figma REST APIs, Azure Blob Storage\n• Designed multi-agent pipelines on AAVA 2.0 that convert Jira stories, attachments and Figma designs into a merged\nunderstanding document stored in AWS S3\n\n• Standardized conventions across eight AAVA 2.0 workflows covering link fetchi"
+      ]
+     },
+     {
+      "company": "Toshiba Software India Pvt. Ltd., Bangalore",
+      "title": "Software Test Engineer",
+      "location": "",
+      "start": "Aug 2021",
+      "end": "Dec 2024",
+      "bullets": [
+       "Tech: Embedded MFP software and cloud platforms | Python, Selenium, Pytest, POM, Redmine\n• Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four\nmodules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked\ndefects in Redmine\n• Automated TopAccess (web printer configuration) and Elevate Sky ("
+      ]
+     }
+    ],
+    "education": [
+     {
+      "institution": "Aditanar College of Arts & Science, Virapandianpatnam",
+      "degree": "Bachelor's Degree in Computer Science",
+      "start": "2017",
+      "end": "2020",
+      "details": "86%"
+     }
+    ],
+    "skills": [
+     {
+      "group": "Test Automation",
+      "items": [
+       "Playwright (TypeScript)",
+       "Selenium WebDriver (Python)",
+       "Pytest",
+       "Page Object Model (POM)",
+       "Behave BDD",
+       "PyAutoGUI"
+      ]
+     },
+     {
+      "group": "Agentic AI & Orchestration",
+      "items": [
+       "Python",
+       "AAVA agents & workflows",
+       "CrewAI",
+       "AI Agents",
+       "Multi-Agent Workflows",
+       "Workflow Orchestration",
+       "Knowledge Base",
+       "RAG Systems",
+       "LLM Integration",
+       "Guardrails"
+      ]
+     },
+     {
+      "group": "LLMs & Models",
+      "items": [
+       "Multiple LLMs (including NVIDIA Nemotron)",
+       "Model Selection",
+       "Model Parameters (temperature, top-p,max tokens)",
+       "Prompt Engineering",
+       "AI Image-Generation Models"
+      ]
+     },
+     {
+      "group": "AI-Assisted Testing",
+      "items": [
+       "GitHub Copilot (VS Code)",
+       "LLM-driven test case, scenario and script generation",
+       "AI-assisted debugging and code review"
+      ]
+     },
+     {
+      "group": "Adobe & CMS",
+      "items": [
+       "Adobe Experience Manager (AEM)",
+       "Adobe Target (personalization testing)"
+      ]
+     },
+     {
+      "group": "Testing & Test Management",
+      "items": [
+       "Manual and Functional Testing",
+       "Regression",
+       "Sanity",
+       "System and Integration Testing",
+       "Test Case Design",
+       "Defect Lifecycle",
+       "Jira",
+       "Xray",
+       "Redmine"
+      ]
+     },
+     {
+      "group": "API, Cloud & Integration",
+      "items": [
+       "Postman",
+       "REST APIs",
+       "REST API Integration",
+       "Requests (Python)",
+       "GitHub REST API",
+       "Azure Blob Storage",
+       "AWS S3"
+      ]
+     },
+     {
+      "group": "Languages & Tools",
+      "items": [
+       "TypeScript",
+       "Python",
+       "SQL",
+       "VS Code",
+       "PyCharm",
+       "GitHub",
+       "SQLite",
+       "PuTTY",
+       "WinSCP"
+      ]
+     },
+     {
+      "group": "Methodologies",
+      "items": [
+       "Agile/Scrum",
+       "SDLC",
+       "STLC",
+       "BDD",
+       "TDD"
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "name": "RK Testing Studio",
+      "description": "AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting",
+      "tech": [
+       "Python",
+       "Streamlit",
+       "Playwright",
+       "Appium",
+       "NVIDIA Nemotron and other LLMs",
+       "prompt engineering",
+       "guardrails"
+      ],
+      "bullets": [],
+      "link": "aitestingstudio.streamlit.app/"
+     },
+     {
+      "name": "RK Code Studio",
+      "description": "AI coding studio for repository-aware code generation, file editing, debugging, test execution and GitHub workflows",
+      "tech": [
+       "Python",
+       "Streamlit",
+       "code-generation LLMs (including NVIDIA Nemotron)",
+       "repository-aware RAG",
+       "model parameter tuning"
+      ],
+      "bullets": [],
+      "link": "aicodestudio.streamlit.app/"
+     },
+     {
+      "name": "Personal Partner App",
+      "description": "AI personal assistant with contextual conversations, personalized responses and intelligent assistance, backed by a knowledge base and safety guardrails",
+      "tech": [
+       "Python",
+       "Streamlit",
+       "Generative AI",
+       "NVIDIA Nemotron and other LLMs",
+       "RAG",
+       "guardrails"
+      ],
+      "bullets": [],
+      "link": "personalpartner.streamlit.app/"
+     },
+     {
+      "name": "AI eBook Generator",
+      "description": "AI platform for eBook and coloring-book creation: stories, chapters, illustrations, coloring pages, cover images and automated content generation",
+      "tech": [
+       "Python",
+       "Streamlit",
+       "multiple LLMs and AI image-generation models",
+       "model parameter tuning"
+      ],
+      "bullets": [],
+      "link": "aibookgenerator.streamlit.app/"
+     }
+    ],
+    "certifications": [
+     "Claude Associate Certification",
+     "Claude Architect Certification — currently preparing",
+     "Data Science & Machine Learning — Rajalakshmi Eduverse (Apr 2023 – Jan 2024)",
+     "Software Testing & Automation — Q-Spider Institutions (Apr 2021 – Aug 2021)"
+    ],
+    "achievements": [],
+    "languages": [
+     "English",
+     "Tamil",
+     "Kannada"
+    ]
+   },
+   "kind": "builder",
+   "version_no": 1,
+   "history": [],
+   "created_at": "2026-12-08T16:28:07.924Z",
+   "updated_at": "2026-12-08T16:28:07.924Z"
   }
  }
 }

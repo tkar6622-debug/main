@@ -986,6 +986,15 @@
    "result": null,
    "error": "That project has no bullet points to improve.",
    "created_at": "2026-12-08T16:11:19.131Z"
+  },
+  "bc190492-4d4b-4a9a-a4d4-48e7dc2fecdd": {
+   "id": "bc190492-4d4b-4a9a-a4d4-48e7dc2fecdd",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "kind": "match",
+   "status": "running",
+   "result": null,
+   "error": "",
+   "created_at": "2026-12-08T16:20:50.723Z"
   }
  },
  "ai_log": [

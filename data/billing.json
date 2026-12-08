@@ -203,6 +203,15 @@
    "ref": "test_b8ff046d-3b1b-423a-bbbf-f488f58bcad5_pay",
    "balance_after": 30,
    "at": "2026-12-08T16:55:03.912Z"
+  },
+  {
+   "id": "14435af3-29da-44a6-b256-ea32b2d17e1b",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "type": "free_ats",
+   "change": 0,
+   "ref": "048eb429-f30c-4903-8f57-4dfbe2c07055",
+   "balance_after": 0,
+   "at": "2026-12-08T18:30:53.109Z"
   }
  ],
  "audit": [

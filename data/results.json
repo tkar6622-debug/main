@@ -2004,6 +2004,15 @@
    },
    "error": "",
    "created_at": "2026-12-08T18:42:45.426Z"
+  },
+  "5f29b680-70c7-4290-8c3b-296ef6b27a2f": {
+   "id": "5f29b680-70c7-4290-8c3b-296ef6b27a2f",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "kind": "ats",
+   "status": "running",
+   "result": null,
+   "error": "",
+   "created_at": "2026-12-08T18:45:30.933Z"
   }
  },
  "ai_log": [

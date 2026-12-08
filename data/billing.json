@@ -32,6 +32,17 @@
    "credits": 5,
    "status": "paid",
    "created_at": "2026-12-08T15:58:12.119Z"
+  },
+  "test_8b58972a-b151-4432-beb3-1c75cd6d5a6f": {
+   "id": "test_8b58972a-b151-4432-beb3-1c75cd6d5a6f",
+   "razorpay_order_id": "test_8b58972a-b151-4432-beb3-1c75cd6d5a6f",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "plan_id": "professional",
+   "amount_paise": 0,
+   "currency": "INR",
+   "credits": 20,
+   "status": "paid",
+   "created_at": "2026-12-08T16:03:33.192Z"
   }
  },
  "payments": {},
@@ -71,6 +82,15 @@
    "ref": "780459ce-b761-425f-85d1-c8b44c090b57",
    "balance_after": 4,
    "at": "2026-12-08T15:58:43.690Z"
+  },
+  {
+   "id": "4bbf5988-cb2d-499d-afed-1a901302237e",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "purchase",
+   "change": 20,
+   "ref": "test_8b58972a-b151-4432-beb3-1c75cd6d5a6f_pay",
+   "balance_after": 24,
+   "at": "2026-12-08T16:03:33.192Z"
   }
  ],
  "audit": []

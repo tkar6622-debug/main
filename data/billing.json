@@ -259,6 +259,15 @@
    "ref": "K-A-R-T-H-I-K-R.pdf",
    "balance_after": 27,
    "at": "2026-12-08T18:38:22.588Z"
+  },
+  {
+   "id": "eed89299-dce0-496c-97e8-7025691959cd",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "6fbd30cd-b5d7-4af0-b568-d6192b8e1933",
+   "balance_after": 26,
+   "at": "2026-12-08T18:39:41.543Z"
   }
  ],
  "audit": [

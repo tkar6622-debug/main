@@ -1,0 +1,29 @@
+{
+ "users": {
+  "3550006e-4395-4ff3-8917-6d670075e479": {
+   "id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "email": "karthikmca6622@gmail.com",
+   "name": "Karthik Mca",
+   "created_at": "2026-12-08T12:39:17.598Z",
+   "tier": 0,
+   "plan": "free",
+   "balance": 0,
+   "expires_at": null,
+   "free_ats": 2
+  }
+ },
+ "resumes": {},
+ "analyses": {},
+ "matches": {},
+ "naukri": {},
+ "versions": {},
+ "jobs": {},
+ "jds": {},
+ "orders": {},
+ "payments": {},
+ "ledger": [],
+ "audit": [],
+ "ai_log": [],
+ "webhook_events": {},
+ "admins": []
+}

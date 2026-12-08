@@ -812,8 +812,121 @@
    "id": "befafd85-b31e-460f-b9f3-a31edd7fcaa1",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "improve",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "score": 67,
+    "base": 58,
+    "potential": 67,
+    "applied": [
+     {
+      "id": "normalize_bullets",
+      "kind": "normalize_bullets",
+      "title": "Clean up bullet points",
+      "paid": false,
+      "gain": 3,
+      "summary": [
+       "Reviews 4 bullets across your roles and projects.",
+       "Splits 16 run-together bullets into separate lines.",
+       "Capitalises each bullet. Your wording and facts are not changed."
+      ],
+      "changes": [
+       {
+        "before": "Project 1: DSG Sports Application CURRENT PROJECT\nTech: Playwright, TypeScript, GitHub Copilot (VS Code), Adobe Experience Manager, Adobe Target, Jira Xray\n• Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script\nauthoring and test coverage\n• Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), log",
+        "after": "Project 1: DSG Sports Application CURRENT PROJECT"
+       }
+      ],
+      "at": "2026-12-08T18:36:31.924Z"
+     },
+     {
+      "id": "section_order",
+      "kind": "section_order",
+      "title": "Use the recommended section order",
+      "paid": false,
+      "gain": 1,
+      "summary": [
+       "Reorders sections to: Summary → Skills → Experience → Projects → Education → Certifications → Achievements.",
+       "No text is changed, only the order."
+      ],
+      "changes": [],
+      "at": "2026-12-08T18:36:39.356Z"
+     },
+     {
+      "id": "skills_cleanup",
+      "kind": "skills_cleanup",
+      "title": "Build a clear skills section",
+      "paid": false,
+      "gain": 3,
+      "summary": [
+       "Combines your skills into one clear, scannable list (40 skills).",
+       "Merges 1 duplicate skill."
+      ],
+      "changes": [],
+      "at": "2026-12-08T18:36:54.114Z"
+     },
+     {
+      "id": "ai_bullets_0",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Senior Software Test Engineer at Ascendion Engineering Pvt. Ltd.",
+      "paid": true,
+      "gain": 0,
+      "summary": [
+       "Your bullets were already strong, so nothing needed to change."
+      ],
+      "changes": [],
+      "at": "2026-12-08T18:37:21.877Z"
+     },
+     {
+      "id": "ai_bullets_1",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Software Test Engineer at Toshiba Software India Pvt. Ltd., Bangalore",
+      "paid": true,
+      "gain": 2,
+      "summary": [
+       "Rewrote 2 of 5 bullets; every fact kept. The rest were already strong."
+      ],
+      "changes": [
+       {
+        "before": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four",
+        "after": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine"
+       },
+       {
+        "before": "Modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked",
+        "after": "Automated TopAccess (web printer configuration) and Elevate Sky"
+       }
+      ],
+      "at": "2026-12-08T18:37:44.196Z"
+     }
+    ],
+    "suggestions": [],
+    "tips": [
+     "Keep each role to 4–6 bullets; trim older or minor ones."
+    ],
+    "can_undo": true,
+    "charged": true,
+    "last": {
+     "id": "ai_bullets_1",
+     "kind": "ai_bullets",
+     "title": "Rewrite achievements — Software Test Engineer at Toshiba Software India Pvt. Ltd., Bangalore",
+     "paid": true,
+     "gain": 2,
+     "summary": [
+      "Rewrote 2 of 5 bullets; every fact kept. The rest were already strong."
+     ],
+     "changes": [
+      {
+       "before": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four",
+       "after": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine"
+      },
+      {
+       "before": "Modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked",
+       "after": "Automated TopAccess (web printer configuration) and Elevate Sky"
+      }
+     ],
+     "at": "2026-12-08T18:37:44.196Z"
+    },
+    "filename": "Karthik_R_Resume_5Years.pdf",
+    "has_photo": false
+   },
    "error": "",
    "created_at": "2026-12-08T18:37:38.826Z"
   }

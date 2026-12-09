@@ -2676,6 +2676,537 @@
    "photo": "data:image/jpeg;base64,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",
    "created_at": "2026-12-08T18:43:06.700Z",
    "updated_at": "2026-12-08T18:43:53.453Z"
+  },
+  "5427efe9-7c2d-4210-9659-837034364f8a": {
+   "id": "5427efe9-7c2d-4210-9659-837034364f8a",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "4ece3e6d-806c-4403-9502-8b1fa83a218f",
+   "options": {
+    "role": "",
+    "experience": "",
+    "technologies": "",
+    "industry": "",
+    "location": "",
+    "focus": "balanced",
+    "limits": {
+     "headline": 120,
+     "summary": 1000,
+     "role_desc": 250,
+     "key_skills": 30
+    }
+   },
+   "sections": {
+    "basics": {
+     "name": "Karthik R",
+     "current_role": "Senior Software Test Engineer",
+     "current_company": "Ascendion Engineering Pvt. Ltd.",
+     "location": "Tuticorin, Tamil Nadu, India",
+     "total_experience": "5+ Years",
+     "notice_period": "",
+     "current_ctc": "",
+     "email": "karthikmca6622@gmail.com",
+     "phone": "+91 9944194787"
+    },
+    "resume_headline": "Senior QA Automation Engineer | AI Agents & Playwright TypeScript",
+    "profile_summary": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, from functional, regression, system and integration testing to Selenium + Python + Pytest and Playwright + TypeScript automation. Python-driven Agentic AI engineer building AI agents, multi-agent workflows, workflow orchestration, RAG systems, knowledge bases and LLM integrations, delivering enterprise AI-driven QA solutions for Essilor and HP QAma. Currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering; creator of four live AI applications on Streamlit.",
+    "key_skills": [
+     "Playwright",
+     "TypeScript",
+     "Selenium WebDriver",
+     "Python",
+     "Pytest",
+     "Page Object Model",
+     "Behave BDD",
+     "PyAutoGUI",
+     "AAVA agents & workflows",
+     "CrewAI",
+     "AI Agents",
+     "Multi-Agent Workflows",
+     "Workflow Orchestration",
+     "Knowledge Base",
+     "RAG Systems",
+     "LLM Integration",
+     "Guardrails",
+     "NVIDIA Nemotron",
+     "Model Selection",
+     "Model Parameters",
+     "Prompt Engineering",
+     "AI Image-Generation Models",
+     "GitHub Copilot",
+     "LLM-driven test case generation",
+     "AI-assisted debugging",
+     "Adobe Experience Manager",
+     "Adobe Target",
+     "Manual and Functional Testing",
+     "Regression",
+     "Sanity"
+    ],
+    "employment_description": [
+     {
+      "role": "Senior Software Test Engineer",
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "type": "Full-time",
+      "period": "Jan 2025 to Present",
+      "notice_period": "",
+      "description": "Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage. Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management. Validate Athlete Record identity data across two versions (v1 and v2) and the Deterministic Gateway. Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, managing test cases and execution with the Xray plugin in Jira."
+     },
+     {
+      "role": "Senior Software Test Engineer",
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "type": "Full-time",
+      "period": "Jan 2025 to Present",
+      "notice_period": "",
+      "description": "Engineered the end-to-end test scenario and test case generation flow using AAVA agents and workflows, with Python orchestration connecting the agents and passing data between them. Enabled multi-file uploads in any format, including ZIP archives, with all content stored in Azure Blob Storage. Implemented Python logic to read blob content across file types and merge it into one consolidated context, supplied to the agents as knowledge-base context. Selected models, tuned model parameters per agent and added guardrails and output validation so generated scenarios and test cases stay structured and consistent."
+     },
+     {
+      "role": "Senior Software Test Engineer",
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "type": "Full-time",
+      "period": "Jan 2025 to Present",
+      "notice_period": "",
+      "description": "Designed multi-agent pipelines on AAVA 2.0 that convert Jira stories, attachments and Figma designs into a merged understanding document stored in AWS S3. Standardized conventions across eight AAVA 2.0 workflows covering link fetching, text and image analysis, Excel processing and batch merging. Created a script generation engine that converts Jira manual test steps into executable test cases through AI workflows. Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types, with hierarchical merging in batches of five documents until one final summary remained."
+     },
+     {
+      "role": "Software Test Engineer",
+      "company": "Toshiba Software India Pvt. Ltd.",
+      "type": "Full-time",
+      "period": "Aug 2021 to Dec 2024",
+      "notice_period": "",
+      "description": "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine. Automated TopAccess (web printer configuration) and Elevate Sky (cloud MFP management) suites using Python, Selenium, Pytest and POM, covering three policy types (08 Code, Build Update, Error Code), device onboarding and message-log checks. Analyzed device logs with PuTTY and WinSCP and filed defects with screenshots, logs and reproduction steps, while automation cut manual regression effort."
+     }
+    ],
+    "it_skills": [
+     {
+      "skill": "Playwright",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "TypeScript",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Selenium WebDriver",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Python",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Pytest",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Page Object Model",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Behave BDD",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "PyAutoGUI",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "AAVA agents & workflows",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "CrewAI",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "AI Agents",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Multi-Agent Workflows",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Workflow Orchestration",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Knowledge Base",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "RAG Systems",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "LLM Integration",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Guardrails",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "NVIDIA Nemotron",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Model Selection",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Model Parameters",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Prompt Engineering",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "AI Image-Generation Models",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "GitHub Copilot",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "LLM-driven test case generation",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "AI-assisted debugging",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Adobe Experience Manager",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Adobe Target",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Manual and Functional Testing",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Regression",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Sanity",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "System and Integration Testing",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Test Case Design",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Defect Lifecycle",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Jira",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Xray",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Redmine",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Postman",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "REST APIs",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "Requests",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     },
+     {
+      "skill": "GitHub REST API",
+      "version": "",
+      "last_used": "",
+      "experience": ""
+     }
+    ],
+    "project_descriptions": [
+     {
+      "name": "DSG Sports Application",
+      "client": "DSG Sports",
+      "duration": "Jan 2025 to Present",
+      "description": "Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage. Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management. Validate Athlete Record identity data across two versions (v1 and v2) and the Deterministic Gateway. Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, managing test cases and execution with the Xray plugin in Jira.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Playwright",
+       "TypeScript",
+       "GitHub Copilot",
+       "Adobe Experience Manager",
+       "Adobe Target",
+       "Jira Xray"
+      ]
+     },
+     {
+      "name": "Essilor — AI-Driven Test Generation",
+      "client": "Essilor",
+      "duration": "Jan 2025 to Present",
+      "description": "Engineered the end-to-end test scenario and test case generation flow using AAVA agents and workflows, with Python orchestration connecting the agents and passing data between them. Enabled multi-file uploads in any format, including ZIP archives, with all content stored in Azure Blob Storage. Implemented Python logic to read blob content across file types and merge it into one consolidated context, supplied to the agents as knowledge-base context. Selected models, tuned model parameters per agent and added guardrails and output validation so generated scenarios and test cases stay structured and consistent.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Python",
+       "AAVA agents & workflows",
+       "Azure Blob Storage",
+       "Knowledge Base",
+       "LLMs",
+       "REST APIs"
+      ]
+     },
+     {
+      "name": "HP QAma — AI-Powered QA Platform",
+      "client": "HP Inc.",
+      "duration": "Jan 2025 to Present",
+      "description": "Designed multi-agent pipelines on AAVA 2.0 that convert Jira stories, attachments and Figma designs into a merged understanding document stored in AWS S3. Standardized conventions across eight AAVA 2.0 workflows covering link fetching, text and image analysis, Excel processing and batch merging. Created a script generation engine that converts Jira manual test steps into executable test cases through AI workflows. Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types, with hierarchical merging in batches of five documents until one final summary remained.",
+      "role_description": "Senior Software Test Engineer",
+      "skills_used": [
+       "Python",
+       "AAVA 2.0",
+       "CrewAI",
+       "AWS S3",
+       "GitHub REST API",
+       "Jira REST API",
+       "Figma REST API",
+       "Azure Blob Storage"
+      ]
+     },
+     {
+      "name": "RK Testing Studio",
+      "client": "",
+      "duration": "",
+      "description": "AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "Playwright",
+       "Appium",
+       "NVIDIA Nemotron",
+       "LLMs",
+       "prompt engineering",
+       "guardrails"
+      ]
+     },
+     {
+      "name": "RK Code Studio",
+      "client": "",
+      "duration": "",
+      "description": "AI coding studio for repository-aware code generation, file editing, debugging, test execution and GitHub workflows.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "code-generation LLMs",
+       "NVIDIA Nemotron",
+       "repository-aware RAG",
+       "model parameter tuning"
+      ]
+     },
+     {
+      "name": "Personal Partner App",
+      "client": "",
+      "duration": "",
+      "description": "AI personal assistant with contextual conversations, personalized responses and intelligent assistance, backed by a knowledge base and safety guardrails.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "Generative AI",
+       "NVIDIA Nemotron",
+       "LLMs",
+       "RAG",
+       "guardrails"
+      ]
+     },
+     {
+      "name": "AI eBook Generator",
+      "client": "",
+      "duration": "",
+      "description": "AI platform for eBook and coloring-book creation: stories, chapters, illustrations, coloring pages, cover images and automated content generation.",
+      "role_description": "Creator",
+      "skills_used": [
+       "Python",
+       "Streamlit",
+       "multiple LLMs",
+       "AI image-generation models",
+       "model parameter tuning"
+      ]
+     }
+    ],
+    "education": [
+     {
+      "degree": "Bachelor's Degree in Computer Science",
+      "institute": "Aditanar College of Arts & Science, Virapandianpatnam",
+      "year": "2020",
+      "course_type": "Full Time"
+     }
+    ],
+    "certifications": [
+     "Claude Associate Certification",
+     "Data Science & Machine Learning — Rajalakshmi Eduverse",
+     "Software Testing & Automation — Q-Spider Institutions"
+    ],
+    "accomplishments": [
+     "Built Playwright + TypeScript automation suites for DSG Sports application at Ascendion Engineering",
+     "Engineered end-to-end AI-driven test scenario and case generation flow using AAVA agents and workflows for Essilor",
+     "Designed multi-agent pipelines on AAVA 2.0 converting Jira stories, attachments and Figma designs into merged understanding documents for HP QAma",
+     "Created script generation engine converting Jira manual test steps into executable test cases through AI workflows",
+     "Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types with hierarchical batch merging",
+     "Automated TopAccess and Elevate Sky suites using Python, Selenium, Pytest and POM at Toshiba Software India",
+     "Creator of four live AI applications on Streamlit: RK Testing Studio, RK Code Studio, Personal Partner App and AI eBook Generator"
+    ],
+    "career_profile": {
+     "industry": "",
+     "department": "",
+     "role_category": "",
+     "job_role": "",
+     "desired_job_type": "Permanent",
+     "desired_employment_type": "Full Time",
+     "desired_shift": "",
+     "desired_location": ""
+    },
+    "personal_details": {
+     "date_of_birth": "",
+     "gender": "",
+     "permanent_address": "",
+     "hometown": "",
+     "pin_code": ""
+    },
+    "languages": [
+     {
+      "language": "English",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     },
+     {
+      "language": "Tamil",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     },
+     {
+      "language": "Kannada",
+      "proficiency": "",
+      "read": true,
+      "write": true,
+      "speak": true
+     }
+    ],
+    "preferred_job_roles": [],
+    "preferred_industry": []
+   },
+   "basics": {
+    "name": "Karthik R",
+    "current_role": "Senior Software Test Engineer",
+    "current_company": "Ascendion Engineering Pvt. Ltd.",
+    "location": "Tuticorin, Tamil Nadu, India",
+    "total_experience": "5+ Years",
+    "notice_period": "",
+    "current_ctc": "",
+    "email": "karthikmca6622@gmail.com",
+    "phone": "+91 9944194787"
+   },
+   "photo": null,
+   "created_at": "2026-12-09T05:28:07.975Z",
+   "updated_at": "2026-12-09T05:28:07.975Z"
   }
  },
  "jds": {},
@@ -3103,8 +3634,12 @@
    "id": "31848458-2d0a-45b6-bfd8-bbbac2c67024",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "naukri",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "naukri_id": "5427efe9-7c2d-4210-9659-837034364f8a",
+    "updated": false,
+    "partial": true
+   },
    "error": "",
    "created_at": "2026-12-09T05:26:39.958Z"
   }

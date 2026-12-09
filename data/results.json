@@ -3671,6 +3671,13 @@
    "operation": "improve",
    "model": "ai",
    "error": "That project has no bullet points to improve."
+  },
+  {
+   "at": "2026-12-09T08:24:03.053Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 3145
   }
  ]
 }

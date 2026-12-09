@@ -1236,6 +1236,405 @@
    },
    "ai": true,
    "created_at": "2026-12-09T05:22:32.508Z"
+  },
+  "b428f532-27ca-4ab6-87ac-9203d9b41a51": {
+   "id": "b428f532-27ca-4ab6-87ac-9203d9b41a51",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "4ece3e6d-806c-4403-9502-8b1fa83a218f",
+   "mode": "detailed",
+   "score": 58,
+   "report": {
+    "score": 58,
+    "mode": "job_specific",
+    "categories": {
+     "parsing": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Readable text can be extracted",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "No garbled or unsupported characters",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Lines are a sensible length (no broken or merged text)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Resume is real text, not a scanned image",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Length is 1 to 3 pages",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "structure": {
+      "score": 0,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Has an Experience or Projects section",
+        "passed": false,
+        "points": 0,
+        "max": 6
+       },
+       {
+        "check": "Has an Education section",
+        "passed": false,
+        "points": 0,
+        "max": 4
+       },
+       {
+        "check": "Has a Skills section",
+        "passed": false,
+        "points": 0,
+        "max": 5
+       },
+       {
+        "check": "Has a Summary section",
+        "passed": false,
+        "points": 0,
+        "max": 3
+       },
+       {
+        "check": "Uses clearly labelled section headings (4 or more)",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       }
+      ]
+     },
+     "completeness": {
+      "score": 10,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Email address present",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Phone number present",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Professional link (LinkedIn, GitHub or portfolio)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Dates are given for roles or education",
+        "passed": false,
+        "points": 0,
+        "max": 4
+       },
+       {
+        "check": "Summary is substantial (20+ words)",
+        "passed": false,
+        "points": 0,
+        "max": 3
+       },
+       {
+        "check": "Has projects, certifications or achievements",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Has extra sections that add context (languages, volunteering, publications, training)",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Enough content overall (250+ words)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "clarity": {
+      "score": 13,
+      "max": 15,
+      "checks": [
+       {
+        "check": "Uses bullet points for achievements",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Sentences are concise",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Avoids weak phrases ('responsible for', 'worked on', 'etc.')",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Avoids first-person phrasing",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "No long ALL-CAPS passages",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Concise: under about 1,100 words",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "keywords": {
+      "score": 15,
+      "max": 25,
+      "checks": [
+       {
+        "check": "Required skills found: 3/8",
+        "passed": false,
+        "points": 10,
+        "max": 25
+       },
+       {
+        "check": "Bullets start with strong action verbs",
+        "passed": false,
+        "points": 7.7,
+        "max": 8
+       },
+       {
+        "check": "Some achievements are quantified with real numbers",
+        "passed": true,
+        "points": 8,
+        "max": 8
+       },
+       {
+        "check": "Skills section lists 8+ distinct skills",
+        "passed": false,
+        "points": 0,
+        "max": 5
+       },
+       {
+        "check": "Enough achievement bullets (8+)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       }
+      ],
+      "label": "Keywords & content (job-specific)",
+      "job_keyword_score": 10
+     }
+    },
+    "missing_sections": [
+     "summary",
+     "experience",
+     "education",
+     "skills",
+     "projects",
+     "certifications"
+    ],
+    "formatting_issues": [],
+    "keyword_detail": {
+     "matching": [
+      "Python",
+      "Selenium",
+      "SQL",
+      "AWS",
+      "Playwright",
+      "Jira",
+      "Postman"
+     ],
+     "missing_required": [
+      "Java",
+      "CI/CD",
+      "Git",
+      "Linux",
+      "API Testing"
+     ],
+     "missing_preferred": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Jenkins",
+      "Docker"
+     ],
+     "required_coverage": 38,
+     "weighted_total": 34,
+     "weighted_got": 14
+    },
+    "disclaimer": "This is an estimated compatibility score from RK Resume AI's own rubric. It is not an official score from Naukri, Workday, Greenhouse or any other ATS vendor, and real systems may parse your resume differently.",
+    "rubric_version": "1.0",
+    "general_score": 63,
+    "job_title": "automation engineer",
+    "requirements": {
+     "title": "automation engineer",
+     "required_skills": [
+      "Python",
+      "Java",
+      "Selenium",
+      "SQL",
+      "CI/CD",
+      "Git",
+      "Linux",
+      "API Testing"
+     ],
+     "preferred_skills": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "AWS",
+      "Playwright",
+      "Jira"
+     ],
+     "tools": [
+      "Selenium",
+      "Jenkins",
+      "Git",
+      "Docker",
+      "Jira",
+      "Postman"
+     ],
+     "domain": [],
+     "responsibilities": [],
+     "education": [],
+     "min_experience_years": null
+    },
+    "job_description": ""
+   },
+   "advice": {
+    "strengths": [
+     "Resume includes a professional summary, experience, education, skills, projects, certifications, and languages sections.",
+     "Dates are provided for roles and education.",
+     "Skills section lists many distinct skills across automation, AI, testing, cloud, and languages.",
+     "Experience bullets begin with strong action verbs such as Build, Own, Validate, Engineered, Enabled, Implemented, Designed, Standardized, Created, Delivered, Executed, Automated, Analyzed, and Filed.",
+     "No long ALL-CAPS passages are present in body text."
+    ],
+    "issues": [
+     "Section headings use spaced capital letters (P R O F E S S I O N A L S U M M A R Y) rather than clearly labelled standard headings.",
+     "Summary is present but may be shorter than 20 words depending on how spaced headings are parsed; it should be substantial and clearly labelled.",
+     "Required skills found: 3/8, indicating several job-required skills are missing from the resume.",
+     "Missing sections relative to the scoring engine include summary, experience, education, skills, projects, and certifications, despite some content being present under non-standard headings.",
+     "No extra sections beyond languages are included to add context such as volunteering, publications, or training."
+    ],
+    "keyword_suggestions": [
+     "Playwright",
+     "TypeScript",
+     "Selenium",
+     "Python",
+     "Pytest",
+     "Agentic AI",
+     "RAG",
+     "LLM",
+     "CrewAI",
+     "Jira",
+     "Xray",
+     "AWS",
+     "Azure",
+     "Adobe Experience Manager",
+     "Adobe Target",
+     "API",
+     "Agile",
+     "SDLC",
+     "STLC"
+    ],
+    "recommendations": [
+     {
+      "area": "Formatting",
+      "severity": "high",
+      "issue": "Section headings are written with spaced capital letters (P R O F E S S I O N A L S U M M A R Y), which may not be recognized as clearly labelled section headings by ATS or scoring engines.",
+      "why": "Clearly labelled headings help parsers and recruiters identify sections quickly and improve ATS compatibility.",
+      "how": "Replace spaced headings with standard single-line headings such as Professional Summary, Core Skills, Professional Experience, Live AI Projects, Education, Certifications, and Languages.",
+      "suggested_wording": "Professional Summary"
+     },
+     {
+      "area": "Summary",
+      "severity": "high",
+      "issue": "The summary section may not meet the 20+ word requirement or may be missed due to heading formatting.",
+      "why": "A substantial summary quickly communicates seniority, domain, and value to recruiters and scoring engines.",
+      "how": "Rewrite the summary under a clear heading and ensure it contains at least 20 words describing years of experience, key domains, and major strengths.",
+      "suggested_wording": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, specializing in Selenium + Python + Pytest and Playwright + TypeScript automation, plus Python-driven Agentic AI engineering for AI agents, multi-agent workflows, RAG systems, and LLM integrations."
+     },
+     {
+      "area": "Skills",
+      "severity": "high",
+      "issue": "Only 3 of 8 required skills were found in the resume.",
+      "why": "Missing required skills can cause the resume to fail keyword screening and lower relevance scores.",
+      "how": "Review the target job description and add the missing required skills to the Skills section only if you genuinely possess them.",
+      "suggested_wording": "[Add missing required skills from the job description here]"
+     },
+     {
+      "area": "Experience",
+      "severity": "medium",
+      "issue": "Experience exists but the scoring engine did not recognize it, likely due to non-standard heading formatting.",
+      "why": "Experience is a core section for demonstrating career progression and relevant responsibilities.",
+      "how": "Use a standard heading Professional Experience and list roles in reverse chronological order with employer, title, location, dates, and achievement bullets.",
+      "suggested_wording": "Professional Experience"
+     },
+     {
+      "area": "Education",
+      "severity": "medium",
+      "issue": "Education exists but may not be recognized due to heading formatting.",
+      "why": "Education verifies foundational qualifications and is often a required section.",
+      "how": "Use a standard heading Education and include degree, institution, location, graduation year, and percentage or grade if available.",
+      "suggested_wording": "Bachelor's Degree in Computer Science — Aditanar College of Arts & Science, Virapandianpatnam | 86% | 2017 – 2020"
+     },
+     {
+      "area": "Projects",
+      "severity": "medium",
+      "issue": "Projects exist under L I V E A I P R O J E C T S but may not be recognized due to heading formatting.",
+      "why": "Projects demonstrate practical application of AI and automation skills beyond employment.",
+      "how": "Use a standard heading Projects and include project name, link, description, tech stack, and outcomes.",
+      "suggested_wording": "Projects"
+     },
+     {
+      "area": "Certifications",
+      "severity": "medium",
+      "issue": "Certifications exist but may not be recognized due to heading formatting.",
+      "why": "Certifications validate specialized knowledge and can differentiate candidates.",
+      "how": "Use a standard heading Certifications and list certification name, issuer, and date or status.",
+      "suggested_wording": "Certifications"
+     },
+     {
+      "area": "Extra Sections",
+      "severity": "low",
+      "issue": "No extra sections such as volunteering, publications, training, or honors are included beyond Languages.",
+      "why": "Extra sections add context, demonstrate initiative, and can improve profile completeness.",
+      "how": "Add a Volunteering, Training, Publications, or Languages section if you have relevant items to include.",
+      "suggested_wording": "Languages: English, Tamil, Kannada"
+     }
+    ]
+   },
+   "ai": true,
+   "created_at": "2026-12-09T05:23:31.486Z"
   }
  },
  "matches": {
@@ -2691,8 +3090,12 @@
    "id": "5b317087-a11d-437b-8faa-bd08c857db00",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "ats",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "analysis_id": "b428f532-27ca-4ab6-87ac-9203d9b41a51",
+    "score": 58,
+    "ai": true
+   },
    "error": "",
    "created_at": "2026-12-09T05:23:16.020Z"
   }

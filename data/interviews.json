@@ -1492,11 +1492,39 @@
     }
    },
    "saved": [],
-   "status": "in_progress",
+   "status": "completed",
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "tokens": 2989,
    "created_at": "2026-12-09T11:20:39.230Z",
-   "updated_at": "2026-12-09T11:21:40.842Z"
+   "updated_at": "2026-12-09T11:21:56.780Z",
+   "report": {
+    "average": 0,
+    "readiness": "Needs more practice",
+    "by_category": {
+     "hr": 0
+    },
+    "answered": 1,
+    "total": 8,
+    "summary": "You completed a mock interview for an Agentic AI Automation Engineer role requiring 4–6 years of experience. Your overall average score is 0, with an HR category score of 0. This is a starting point, and focused preparation can help you improve.",
+    "strengths": [
+     "Experience transitioning from manual casino-game testing to AI agent development",
+     "Background spanning Fabzen Technologies and Ascendion",
+     "Exposure to the AAVA platform"
+    ],
+    "focus_areas": [
+     "HR interview responses",
+     "Articulating specific gaps and growth in previous work",
+     "Communicating career transitions clearly"
+    ],
+    "study_plan": [
+     "Draft a concise answer explaining the gap in your previous work and how you addressed it",
+     "Practice describing your move from manual testing to AI automation in under two minutes",
+     "Record yourself answering HR-style questions and review for clarity and confidence",
+     "Prepare specific examples of AI agents you built on the AAVA platform",
+     "Schedule a follow-up mock interview focused on HR and behavioral questions"
+    ],
+    "at": "2026-12-09T11:21:53.072Z"
+   }
   }
  }
 }

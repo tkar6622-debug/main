@@ -305,11 +305,39 @@
     }
    },
    "saved": [],
-   "status": "in_progress",
+   "status": "completed",
    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
    "tokens": 3145,
    "created_at": "2026-12-09T08:24:04.526Z",
-   "updated_at": "2026-12-09T08:24:18.986Z"
+   "updated_at": "2026-12-09T08:25:46.739Z",
+   "report": {
+    "average": 3,
+    "readiness": "Needs more practice",
+    "by_category": {
+     "project": 3
+    },
+    "answered": 1,
+    "total": 5,
+    "summary": "You completed a mock interview for a QA Automation Engineer role at the 4–6 year level. Your average score was 3 across all categories. Continue building your Playwright TypeScript experience to strengthen your profile.",
+    "strengths": [
+     "Completed a structured mock interview",
+     "Demonstrated experience with Playwright and TypeScript",
+     "Discussed authentication flows including MFA, login, logout, and session management"
+    ],
+    "focus_areas": [
+     "Project ownership and depth",
+     "End-to-end test coverage strategy",
+     "Communicating technical architecture clearly"
+    ],
+    "study_plan": [
+     "Document your current Secure Athlete test suite architecture",
+     "Write a case study on MFA and session management test coverage",
+     "Practice explaining your test framework design decisions out loud",
+     "Review Playwright best practices for authentication and session handling",
+     "Mock another interview focused on project ownership questions"
+    ],
+    "at": "2026-12-09T08:25:42.925Z"
+   }
   }
  }
 }

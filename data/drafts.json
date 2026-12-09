@@ -113,6 +113,120 @@
    "history": [],
    "created_at": "2026-12-09T10:36:35.193Z",
    "updated_at": "2026-12-09T10:36:35.193Z"
+  },
+  "21c7fe83-3a9d-4bc2-b3a1-fd75b6288fb5": {
+   "id": "21c7fe83-3a9d-4bc2-b3a1-fd75b6288fb5",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": null,
+   "title": "Improved resume",
+   "template": "tech_lead_pro",
+   "content": {
+    "name": "SILJI PRAKASH",
+    "headline": "Automation Engineer",
+    "contact": {
+     "email": "siljiprakash@gmail.com",
+     "phone": "9496420623",
+     "location": "No 12, Ramyams Apartment, Thanisandra, Bangalore",
+     "links": [
+      "https://www.linkedin.com/in/siljiprakash"
+     ]
+    },
+    "summary": "Passionate Game and Manual Tester with 3+ years of experience in functional testing, now transitioning into automation engineering. Skilled at identifying critical bugs, enhancing user experiences, and building automation frameworks. Proficient in Agile testing, SDLC, and STLC, with a strong understanding of the gaming industry and a player-focused mindset. Thrives in collaborative environments, ensuring seamless, engaging, and defect-free applications. Dedicated to delivering top-quality experiences while expanding expertise in automation tools and frameworks.",
+    "experience": [
+     {
+      "company": "Ascendion",
+      "title": "Agentic AI Automation Engineer",
+      "location": "",
+      "start": "November 2025",
+      "end": "Present",
+      "bullets": [
+       "Built and tested AI-powered automation solutions on the AAVA (Agentic AI Automation) platform.",
+       "Designed, tested, and validated AI Agents for QA and business automation workflows.",
+       "Created and optimized multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "Leveraged Large Language Models (LLMs) to enable intelligent automation and natural language interactions.",
+       "Integrated and validated Knowledge Bases to ensure AI agents retrieve accurate and context-aware information.",
+       "Configured and tested Guardrails to enforce AI safety, response quality, validation rules, and compliance.",
+       "Developed and tested AI tools that enable intelligent agent interactions and workflow execution.",
+       "Automated end-to-end test scenarios using Playwright and Python.",
+       "Converted manual test cases into scalable automation test suites.",
+       "Troubleshot automation failures, analyzed AI agent behavior, and optimized workflow execution for improved reliability and performance.",
+       "Collaborated with QA, developers, and product teams to ensure the quality, accuracy, and efficiency of AI-powered automation solutions."
+      ]
+     },
+     {
+      "company": "Fabzen Technologies",
+      "title": "Manual Tester",
+      "location": "",
+      "start": "March 2023",
+      "end": "November 2025",
+      "bullets": [
+       "Conducted functional, regression, and compliance testing for online casino games (slots & table games).",
+       "Identified, documented, and tracked bugs using JIRA.",
+       "Performed cross-platform testing (mobile, web, desktop).",
+       "Collaborated with developers/designers to resolve issues before deployment.",
+       "Reviewed and analyzed requirement specifications.",
+       "Created and executed test cases based on requirements.",
+       "Built maintenance test suites and dashboards in JIRA.",
+       "Produced task reports highlighting executions and major bugs.",
+       "Interacted with task leads to minimize risks during testing."
+      ]
+     }
+    ],
+    "education": [
+     {
+      "institution": "Sree Buddha College of Engineering and Technology of Women",
+      "degree": "Bachelor of Technology",
+      "start": "2014",
+      "end": "2018",
+      "details": "Grade: 70%"
+     }
+    ],
+    "skills": [
+     {
+      "group": "Testing Methodologies",
+      "items": [
+       "SDLC",
+       "STLC",
+       "Bug Life Cycle",
+       "Regression Testing",
+       "Smoke & Sanity Testing",
+       "Functional & Non-Functional Testing",
+       "Game Testing"
+      ]
+     },
+     {
+      "group": "Automation Tools & Languages",
+      "items": [
+       "Playwright",
+       "Python",
+       "Git",
+       "Jenkins CI/CD",
+       "API testing using Postman"
+      ]
+     },
+     {
+      "group": "Bug Tracking & Collaboration",
+      "items": [
+       "JIRA",
+       "Test Plan creation",
+       "End-to-End Testing",
+       "Testrail"
+      ]
+     }
+    ],
+    "projects": [],
+    "certifications": [
+     "Manual Testing and SQL – Besant Technologies",
+     "Automation Testing – Grotech"
+    ],
+    "achievements": [],
+    "languages": []
+   },
+   "kind": "builder",
+   "version_no": 1,
+   "history": [],
+   "created_at": "2026-12-09T10:40:16.845Z",
+   "updated_at": "2026-12-09T10:40:16.845Z"
   }
  },
  "improve": {

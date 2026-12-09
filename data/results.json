@@ -3697,6 +3697,13 @@
    "operation": "interview_chat",
    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
    "tokens": 519
+  },
+  {
+   "at": "2026-12-09T08:25:45.360Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview_report",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 431
   }
  ]
 }

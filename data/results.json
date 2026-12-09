@@ -2455,8 +2455,13 @@
    "id": "4ea1c32f-ab51-4677-b26f-bc6d532df7ed",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "interview",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "session_id": "8cfc192f-4c3c-4bf2-878d-df0b18e9dfea",
+    "count": 10,
+    "requested": 10,
+    "partial": false
+   },
    "error": "",
    "created_at": "2026-12-09T12:29:57.472Z"
   }

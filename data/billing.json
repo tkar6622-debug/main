@@ -438,6 +438,14 @@
    "target": "versions/bf2cf3ac-c148-48cf-bc53-a78bdc3a8fc8",
    "detail": "",
    "created_at": "2026-12-09T10:17:37.056Z"
+  },
+  {
+   "id": "d39a63b8-0221-4824-8a5e-29d5b8b2f3a7",
+   "actor": "3550006e-4395-4ff3-8917-6d670075e479",
+   "action": "delete_record",
+   "target": "versions/42c98ba0-e9bc-4c84-85bb-58217d617d6b",
+   "detail": "",
+   "created_at": "2026-12-09T10:17:40.147Z"
   }
  ]
 }

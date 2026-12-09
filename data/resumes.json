@@ -534,10 +534,152 @@
     "needs_ocr": false,
     "parse_notes": []
    },
-   "structured": null,
+   "structured": {
+    "name": "KARTHIK R",
+    "headline": "Senior Software Test Engineer | QA Automation & Agentic AI",
+    "contact": {
+     "email": "karthikmca6622@gmail.com",
+     "phone": "+91 9944194787",
+     "location": "Tuticorin, Tamil Nadu, India",
+     "links": [
+      "linkedin.com/in/karthik-r-999a21197",
+      "https://www.linkedin.com/in/karthik-r-999a21197"
+     ]
+    },
+    "summary": "Quality engineer with 5+ years across web, cloud, embedded and enterprise platforms, spanning manual testing, Playwright/Selenium automation and Agentic AI-driven QA. Currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering. Delivered AI-driven test generation for Essilor and an AI QA platform for HP QAma using AAVA agents, multi-agent workflows, knowledge bases and guardrails over Azure Blob Storage and AWS S3. Hands-on with RAG systems, multiple LLMs (including NVIDIA Nemotron) and model parameter tuning, and creator of four live AI products built on Streamlit.",
+    "experience": [
+     {
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "title": "Senior Software Test Engineer",
+      "location": "",
+      "start": "Jan 2025",
+      "end": "Present",
+      "bullets": [
+       "Project 1: DSG Sports Application CURRENT PROJECT Tech: Playwright, TypeScript, GitHub Copilot (VS Code), Adobe Experience Manager, Adobe Target, Jira Xray",
+       "Build and maintain Playwright + TypeScript test suites with GitHub Copilot in VS Code, speeding up script authoring and coverage",
+       "Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management",
+       "Validate Athlete Record identity records across two versions (v1 and v2) and the Deterministic Gateway",
+       "Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, tracking test cases and execution with the Xray plugin in Jira Project 2: Essilor — AI-Driven Test Generation PHILIPPINES CLIENT Tech: Python, AAVA agents & workflows, Azure Blob Storage, Knowledge Base, LLMs, REST APIs",
+       "Engineered the complete test scenario and test case generation flow with AAVA agents and workflows, using Python orchestration to connect the agents and pass data between them",
+       "Enabled multi-file uploads in any format, including ZIP archives, with all content stored in Azure Blob Storage",
+       "Implemented Python logic that reads blob content across file types, merges it into one consolidated context and feeds it to the agents as knowledge-base context",
+       "Selected models, tuned model parameters per agent and added guardrails and output validation to keep generated scenarios and test cases structured and consistent Project 3: HP QAma — AI-Powered QA Platform CLIENT: HP INC. | TEAM OF 5 Tech: Python, AAVA 2.0, CrewAI, AWS S3, GitHub / Jira / Figma REST APIs, Azure Blob Storage",
+       "Designed multi-agent pipelines on AAVA 2.0 that convert Jira stories, attachments and Figma designs into a merged understanding document stored in AWS S3",
+       "Standardized conventions across eight AAVA 2.0 workflows covering link fetching, text and image analysis, Excel processing and batch merging",
+       "Created a script generation engine that turns Jira manual test steps into executable test cases through AI workflows",
+       "Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types, plus hierarchical merging in batches of five documents until one final summary remained"
+      ]
+     },
+     {
+      "company": "Toshiba Software India Pvt. Ltd.",
+      "title": "Bangalore, Software Test Engineer",
+      "location": "",
+      "start": "Aug 2021",
+      "end": "Dec 2024",
+      "bullets": [
+       "Tech: Embedded MFP software and cloud platforms | Python, Selenium, Pytest, POM, Redmine",
+       "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine",
+       "Scripted TopAccess (web printer configuration) and Elevate Sky (cloud MFP management) suites in Python, Selenium, Pytest and POM, covering three policy types (08 Code, Build Update, Error Code), device onboarding and message- log checks",
+       "Analyzed device logs with PuTTY and WinSCP and filed defects with screenshots, logs and reproduction steps, cutting manual regression effort through automation A I P R O J E C T S RK Testing Studio | aitestingstudio.streamlit.app/ AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting Tech: Python, Streamlit, Playwright, Appi"
+      ]
+     }
+    ],
+    "education": [
+     {
+      "institution": "Aditanar College of Arts & Science",
+      "degree": "Bachelor's Degree in Computer Science",
+      "start": "2017",
+      "end": "2020",
+      "details": ""
+     }
+    ],
+    "skills": [
+     {
+      "group": "Core Skills",
+      "items": [
+       "Playwright (TypeScript)",
+       "Selenium WebDriver",
+       "Pytest",
+       "Page Object Model (POM)",
+       "Behave BDD",
+       "Python",
+       "AAVA agents",
+       "CrewAI",
+       "Multi-Agent Orchestration",
+       "Agent & Workflow Design",
+       "Knowledge",
+       "Base",
+       "RAG Systems",
+       "Guardrails",
+       "REST API Integration",
+       "Model Selection",
+       "Model Parameters (temperature",
+       "top-p",
+       "max tokens)",
+       "Prompt Engineering",
+       "AI Image-Generation Models",
+       "GitHub Copilot (VS Code)",
+       "LLM-driven test case",
+       "scenario and script generation",
+       "AI-assisted",
+       "Adobe Experience Manager (AEM)",
+       "Adobe Target (personalization testing)",
+       "Jira",
+       "Xray",
+       "Redmine",
+       "Test Case Design",
+       "Defect Lifecycle",
+       "Regression",
+       "Functional",
+       "Sanity",
+       "System and",
+       "Azure Blob Storage",
+       "AWS S3",
+       "GitHub REST API",
+       "Postman",
+       "Requests (Python)",
+       "REST APIs",
+       "TypeScript",
+       "SQL",
+       "VS Code",
+       "PyCharm",
+       "GitHub",
+       "SQLite",
+       "PuTTY",
+       "WinSCP",
+       "Agile/Scrum",
+       "SDLC",
+       "STLC",
+       "BDD",
+       "TDD"
+      ]
+     }
+    ],
+    "projects": [],
+    "certifications": [
+     "Claude Associate Certification",
+     "Claude Architect Certification — currently preparing",
+     "Data Science & Machine Learning — Rajalakshmi Eduverse (Apr 2023 – Jan 2024)",
+     "Software Testing & Automation — Q-Spider Institutions (Apr 2021 – Aug 2021)"
+    ],
+    "achievements": [],
+    "languages": [
+     "English",
+     "Tamil",
+     "Kannada",
+     "Links: https://karthik6622.github.io/PYTHON/",
+     "https://www.linkedin.com/in/karthik-r-999a21197",
+     "https://aitestingstudio.streamlit.app/",
+     "https://aibookgenerator.streamlit.app/",
+     "https://personalpartner.streamlit.app/",
+     "https://aicodestudio.streamlit.app/"
+    ]
+   },
    "source": "text",
    "photo": null,
-   "created_at": "2026-12-09T08:23:19.779Z"
+   "created_at": "2026-12-09T08:23:19.779Z",
+   "structured_src": "rules",
+   "structured_at": "2026-12-09T08:23:43.443Z"
   }
  }
 }

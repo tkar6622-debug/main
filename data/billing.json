@@ -465,6 +465,24 @@
    "ref": "test_8c0fa9dc-2212-4318-a50d-acc807bd277e_pay",
    "balance_after": 6,
    "at": "2026-12-09T10:41:41.817Z"
+  },
+  {
+   "id": "1eef23b5-c0c6-4caf-855c-994f5b58e9b1",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -2,
+   "ref": "tpl:5565a3d1-9bd6-4db0-8c2d-7b820c8f87be:ivy_league",
+   "balance_after": 4,
+   "at": "2026-12-09T10:47:03.716Z"
+  },
+  {
+   "id": "99972213-6aff-4bf6-ab64-74d26202b4d0",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "download",
+   "change": 0,
+   "ref": "SILJI-PRAKASH.pdf",
+   "balance_after": 4,
+   "at": "2026-12-09T10:47:03.716Z"
   }
  ],
  "audit": [

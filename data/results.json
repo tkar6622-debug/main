@@ -3720,6 +3720,29 @@
    "operation": "interview_chat",
    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
    "tokens": 168
+  },
+  {
+   "at": "2026-12-09T08:41:35.408Z",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 0,
+   "error": "Expected ',' or ']' after array element in JSON at position 597 (line 1 column 598)"
+  },
+  {
+   "at": "2026-12-09T08:41:35.408Z",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 3022
+  },
+  {
+   "at": "2026-12-09T08:41:35.408Z",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 0,
+   "error": "Expected ',' or ']' after array element in JSON at position 579 (line 1 column 580)"
   }
  ]
 }

@@ -422,6 +422,14 @@
    "target": "resumes/4ece3e6d-806c-4403-9502-8b1fa83a218f",
    "detail": "",
    "created_at": "2026-12-09T10:17:24.086Z"
+  },
+  {
+   "id": "3941398b-d267-4da8-945d-10473523d246",
+   "actor": "3550006e-4395-4ff3-8917-6d670075e479",
+   "action": "delete_record",
+   "target": "versions/b7c10e9e-a71e-4128-a660-2bf43f4834a5",
+   "detail": "",
+   "created_at": "2026-12-09T10:17:33.540Z"
   }
  ]
 }

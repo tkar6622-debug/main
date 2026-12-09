@@ -3647,8 +3647,13 @@
    "id": "83d9e0be-86ad-4a5f-95fb-dd07e852994c",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "interview",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "session_id": "9ed458f2-ed42-465f-8d0c-98a1cc04fed7",
+    "count": 5,
+    "requested": 5,
+    "partial": false
+   },
    "error": "",
    "created_at": "2026-12-09T08:23:49.313Z"
   }

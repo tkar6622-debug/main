@@ -483,6 +483,15 @@
    "ref": "SILJI-PRAKASH.pdf",
    "balance_after": 4,
    "at": "2026-12-09T10:47:03.716Z"
+  },
+  {
+   "id": "6127c690-6cec-477a-81fd-9a4e82a339a0",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "95d514ae-db2f-4c7f-bd24-997d4045fc95",
+   "balance_after": 3,
+   "at": "2026-12-09T10:51:32.471Z"
   }
  ],
  "audit": [

@@ -949,7 +949,276 @@
   }
  },
  "matches": {},
- "naukri": {},
+ "naukri": {
+  "0e502c8f-5472-4ad4-9c0b-754f34b41242": {
+   "id": "0e502c8f-5472-4ad4-9c0b-754f34b41242",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "f46859d8-5201-4c87-9f66-521f19723fb6",
+   "options": {
+    "role": "",
+    "experience": "",
+    "technologies": "",
+    "industry": "",
+    "location": "",
+    "focus": "qa",
+    "limits": {
+     "headline": 120,
+     "summary": 1000,
+     "role_desc": 250,
+     "key_skills": 30
+    }
+   },
+   "sections": {
+    "basics": {
+     "name": "Silji Prakash",
+     "current_role": "Agentic AI Automation Engineer",
+     "current_company": "Ascendion",
+     "location": "Bangalore",
+     "total_experience": "3+ Years",
+     "notice_period": "",
+     "current_ctc": "",
+     "email": "siljiprakash@gmail.com",
+     "phone": "9496420623"
+    },
+    "resume_headline": "Agentic AI Automation Engineer with 3+ Years Experience",
+    "profile_summary": "Passionate Game and Manual Tester with 3+ years of experience in functional testing, now transitioning into automation engineering. Skilled at identifying critical bugs, enhancing user experiences, and building automation frameworks. Proficient in Agile testing, SDLC, and STLC, with a strong understanding of the gaming industry and a player-focused mindset. Thrives in collaborative environments, ensuring seamless, engaging, and defect-free applications. Dedicated to delivering top-quality experiences while expanding expertise in automation tools and frameworks.",
+    "key_skills": [
+     "Playwright",
+     "Python",
+     "Git",
+     "Jenkins CI/CD",
+     "Postman",
+     "JIRA",
+     "Testrail",
+     "SDLC",
+     "STLC",
+     "Bug Life Cycle",
+     "Regression Testing",
+     "Smoke & Sanity Testing",
+     "Functional & Non-Functional Testing",
+     "Game Testing",
+     "API Testing",
+     "Test Plan creation",
+     "End-to-End Testing",
+     "AI Agents",
+     "LLMs",
+     "Knowledge Bases",
+     "Guardrails",
+     "Multi-agent workflows",
+     "Ascendion AAVA platform",
+     "Automation frameworks",
+     "Cross-platform testing",
+     "Mobile testing",
+     "Web testing",
+     "Desktop testing",
+     "Requirement analysis",
+     "Test case creation"
+    ],
+    "employment_description": [
+     {
+      "role": "Agentic AI Automation Engineer",
+      "company": "Ascendion",
+      "type": "Full-time",
+      "period": "November 2025 to Present",
+      "notice_period": "",
+      "description": "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions. Designing, testing, and validating AI Agents for different QA and business automation workflows. Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks. Working with Large Language Models (LLMs) to enable intelligent automation and natural language interactions. Integrating and validating Knowledge Bases to ensure AI agents retrieve accurate and context-aware information. Configuring and testing Guardrails to enforce AI safety, response quality, validation rules, and compliance. Developing and testing AI tools that enable intelligent agent interactions and workflow execution. Automating end-to-end test scenarios using Playwright and Python. Converting manual test cases into scalable automation test suites. Troubleshooting automation failures, analyzing AI agent behavior, and optimizing workflow execution for improved reliability and performance. Collaborating with QA, developers, and product teams to ensure the quality, accuracy, and efficiency of AI-powered automation solutions."
+     },
+     {
+      "role": "Manual Tester",
+      "company": "Fabzen Technologies",
+      "type": "Full-time",
+      "period": "March 2023 to November 2025",
+      "notice_period": "",
+      "description": "Conducted functional, regression, and compliance testing for online casino games (slots & table games). Identified, documented, and tracked bugs using JIRA. Performed cross-platform testing (mobile, web, desktop). Collaborated with developers/designers to resolve issues before deployment. Reviewed and analyzed requirement specifications. Created and executed test cases based on requirements. Built maintenance test suites and dashboards in JIRA. Produced task reports highlighting executions and major bugs. Interacted with task leads to minimize risks during testing."
+     }
+    ],
+    "it_skills": [
+     {
+      "skill": "Playwright",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Python",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Git",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Jenkins CI/CD",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Postman",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "JIRA",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "Testrail",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "SDLC",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "STLC",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "Game Testing",
+      "version": "",
+      "last_used": "November 2025",
+      "experience": "2 Years"
+     },
+     {
+      "skill": "API Testing",
+      "version": "",
+      "last_used": "Present",
+      "experience": "1 Year"
+     },
+     {
+      "skill": "Test Plan creation",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     },
+     {
+      "skill": "End-to-End Testing",
+      "version": "",
+      "last_used": "Present",
+      "experience": "3 Years"
+     }
+    ],
+    "project_descriptions": [
+     {
+      "name": "AAVA (Agentic AI Automation) Platform",
+      "client": "",
+      "duration": "November 2025 to Present",
+      "description": "Building and testing AI-powered automation solutions for QA and business workflows.",
+      "role_description": "Designing, testing, and validating AI Agents for different QA and business automation workflows. Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+      "skills_used": [
+       "Playwright",
+       "Python",
+       "LLMs",
+       "Knowledge Bases",
+       "Guardrails",
+       "Multi-agent workflows",
+       "AI Agents",
+       "JIRA",
+       "Git",
+       "Jenkins CI/CD"
+      ]
+     },
+     {
+      "name": "Online Casino Games Testing",
+      "client": "",
+      "duration": "March 2023 to November 2025",
+      "description": "Functional, regression, and compliance testing for online casino games (slots & table games).",
+      "role_description": "Conducted functional, regression, and compliance testing for online casino games (slots & table games). Identified, documented, and tracked bugs using JIRA. Performed cross-platform testing (mobile, web, desktop).",
+      "skills_used": [
+       "JIRA",
+       "Testrail",
+       "SDLC",
+       "STLC",
+       "Game Testing",
+       "Cross-platform testing",
+       "Mobile testing",
+       "Web testing",
+       "Desktop testing",
+       "Requirement analysis",
+       "Test case creation",
+       "Bug tracking"
+      ]
+     }
+    ],
+    "education": [
+     {
+      "degree": "Bachelor of Technology",
+      "institute": "Sree Buddha College of Engineering and Technology of Women",
+      "year": "2018",
+      "course_type": "Full Time"
+     }
+    ],
+    "certifications": [
+     "Manual Testing and SQL - Besant Technologies",
+     "Automation Testing - Grotech"
+    ],
+    "accomplishments": [],
+    "career_profile": {
+     "industry": "Gaming",
+     "department": "Quality Assurance",
+     "role_category": "Testing",
+     "job_role": "Automation Engineer",
+     "desired_job_type": "Permanent",
+     "desired_employment_type": "Full Time",
+     "desired_shift": "",
+     "desired_location": ""
+    },
+    "personal_details": {
+     "date_of_birth": "",
+     "gender": "",
+     "permanent_address": "",
+     "hometown": "",
+     "pin_code": ""
+    },
+    "languages": [
+     {
+      "language": "English",
+      "proficiency": "Fluent",
+      "read": true,
+      "write": true,
+      "speak": true
+     }
+    ],
+    "preferred_job_roles": [
+     "Automation Engineer",
+     "QA Automation Engineer",
+     "Agentic AI Automation Engineer"
+    ],
+    "preferred_industry": [
+     "Gaming",
+     "IT Services"
+    ]
+   },
+   "basics": {
+    "name": "Silji Prakash",
+    "current_role": "Agentic AI Automation Engineer",
+    "current_company": "Ascendion",
+    "location": "Bangalore",
+    "total_experience": "3+ Years",
+    "notice_period": "",
+    "current_ctc": "",
+    "email": "siljiprakash@gmail.com",
+    "phone": "9496420623"
+   },
+   "photo": null,
+   "created_at": "2026-12-09T11:00:22.782Z",
+   "updated_at": "2026-12-09T11:00:22.782Z"
+  }
+ },
  "jds": {},
  "jobs": {
   "4df66ec3-4361-48ab-b388-b03478145b67": {
@@ -1781,8 +2050,12 @@
    "id": "a5cc48bc-1d8e-4086-9ae2-d8e528c88506",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "naukri",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "naukri_id": "0e502c8f-5472-4ad4-9c0b-754f34b41242",
+    "updated": false,
+    "partial": false
+   },
    "error": "",
    "created_at": "2026-12-09T11:00:02.278Z"
   }

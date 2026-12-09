@@ -548,6 +548,15 @@
    "ref": "71bd12df-f174-4a03-b81f-24b6be824267",
    "balance_after": 50,
    "at": "2026-12-09T11:02:04.547Z"
+  },
+  {
+   "id": "78a9b1ee-4acc-42fa-be4a-11a2d5747d8c",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "apply",
+   "change": 0,
+   "ref": "gh:rubrik:8318071",
+   "balance_after": 50,
+   "at": "2026-12-09T11:03:07.651Z"
   }
  ],
  "audit": [

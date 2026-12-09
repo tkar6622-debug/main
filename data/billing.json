@@ -370,6 +370,16 @@
    "ref": "cd963497-4702-45be-a3c9-5fc14dfc4ed7",
    "balance_after": 0,
    "at": "2026-12-09T08:40:36.080Z"
+  },
+  {
+   "id": "f3e73254-caee-417d-95a4-15900f6a03ab",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "admin",
+   "change": -13,
+   "ref": "admin:3550006e-4395-4ff3-8917-6d670075e479",
+   "note": "",
+   "balance_after": 0,
+   "at": "2026-12-09T10:17:01.686Z"
   }
  ],
  "audit": [
@@ -388,6 +398,14 @@
    "target": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "detail": "-5 (no reason)",
    "created_at": "2026-12-09T05:29:54.634Z"
+  },
+  {
+   "id": "cb9dfe02-1a2a-4e6f-b3a0-9b77b0e3ea75",
+   "actor": "3550006e-4395-4ff3-8917-6d670075e479",
+   "action": "remove_credits",
+   "target": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "detail": "-13 (no reason)",
+   "created_at": "2026-12-09T10:17:01.686Z"
   }
  ]
 }

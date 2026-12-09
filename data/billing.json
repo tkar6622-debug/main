@@ -380,6 +380,15 @@
    "note": "",
    "balance_after": 0,
    "at": "2026-12-09T10:17:01.686Z"
+  },
+  {
+   "id": "1cd9a9a7-b309-40c8-af36-42d87a6217df",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "free_ats",
+   "change": 0,
+   "ref": "3f8c173d-3d30-4522-9e36-ba4e6da8a64b",
+   "balance_after": 0,
+   "at": "2026-12-09T10:25:14.466Z"
   }
  ],
  "audit": [

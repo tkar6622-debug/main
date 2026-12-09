@@ -584,7 +584,7 @@
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "resume_id": null,
    "title": "Improved resume",
-   "template": "consultant",
+   "template": "devops_cloud",
    "content": {
     "name": "SILJI PRAKASH",
     "headline": "Automation Engineer",
@@ -691,7 +691,7 @@
    "version_no": 1,
    "history": [],
    "created_at": "2026-12-09T12:22:48.695Z",
-   "updated_at": "2026-12-09T12:22:48.695Z"
+   "updated_at": "2026-12-09T12:23:44.719Z"
   }
  },
  "improve": {

@@ -361,6 +361,15 @@
    "ref": "83d9e0be-86ad-4a5f-95fb-dd07e852994c",
    "balance_after": 13,
    "at": "2026-12-09T08:23:49.313Z"
+  },
+  {
+   "id": "a3a4592c-92c4-4957-83fd-b120b25e7b04",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "type": "free:free_interviews",
+   "change": 0,
+   "ref": "cd963497-4702-45be-a3c9-5fc14dfc4ed7",
+   "balance_after": 0,
+   "at": "2026-12-09T08:40:36.080Z"
   }
  ],
  "audit": [

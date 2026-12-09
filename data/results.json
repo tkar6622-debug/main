@@ -1776,6 +1776,15 @@
    },
    "error": "",
    "created_at": "2026-12-09T10:52:20.104Z"
+  },
+  "a5cc48bc-1d8e-4086-9ae2-d8e528c88506": {
+   "id": "a5cc48bc-1d8e-4086-9ae2-d8e528c88506",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "kind": "naukri",
+   "status": "running",
+   "result": null,
+   "error": "",
+   "created_at": "2026-12-09T11:00:02.278Z"
   }
  },
  "ai_log": [

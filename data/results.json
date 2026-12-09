@@ -1062,8 +1062,143 @@
    "id": "4d39ebde-9109-40b2-a821-a4194fb4c482",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "improve",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "score": 88,
+    "base": 86,
+    "potential": 88,
+    "applied": [
+     {
+      "id": "ai_bullets_0",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Agentic AI Automation Engineer at Ascendion",
+      "paid": true,
+      "gain": 2,
+      "summary": [
+       "Rewrote 11 of 11 bullets; every fact kept. The rest were already strong."
+      ],
+      "changes": [
+       {
+        "before": "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+        "after": "Built and tested AI-powered automation solutions on the AAVA (Agentic AI Automation) platform."
+       },
+       {
+        "before": "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+        "after": "Designed, tested, and validated AI Agents for QA and business automation workflows."
+       },
+       {
+        "before": "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+        "after": "Created and optimized multi-agent workflows where multiple AI agents collaborate to complete complex tasks."
+       }
+      ],
+      "at": "2026-12-09T10:35:52.759Z"
+     }
+    ],
+    "suggestions": [
+     {
+      "id": "section_order",
+      "kind": "section_order",
+      "title": "Use the recommended section order",
+      "why": "Summary, skills, then experience is the order recruiters and ATS expect.",
+      "impact": 0,
+      "paid": false,
+      "target": "Layout",
+      "locked": false,
+      "detail": [
+       "Reorders sections to: Summary → Skills → Experience → Projects → Education → Certifications → Achievements.",
+       "No text is changed, only the order."
+      ]
+     },
+     {
+      "id": "ai_bullets_1",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Manual Tester at Fabzen Technologies",
+      "impact": 0,
+      "paid": true,
+      "locked": true,
+      "target": "Manual Tester"
+     }
+    ],
+    "tips": [
+     "Keep each role to 4–6 bullets; trim older or minor ones.",
+     "Add real numbers (%, time saved, volume) to your strongest 2–3 bullets — only figures you can stand behind.",
+     "Add a Languages section (and any volunteering or training) — extra sections add context and ATS points."
+    ],
+    "can_undo": true,
+    "mode": "general",
+    "analysis": {
+     "categories": {
+      "parsing": {
+       "score": 20,
+       "max": 20,
+       "label": ""
+      },
+      "structure": {
+       "score": 20,
+       "max": 20,
+       "label": ""
+      },
+      "completeness": {
+       "score": 18,
+       "max": 20,
+       "label": ""
+      },
+      "clarity": {
+       "score": 15,
+       "max": 15,
+       "label": ""
+      },
+      "keywords": {
+       "score": 20,
+       "max": 25,
+       "label": "Content strength (general, not job-specific)"
+      }
+     },
+     "failed": [
+      {
+       "category": "keywords",
+       "check": "Some achievements are quantified with real numbers",
+       "lost": 4.8
+      },
+      {
+       "category": "completeness",
+       "check": "Has extra sections that add context (languages, volunteering, publications, training)",
+       "lost": 2
+      }
+     ],
+     "missing_sections": [
+      "projects"
+     ]
+    },
+    "charged": true,
+    "last": {
+     "id": "ai_bullets_0",
+     "kind": "ai_bullets",
+     "title": "Rewrite achievements — Agentic AI Automation Engineer at Ascendion",
+     "paid": true,
+     "gain": 2,
+     "summary": [
+      "Rewrote 11 of 11 bullets; every fact kept. The rest were already strong."
+     ],
+     "changes": [
+      {
+       "before": "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+       "after": "Built and tested AI-powered automation solutions on the AAVA (Agentic AI Automation) platform."
+      },
+      {
+       "before": "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+       "after": "Designed, tested, and validated AI Agents for QA and business automation workflows."
+      },
+      {
+       "before": "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "after": "Created and optimized multi-agent workflows where multiple AI agents collaborate to complete complex tasks."
+      }
+     ],
+     "at": "2026-12-09T10:35:52.759Z"
+    },
+    "filename": "Silji_Prakash_Asc_Resume (1).docx",
+    "has_photo": false
+   },
    "error": "",
    "created_at": "2026-12-09T10:35:47.704Z"
   }

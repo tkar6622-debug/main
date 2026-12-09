@@ -898,6 +898,291 @@
    "tokens": 4696,
    "created_at": "2026-12-09T11:09:52.458Z",
    "updated_at": "2026-12-09T11:09:52.458Z"
+  },
+  "2f16b478-7f08-4cf1-aa8e-db21d7676b21": {
+   "id": "2f16b478-7f08-4cf1-aa8e-db21d7676b21",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "f46859d8-5201-4c87-9f66-521f19723fb6",
+   "title": "Agentic AI Automation Engineer — Job description interview",
+   "mode": "prep",
+   "preset": "jd",
+   "config": {
+    "role": "Agentic AI Automation Engineer",
+    "level": "4–6 years",
+    "difficulty": "Mixed",
+    "types": [
+     "Mixed Interview"
+    ],
+    "count": 10,
+    "style": "Direct questions",
+    "answer_pref": "short",
+    "duration": 30,
+    "jd": "bank manager interview.opeartion manage of hdfc bank",
+    "focus": [],
+    "deep": true
+   },
+   "profile": {
+    "summary": "Passionate Game and Manual Tester with 3+ years of experience in functional testing, now transitioning into automation engineering. Skilled at identifying critical bugs, enhancing user experiences, and building automation frameworks. Proficient in Agile testing, SDLC, and STLC, with a strong understanding of the gaming industry and a player-focused mindset. Thrives in collaborative environments, ensuring seamless, engaging, and defect-free applications. Dedicated to delivering top-quality experiences while expanding expertise in automation tools and frameworks.",
+    "total_experience": "4 years",
+    "titles": [
+     "Agentic AI Automation Engineer",
+     "Manual Tester"
+    ],
+    "skills": {
+     "languages": [
+      "Python"
+     ],
+     "frameworks": [],
+     "testing": [
+      "Regression Testing",
+      "Smoke & Sanity Testing",
+      "Functional & Non-Functional Testing",
+      "Game Testing",
+      "Playwright",
+      "API testing using Postman",
+      "End-to-End Testing"
+     ],
+     "databases": [],
+     "cloud": [
+      "Jenkins CI/CD"
+     ],
+     "ai_ml": [],
+     "tools": [
+      "Git",
+      "JIRA"
+     ],
+     "other": [
+      "SDLC",
+      "STLC",
+      "Bug Life Cycle",
+      "Test Plan creation",
+      "Testrail"
+     ]
+    },
+    "certifications": [
+     "Manual Testing and SQL – Besant Technologies",
+     "Automation Testing – Grotech"
+    ],
+    "experience": [
+     {
+      "title": "Agentic AI Automation Engineer",
+      "company": "Ascendion",
+      "period": "November 2025 – Present",
+      "highlights": [
+       "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+       "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+       "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "Working with Large Language Models (LLMs) to enable intelligent automation and natural language interactions.",
+       "Integrating and validating Knowledge Bases to ensure AI agents retrieve accurate and context-aware information."
+      ]
+     },
+     {
+      "title": "Manual Tester",
+      "company": "Fabzen Technologies",
+      "period": "March 2023 – November 2025",
+      "highlights": [
+       "Conducted functional, regression, and compliance testing for online casino games (slots & table games).",
+       "Identified, documented, and tracked bugs using JIRA.",
+       "Performed cross-platform testing (mobile, web, desktop).",
+       "Collaborated with developers/designers to resolve issues before deployment.",
+       "Reviewed and analyzed requirement specifications."
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "name": "Agentic AI Automation Engineer — Ascendion",
+      "domain": "",
+      "technologies": [
+       "Playwright"
+      ],
+      "role": "Agentic AI Automation Engineer",
+      "responsibilities": [
+       "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+       "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+       "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "Working with Large Language Models (LLMs) to enable intelligent automation and natural language interactions.",
+       "Integrating and validating Knowledge Bases to ensure AI agents retrieve accurate and context-aware information.",
+       "Configuring and testing Guardrails to enforce AI safety, response quality, validation rules, and compliance.",
+       "Developing and testing AI tools that enable intelligent agent interactions and workflow execution.",
+       "Automating end-to-end test scenarios using Playwright and Python."
+      ],
+      "achievements": [
+       "Troubleshooting automation failures, analyzing AI agent behavior, and optimizing workflow execution for improved reliability and performance."
+      ]
+     },
+     {
+      "name": "Manual Tester — Fabzen Technologies",
+      "domain": "",
+      "technologies": [],
+      "role": "Manual Tester",
+      "responsibilities": [
+       "Conducted functional, regression, and compliance testing for online casino games (slots & table games).",
+       "Identified, documented, and tracked bugs using JIRA.",
+       "Performed cross-platform testing (mobile, web, desktop).",
+       "Collaborated with developers/designers to resolve issues before deployment.",
+       "Reviewed and analyzed requirement specifications.",
+       "Created and executed test cases based on requirements.",
+       "Built maintenance test suites and dashboards in JIRA.",
+       "Produced task reports highlighting executions and major bugs."
+      ],
+      "achievements": []
+     }
+    ],
+    "achievements": [],
+    "leadership": [],
+    "domains": [
+     "Education",
+     "Gaming"
+    ],
+    "suggested": []
+   },
+   "jd_analysis": {
+    "title": "bank manager interview.opeartion manage of hdfc bank",
+    "required": [],
+    "preferred": [],
+    "matched": [],
+    "gaps": []
+   },
+   "questions": [
+    {
+     "id": "q1",
+     "category": "hr",
+     "difficulty": "beginner",
+     "question": "What motivated you to transition from manual game testing at Fabzen Technologies to building AI-powered automation agents at Ascendion?",
+     "basis": "",
+     "source": "role",
+     "follow_ups": [
+      "How do you evaluate whether a new automation tool is worth the learning investment?",
+      "Where do you see your testing career in three years?"
+     ],
+     "answer": "Candidate should explain the drive to scale repetitive testing through AI agents, citing curiosity about LLMs and multi-agent workflows, and a desire to move from execution to framework design."
+    },
+    {
+     "id": "q2",
+     "category": "behavioral",
+     "difficulty": "intermediate",
+     "question": "Describe a time when an AI agent on the AAVA platform produced an unreliable result; how did you diagnose the root cause and what guardrail did you add?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "How did you verify the fix did not regress other agent workflows?",
+      "What metrics did you track to prove reliability improved?"
+     ],
+     "answer": "Candidate should outline a STAR response: flaky LLM output, traced to prompt ambiguity, added deterministic validation guardrail, ran regression suite, measured pass-rate lift from 92% to 99%."
+    },
+    {
+     "id": "q3",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "In the AAVA platform project, how did you design the multi-agent workflow architecture and why did you choose Playwright with Python for the end-to-end automation layer?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "What alternatives to Playwright did you evaluate and why were they rejected?",
+      "How do you handle versioning of agent prompts alongside code deployments?"
+     ],
+     "answer": "Candidate should detail a modular agent graph, Python for LLM orchestration, Playwright for browser-level validation, and mention evaluated alternatives like Cypress or Selenium."
+    },
+    {
+     "id": "q4",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "While testing online casino games at Fabzen Technologies, how did you structure regression and smoke test suites across mobile, web, and desktop to catch compliance defects early?",
+     "basis": "Manual Tester — Fabzen Technologies",
+     "source": "resume",
+     "follow_ups": [
+      "How did you prioritize test cases when release windows shrank?",
+      "What JIRA dashboard metrics did you surface to stakeholders?"
+     ],
+     "answer": "Candidate should describe risk-based suite segmentation, tagging by platform and regulation, smoke set for critical paths, regression triggered nightly, and dashboards showing defect escape rate."
+    },
+    {
+     "id": "q5",
+     "category": "technical",
+     "difficulty": "intermediate",
+     "question": "Explain how you use Python to orchestrate LLM calls, parse structured outputs, and feed them into Playwright test steps within the AAVA platform.",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How do you manage token costs and latency when chaining multiple LLM calls?",
+      "What error-handling patterns do you apply for non-deterministic model responses?"
+     ],
+     "answer": "Candidate should mention async clients, Pydantic models for validation, retry/backoff, caching, and circuit-breaker patterns."
+    },
+    {
+     "id": "q6",
+     "category": "technical",
+     "difficulty": "beginner",
+     "question": "What is the difference between smoke testing and sanity testing, and how did you apply each during game compliance cycles at Fabzen Technologies?",
+     "basis": "Smoke & Sanity Testing",
+     "source": "resume",
+     "follow_ups": [
+      "Give an example of a sanity check that caught a regression smoke tests missed.",
+      "How do you automate the decision to run sanity vs. full regression?"
+     ],
+     "answer": "Candidate should define smoke as broad shallow build verification, sanity as narrow deep check on changed modules, and cite a payout-logic sanity catch."
+    },
+    {
+     "id": "q7",
+     "category": "advanced",
+     "difficulty": "advanced",
+     "question": "When scaling the AAVA platform to hundreds of concurrent AI agents, what performance bottlenecks appear in LLM latency, knowledge-base retrieval, and Playwright execution, and how do you mitigate them?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "How do you design observability to correlate agent traces with browser metrics?",
+      "What trade-offs did you make between consistency and throughput in guardrail enforcement?"
+     ],
+     "answer": "Candidate should discuss batching LLM requests, vector-DB caching, parallel Playwright grids, distributed tracing, and eventual-consistency guardrails."
+    },
+    {
+     "id": "q8",
+     "category": "coding",
+     "difficulty": "intermediate",
+     "question": "Write a Python function that takes a list of Playwright Locator objects, clicks each sequentially, and returns a list of booleans indicating whether the click succeeded without throwing.",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How would you modify this to run clicks in parallel with a concurrency limit?",
+      "Add structured logging so each attempt is traceable in CI."
+     ],
+     "answer": "Candidate should provide a concise async function using try/except, locator.click(timeout=...), and list comprehension, returning True/False per element."
+    },
+    {
+     "id": "q9",
+     "category": "scenario",
+     "difficulty": "intermediate",
+     "question": "You are asked to design a regression suite for the AAVA platform's multi-agent workflows where agents collaborate via LLMs and knowledge bases. How do you select and prioritize test scenarios to cover agent interaction paths, guardrail validations, and knowledge-base retrieval accuracy while keeping execution time manageable?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "How would you handle flaky tests caused by non-deterministic LLM outputs in the regression pipeline?",
+      "What metrics would you track to measure regression suite effectiveness over time?"
+     ],
+     "answer": "Map critical user journeys to agent interaction graphs, prioritize high-risk paths (guardrails, KB retrieval), use risk-based sampling for combinatorial agent flows, and run a fast smoke subset on every commit with full regression nightly. Track flakiness rate, defect escape rate, and execution time trends."
+    },
+    {
+     "id": "q10",
+     "category": "troubleshooting",
+     "difficulty": "intermediate",
+     "question": "During a Playwright end-to-end run against the AAVA platform, intermittent failures appear when multiple AI agents concurrently access a shared knowledge base. Walk me through your debugging steps to isolate whether the root cause is test flakiness, race conditions in the agent orchestration, or knowledge-base locking.",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "How would you modify the test or test harness to make the failure deterministic for root-cause confirmation?",
+      "What guardrails or retry strategies would you add to improve pipeline reliability without masking real defects?"
+     ],
+     "answer": "Re-run failed specs in isolation, add detailed logging and timestamps around KB calls, capture network traces and agent state dumps, compare success vs failure runs for timing patterns, and check KB concurrency limits. Use Playwright trace viewer and API mocks to reproduce deterministically."
+    }
+   ],
+   "answers": {},
+   "saved": [],
+   "status": "ready",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 4756,
+   "created_at": "2026-12-09T11:16:24.633Z",
+   "updated_at": "2026-12-09T11:16:24.633Z"
   }
  }
 }

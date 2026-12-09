@@ -352,6 +352,15 @@
    "note": "",
    "balance_after": 14,
    "at": "2026-12-09T05:29:54.634Z"
+  },
+  {
+   "id": "fc544b9b-95ad-4b74-8b85-cc8b77f2c2c6",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "83d9e0be-86ad-4a5f-95fb-dd07e852994c",
+   "balance_after": 13,
+   "at": "2026-12-09T08:23:49.313Z"
   }
  ],
  "audit": [

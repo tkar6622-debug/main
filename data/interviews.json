@@ -1,3 +1,345 @@
 {
- "interviews": {}
+ "interviews": {
+  "82636230-1a26-4f21-9ac9-a98e1a4c6927": {
+   "id": "82636230-1a26-4f21-9ac9-a98e1a4c6927",
+   "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
+   "resume_id": "d3002c40-431e-4065-b0c8-8b892f804029",
+   "title": "Senior Software Test Engineer — Resume-based interview",
+   "mode": "prep",
+   "preset": "resume",
+   "config": {
+    "role": "Senior Software Test Engineer",
+    "level": "4–6 years",
+    "difficulty": "Mixed",
+    "types": [
+     "Mixed Interview"
+    ],
+    "count": 10,
+    "style": "Direct questions",
+    "answer_pref": "short",
+    "duration": 30,
+    "jd": "",
+    "focus": [],
+    "deep": false
+   },
+   "profile": {
+    "summary": "Senior QA Automation Engineer with 5+ years across web, cloud, embedded and enterprise platforms, from functional, regression, system and integration testing to Selenium + Python + Pytest and Playwright + TypeScript automation. Python-driven Agentic AI engineer building AI agents, multi-agent workflows, workflow orchestration, RAG systems, knowledge bases and LLM integrations, delivering enterprise AI-driven QA solutions for Essilor and HP QAma. Currently building Playwright + TypeScript suites for the DSG Sports application at Ascendion Engineering; creator of four live AI applications on Streamlit.",
+    "total_experience": "5.5 years",
+    "titles": [
+     "Senior Software Test Engineer",
+     "Software Test Engineer"
+    ],
+    "skills": {
+     "languages": [
+      "Python",
+      "TypeScript"
+     ],
+     "frameworks": [],
+     "testing": [
+      "Playwright (TypeScript)",
+      "Selenium WebDriver (Python)",
+      "Pytest",
+      "Page Object Model (POM)",
+      "Behave BDD",
+      "Adobe Target (personalization testing)",
+      "Manual and Functional Testing",
+      "Regression",
+      "System and Integration Testing",
+      "Xray",
+      "Postman",
+      "BDD",
+      "TDD",
+      "Playwright",
+      "Appium"
+     ],
+     "databases": [
+      "SQL",
+      "SQLite"
+     ],
+     "cloud": [
+      "Azure Blob Storage",
+      "AWS S3"
+     ],
+     "ai_ml": [
+      "AAVA agents & workflows",
+      "CrewAI",
+      "AI Agents",
+      "Multi-Agent Workflows",
+      "RAG Systems",
+      "LLM Integration",
+      "Multiple LLMs (including NVIDIA Nemotron)",
+      "Prompt Engineering",
+      "AI Image-Generation Models",
+      "LLM-driven test case, scenario and script generation",
+      "AI-assisted debugging and code review",
+      "NVIDIA Nemotron and other LLMs",
+      "code-generation LLMs (including NVIDIA Nemotron)",
+      "repository-aware RAG",
+      "Generative AI",
+      "RAG",
+      "multiple LLMs and AI image-generation models"
+     ],
+     "tools": [
+      "GitHub Copilot (VS Code)",
+      "Jira",
+      "Redmine",
+      "GitHub REST API",
+      "VS Code",
+      "PyCharm",
+      "GitHub",
+      "PuTTY",
+      "WinSCP"
+     ],
+     "other": [
+      "PyAutoGUI",
+      "Workflow Orchestration",
+      "Knowledge Base",
+      "Guardrails",
+      "Model Selection",
+      "Model Parameters (temperature, top-p, max tokens)",
+      "Adobe Experience Manager (AEM)",
+      "Sanity",
+      "Test Case Design",
+      "Defect Lifecycle",
+      "REST APIs",
+      "REST API Integration",
+      "Requests (Python)",
+      "Agile/Scrum",
+      "SDLC",
+      "STLC",
+      "Streamlit",
+      "model parameter tuning"
+     ]
+    },
+    "certifications": [
+     "Claude Associate Certification",
+     "Claude Architect Certification — currently preparing",
+     "Data Science & Machine Learning — Rajalakshmi Eduverse (Apr 2023 – Jan 2024)",
+     "Software Testing & Automation — Q-Spider Institutions (Apr 2021 – Aug 2021)"
+    ],
+    "experience": [
+     {
+      "title": "Senior Software Test Engineer",
+      "company": "Ascendion Engineering Pvt. Ltd.",
+      "period": "Jan 2025 – Present",
+      "highlights": [
+       "Build and maintain Playwright + TypeScript automation suites in VS Code with GitHub Copilot, accelerating script authoring and test coverage",
+       "Own test coverage for Secure Athlete across four core flows: Multi-Factor Authentication (MFA), login, logout and session management",
+       "Validate Athlete Record identity data across two versions (v1 and v2) and the Deterministic Gateway",
+       "Test DSG Personalization (in progress), delivered through Adobe Experience Manager and Adobe Target, managing test cases and execution with the Xray plugin in Jira",
+       "Engineered the end-to-end test scenario and test case generation flow using AAVA agents and workflows, with Python orchestration connecting the agents and passing data between them"
+      ]
+     },
+     {
+      "title": "Software Test Engineer",
+      "company": "Toshiba Software India Pvt. Ltd., Bangalore",
+      "period": "Aug 2021 – Dec 2024",
+      "highlights": [
+       "Executed functional, regression, sanity, system and integration tests on Toshiba MFP embedded software across four modules (Antimalware, Bluetooth, Data Backup/Restore, SRAM); analyzed the SRS, wrote test cases and tracked defects in Redmine",
+       "Automated TopAccess (web printer configuration) and Elevate Sky (cloud MFP management) suites using Python, Selenium, Pytest and POM, covering three policy types (08 Code, Build Update, Error Code), device onboarding and message-log checks",
+       "Analyzed device logs with PuTTY and WinSCP and filed defects with screenshots, logs and reproduction steps, while automation cut manual regression effort"
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "name": "RK Testing Studio",
+      "domain": "",
+      "technologies": [
+       "Python",
+       "Streamlit",
+       "Playwright",
+       "Appium",
+       "NVIDIA Nemotron and other LLMs",
+       "prompt engineering",
+       "guardrails"
+      ],
+      "role": "",
+      "responsibilities": [
+       "AI-powered testing platform for Web, API and Mobile testing: test case, scenario and script generation, execution and reporting"
+      ],
+      "achievements": []
+     },
+     {
+      "name": "RK Code Studio",
+      "domain": "",
+      "technologies": [
+       "Python",
+       "Streamlit",
+       "code-generation LLMs (including NVIDIA Nemotron)",
+       "repository-aware RAG",
+       "model parameter tuning",
+       "GitHub"
+      ],
+      "role": "",
+      "responsibilities": [
+       "AI coding studio for repository-aware code generation, file editing, debugging, test execution and GitHub workflows"
+      ],
+      "achievements": []
+     },
+     {
+      "name": "Personal Partner App",
+      "domain": "",
+      "technologies": [
+       "Python",
+       "Streamlit",
+       "Generative AI",
+       "NVIDIA Nemotron and other LLMs",
+       "RAG",
+       "guardrails",
+       "Knowledge Base"
+      ],
+      "role": "",
+      "responsibilities": [
+       "AI personal assistant with contextual conversations, personalized responses and intelligent assistance, backed by a knowledge base and safety guardrails"
+      ],
+      "achievements": []
+     },
+     {
+      "name": "AI eBook Generator",
+      "domain": "",
+      "technologies": [
+       "Python",
+       "Streamlit",
+       "multiple LLMs and AI image-generation models",
+       "model parameter tuning"
+      ],
+      "role": "",
+      "responsibilities": [
+       "AI platform for eBook and coloring-book creation: stories, chapters, illustrations, coloring pages, cover images and automated content generation"
+      ],
+      "achievements": []
+     }
+    ],
+    "achievements": [
+     "Delivered CrewAI tools for GitHub and Azure Blob supporting 15+ file types, with hierarchical merging in batches of five documents until one final summary remained",
+     "Automated TopAccess (web printer configuration) and Elevate Sky (cloud MFP management) suites using Python, Selenium, Pytest and POM, covering three policy types (08 Code, Build Update, Error Code), device onboarding and message-log checks"
+    ],
+    "leadership": [],
+    "domains": [
+     "Sports",
+     "Embedded",
+     "Education"
+    ],
+    "suggested": [
+     "Test strategy and the test pyramid",
+     "Risk-based test prioritisation"
+    ]
+   },
+   "jd_analysis": null,
+   "questions": [
+    {
+     "id": "q1",
+     "category": "hr",
+     "difficulty": "beginner",
+     "question": "What interests you about this Senior Software Test Engineer role and how does your experience align with it?",
+     "basis": "",
+     "source": "role",
+     "follow_ups": [
+      "Which testing responsibilities do you enjoy most and why?",
+      "What are you looking for in your next role?"
+     ],
+     "answer": "I am interested in applying my 5.5 years of QA automation experience across web, embedded, and AI-driven testing to this role. My background with Playwright, TypeScript, Python, Pytest, and AI agent workflows aligns with the position's requirements."
+    },
+    {
+     "id": "q2",
+     "category": "behavioral",
+     "difficulty": "intermediate",
+     "question": "Tell me about a time you found a critical production defect during testing and how you handled it.",
+     "basis": "",
+     "source": "role",
+     "follow_ups": [
+      "How did you communicate the defect to developers and stakeholders?",
+      "What steps did you take to prevent similar issues in the future?"
+     ],
+     "answer": "I would describe identifying a critical defect, documenting it with reproduction steps and logs, collaborating with developers to resolve it, and adding regression coverage to prevent recurrence."
+    },
+    {
+     "id": "q3",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "Describe the architecture of RK Testing Studio and your specific contribution to its test case, scenario, and script generation flow.",
+     "basis": "RK Testing Studio",
+     "source": "resume",
+     "follow_ups": [
+      "Why did you choose Streamlit and Playwright for this platform?",
+      "What challenges did you face during execution and reporting, and how did you troubleshoot them?"
+     ],
+     "answer": "RK Testing Studio is an AI-powered testing platform for Web, API, and Mobile testing. My contribution involved building the test case, scenario, and script generation flow, execution, and reporting capabilities."
+    },
+    {
+     "id": "q4",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "Explain how you implemented repository-aware RAG and model parameter tuning in RK Code Studio, and why you chose those technologies.",
+     "basis": "RK Code Studio",
+     "source": "resume",
+     "follow_ups": [
+      "What alternatives did you consider for code generation and debugging?",
+      "How did GitHub workflows integrate into the studio?"
+     ],
+     "answer": "I used repository-aware RAG with code-generation LLMs including NVIDIA Nemotron, tuned model parameters, and integrated GitHub workflows for code generation, file editing, debugging, and test execution."
+    },
+    {
+     "id": "q5",
+     "category": "technical",
+     "difficulty": "intermediate",
+     "question": "How do you design and maintain Playwright + TypeScript automation suites using the Page Object Model?",
+     "basis": "Playwright (TypeScript)",
+     "source": "resume",
+     "follow_ups": [
+      "How do you handle flaky tests in Playwright?",
+      "What strategies do you use for locator stability?"
+     ],
+     "answer": "I structure suites using POM to separate page locators and actions from test logic, maintain them in VS Code with GitHub Copilot, and ensure reusable, readable, and maintainable test scripts."
+    },
+    {
+     "id": "q6",
+     "category": "technical",
+     "difficulty": "intermediate",
+     "question": "Explain how you use Python, Selenium, Pytest, and POM to automate web and cloud management suites.",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How do you manage test data and environment configuration in Pytest?",
+      "How do you integrate API validation with UI automation using Requests?"
+     ],
+     "answer": "I write POM-based Selenium tests with Python and Pytest, organize fixtures for setup and teardown, parameterize test cases, and use Requests for REST API validation alongside UI automation."
+    },
+    {
+     "id": "q7",
+     "category": "advanced",
+     "difficulty": "advanced",
+     "question": "How do you design AI agent workflows for test case generation, and what trade-offs do you consider regarding performance, scalability, and debugging?",
+     "basis": "AAVA agents & workflows",
+     "source": "resume",
+     "follow_ups": [
+      "How do you evaluate and select between multiple LLMs for a given task?",
+      "What guardrails do you implement to ensure safe and reliable AI-generated test artifacts?"
+     ],
+     "answer": "I orchestrate AI agents with Python to pass data between them, considering LLM latency, cost, token limits, and output consistency. I implement guardrails, model parameter tuning, and debugging mechanisms to ensure scalable and reliable test generation."
+    },
+    {
+     "id": "q8",
+     "category": "coding",
+     "difficulty": "intermediate",
+     "question": "Write a Python function that takes a list of test result dictionaries with keys 'test_name', 'status', and 'duration', and returns a summary dictionary with total tests, passed count, failed count, and average duration.",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How would you handle missing or invalid status values in the input?",
+      "How would you extend this to group results by test suite or module?"
+     ],
+     "answer": "def summarize(results):\n    total = len(results)\n    passed = sum(1 for r in results if r.get('status') == 'passed')\n    failed = sum(1 for r in results if r.get('status') == 'failed')\n    avg_duration = sum(r.get('duration', 0) for r in results) / total if total else 0\n    return {'total': total, 'passed': passed, 'failed': failed, 'average_duration': round(avg_duration, 2)}"
+    }
+   ],
+   "answers": {},
+   "saved": [],
+   "status": "ready",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 3022,
+   "created_at": "2026-12-09T08:41:36.541Z",
+   "updated_at": "2026-12-09T08:41:36.541Z"
+  }
+ }
 }

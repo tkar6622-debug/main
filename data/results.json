@@ -749,6 +749,15 @@
    },
    "error": "",
    "created_at": "2026-12-09T10:25:14.466Z"
+  },
+  "18811336-f35c-4461-bd19-5655d19d3e42": {
+   "id": "18811336-f35c-4461-bd19-5655d19d3e42",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "kind": "ats",
+   "status": "running",
+   "result": null,
+   "error": "",
+   "created_at": "2026-12-09T10:28:07.505Z"
   }
  },
  "ai_log": [

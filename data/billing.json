@@ -539,6 +539,15 @@
    "ref": "naukri-profile.txt",
    "balance_after": 51,
    "at": "2026-12-09T11:01:11.453Z"
+  },
+  {
+   "id": "bd41476e-6a37-44cb-aebc-da50670daed2",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -1,
+   "ref": "71bd12df-f174-4a03-b81f-24b6be824267",
+   "balance_after": 50,
+   "at": "2026-12-09T11:02:04.547Z"
   }
  ],
  "audit": [

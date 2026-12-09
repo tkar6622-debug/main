@@ -894,6 +894,7 @@
    "user_id": "3550006e-4395-4ff3-8917-6d670075e479",
    "resume_id": "d3002c40-431e-4065-b0c8-8b892f804029",
    "base": 90,
+   "raw0": 100,
    "content": {
     "name": "KARTHIK R",
     "headline": "Senior Software Test Engineer  |  QA Automation & Agentic AI",
@@ -1126,7 +1127,7 @@
    "applied": [],
    "history": [],
    "jd": "",
-   "updated_at": "2026-12-08T18:32:31.149Z"
+   "updated_at": "2026-12-09T07:16:53.050Z"
   },
   "e3cb471d-0ab5-47db-b347-0fa977ecb5b3:4ece3e6d-806c-4403-9502-8b1fa83a218f": {
    "id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3:4ece3e6d-806c-4403-9502-8b1fa83a218f",

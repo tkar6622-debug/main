@@ -389,6 +389,15 @@
    "ref": "3f8c173d-3d30-4522-9e36-ba4e6da8a64b",
    "balance_after": 0,
    "at": "2026-12-09T10:25:14.466Z"
+  },
+  {
+   "id": "4831219d-d6ec-4f83-ba0e-88ac1af2c7eb",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "free_ats",
+   "change": 0,
+   "ref": "18811336-f35c-4461-bd19-5655d19d3e42",
+   "balance_after": 0,
+   "at": "2026-12-09T10:28:07.505Z"
   }
  ],
  "audit": [

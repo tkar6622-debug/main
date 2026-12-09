@@ -274,13 +274,42 @@
      ]
     }
    ],
-   "answers": {},
+   "answers": {
+    "q1": {
+     "text": "I designed a Playwright and TypeScript framework with page objects, ran it in CI on every pull request, and quarantined flaky tests with retries only for known network calls.",
+     "feedback": {
+      "score": 3,
+      "verdict": "The answer mentions relevant tools and CI integration but lacks the architectural depth, decision rationale, and challenge specifics requested.",
+      "strengths": [
+       "Mentions Playwright and TypeScript",
+       "References CI execution on pull requests",
+       "Describes a flaky-test quarantine strategy with retries for known network calls"
+      ],
+      "improvements": [
+       "Describe the suite architecture (page objects, fixtures, test data management, reporters)",
+       "Explain specific Playwright advantages over Selenium for this project (auto-waiting, browser contexts, network interception, trace viewer)",
+       "Detail challenges validating Athlete Record identity across v1/v2 and the Deterministic Gateway (schema differences, state synchronization, mocking vs real services)",
+       "Name the Secure Athlete features covered (MFA, login, logout, session management) and how they were tested"
+      ],
+      "missing_points": [
+       "Architecture details beyond page objects",
+       "Reasoning for choosing Playwright over Selenium",
+       "Specific challenges with Athlete Record identity validation across API versions and the Deterministic Gateway",
+       "How MFA, logout, and session scenarios were handled",
+       "Metrics or outcomes (coverage percentage, flakiness reduction, catch rate)"
+      ],
+      "better_answer": "I built a Playwright TypeScript suite for Secure Athlete covering MFA, login, logout, and session management on the DSG Sports application. I used page objects with Playwright fixtures and ran the suite in CI on every pull request, quarantining flaky tests with retries scoped to known network calls. I chose Playwright over Selenium because its auto-waiting, isolated browser contexts, and built-in network interception reduced flakiness and simplified MFA and session flows. The hardest part was validating Athlete Record identity across v1 and v2 plus the Deterministic Gateway, where schema differences and state synchronization between versions required careful test data setup and mocking strategies.",
+      "follow_up": "Can you walk me through a specific test case where Athlete Record identity differed between v1 and v2, and how you asserted correctness in each version?",
+      "at": "2026-12-09T08:24:18.659Z"
+     }
+    }
+   },
    "saved": [],
-   "status": "ready",
+   "status": "in_progress",
    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
    "tokens": 3145,
    "created_at": "2026-12-09T08:24:04.526Z",
-   "updated_at": "2026-12-09T08:24:04.526Z"
+   "updated_at": "2026-12-09T08:24:18.986Z"
   }
  }
 }

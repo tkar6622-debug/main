@@ -1599,8 +1599,181 @@
    "id": "8678dcf9-48fe-4c6e-a3f8-302808c764c1",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "improve",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "score": 77,
+    "base": 77,
+    "potential": 78,
+    "applied": [
+     {
+      "id": "ai_bullets_1",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Manual Tester at Fabzen Technologies",
+      "paid": true,
+      "gain": 0,
+      "summary": [
+       "Your bullets were already strong, so nothing needed to change."
+      ],
+      "changes": [],
+      "at": "2026-12-09T10:52:24.447Z"
+     }
+    ],
+    "suggestions": [
+     {
+      "id": "section_order",
+      "kind": "section_order",
+      "title": "Use the recommended section order",
+      "why": "Summary, skills, then experience is the order recruiters and ATS expect.",
+      "impact": 0,
+      "paid": false,
+      "target": "Layout",
+      "locked": false,
+      "detail": [
+       "Reorders sections to: Summary → Skills → Experience → Projects → Education → Certifications → Achievements.",
+       "No text is changed, only the order."
+      ]
+     },
+     {
+      "id": "ai_bullets_0",
+      "kind": "ai_bullets",
+      "title": "Rewrite achievements — Agentic AI Automation Engineer at Ascendion",
+      "impact": 1,
+      "paid": true,
+      "locked": true,
+      "target": "Agentic AI Automation Engineer"
+     },
+     {
+      "id": "ai_tailor",
+      "kind": "ai_tailor",
+      "title": "Tailor to the job description",
+      "impact": 0,
+      "paid": true,
+      "locked": true,
+      "target": "Whole resume"
+     }
+    ],
+    "tips": [
+     "Keep each role to 4–6 bullets; trim older or minor ones.",
+     "Add real numbers (%, time saved, volume) to your strongest 2–3 bullets — only figures you can stand behind.",
+     "Add a Languages section (and any volunteering or training) — extra sections add context and ATS points."
+    ],
+    "can_undo": true,
+    "mode": "job",
+    "analysis": {
+     "categories": {
+      "parsing": {
+       "score": 20,
+       "max": 20,
+       "label": ""
+      },
+      "structure": {
+       "score": 20,
+       "max": 20,
+       "label": ""
+      },
+      "completeness": {
+       "score": 18,
+       "max": 20,
+       "label": ""
+      },
+      "clarity": {
+       "score": 15,
+       "max": 15,
+       "label": ""
+      },
+      "keywords": {
+       "score": 9,
+       "max": 25,
+       "label": "Keywords & content (job-specific)"
+      }
+     },
+     "failed": [
+      {
+       "category": "keywords",
+       "check": "Required skills found: 0/8",
+       "lost": 25
+      },
+      {
+       "category": "keywords",
+       "check": "Some achievements are quantified with real numbers",
+       "lost": 4.8
+      },
+      {
+       "category": "completeness",
+       "check": "Has extra sections that add context (languages, volunteering, publications, training)",
+       "lost": 2
+      },
+      {
+       "category": "keywords",
+       "check": "Bullets start with strong action verbs",
+       "lost": 2
+      }
+     ],
+     "missing_sections": [
+      "projects"
+     ]
+    },
+    "job": {
+     "title": "bank manager",
+     "matching": [],
+     "missing_required": [
+      "Banking Operations",
+      "Team Leadership",
+      "Customer Service",
+      "Risk Management",
+      "Regulatory Compliance",
+      "Financial Analysis",
+      "Budgeting",
+      "Sales Management"
+     ],
+     "missing_preferred": [
+      "Loan Underwriting",
+      "CRM Software",
+      "Microsoft Excel",
+      "Project Management",
+      "Conflict Resolution",
+      "Strategic Planning",
+      "Microsoft Excel",
+      "CRM Software",
+      "Core Banking Systems"
+     ],
+     "coverage": 0,
+     "can_add": [
+      "Banking Operations",
+      "Team Leadership",
+      "Customer Service",
+      "Risk Management",
+      "Regulatory Compliance",
+      "Financial Analysis",
+      "Budgeting",
+      "Sales Management",
+      "Loan Underwriting",
+      "CRM Software",
+      "Microsoft Excel",
+      "Project Management",
+      "Conflict Resolution",
+      "Strategic Planning",
+      "Microsoft Excel",
+      "CRM Software",
+      "Core Banking Systems"
+     ]
+    },
+    "charged": true,
+    "last": {
+     "id": "ai_bullets_1",
+     "kind": "ai_bullets",
+     "title": "Rewrite achievements — Manual Tester at Fabzen Technologies",
+     "paid": true,
+     "gain": 0,
+     "summary": [
+      "Your bullets were already strong, so nothing needed to change."
+     ],
+     "changes": [],
+     "at": "2026-12-09T10:52:24.447Z"
+    },
+    "filename": "Silji_Prakash_Asc_Resume (1).docx",
+    "has_photo": false
+   },
    "error": "",
    "created_at": "2026-12-09T10:52:20.104Z"
   }

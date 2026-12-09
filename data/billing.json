@@ -557,6 +557,15 @@
    "ref": "gh:rubrik:8318071",
    "balance_after": 50,
    "at": "2026-12-09T11:03:07.651Z"
+  },
+  {
+   "id": "13a3cd19-eca0-430a-8618-d8ae63ddc9e1",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "spend",
+   "change": -2,
+   "ref": "91d252d2-aaf3-482e-8c61-2aff85229036",
+   "balance_after": 48,
+   "at": "2026-12-09T11:07:13.313Z"
   }
  ],
  "audit": [

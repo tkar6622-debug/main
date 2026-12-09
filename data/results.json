@@ -2621,6 +2621,27 @@
    "operation": "interview_chat",
    "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
    "tokens": 244
+  },
+  {
+   "at": "2026-12-09T12:30:49.031Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+   "tokens": 250
+  },
+  {
+   "at": "2026-12-09T12:30:49.031Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 1955
+  },
+  {
+   "at": "2026-12-09T12:30:49.031Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 3067
   }
  ]
 }

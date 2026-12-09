@@ -2528,6 +2528,13 @@
    "operation": "interview",
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "tokens": 2892
+  },
+  {
+   "at": "2026-12-09T11:10:44.740Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview_chat",
+   "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+   "tokens": 1472
   }
  ]
 }

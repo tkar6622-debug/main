@@ -619,6 +619,285 @@
    "tokens": 4562,
    "created_at": "2026-12-09T11:08:05.460Z",
    "updated_at": "2026-12-09T11:08:05.460Z"
+  },
+  "1f30e9e9-ecab-4c71-a1bf-423538a63048": {
+   "id": "1f30e9e9-ecab-4c71-a1bf-423538a63048",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "f46859d8-5201-4c87-9f66-521f19723fb6",
+   "title": "Agentic AI Automation Engineer — Resume-based interview",
+   "mode": "prep",
+   "preset": "resume",
+   "config": {
+    "role": "Agentic AI Automation Engineer",
+    "level": "4–6 years",
+    "difficulty": "Mixed",
+    "types": [
+     "Mixed Interview"
+    ],
+    "count": 10,
+    "style": "Direct questions",
+    "answer_pref": "short",
+    "duration": 30,
+    "jd": "",
+    "focus": [],
+    "deep": true
+   },
+   "profile": {
+    "summary": "Passionate Game and Manual Tester with 3+ years of experience in functional testing, now transitioning into automation engineering. Skilled at identifying critical bugs, enhancing user experiences, and building automation frameworks. Proficient in Agile testing, SDLC, and STLC, with a strong understanding of the gaming industry and a player-focused mindset. Thrives in collaborative environments, ensuring seamless, engaging, and defect-free applications. Dedicated to delivering top-quality experiences while expanding expertise in automation tools and frameworks.",
+    "total_experience": "4 years",
+    "titles": [
+     "Agentic AI Automation Engineer",
+     "Manual Tester"
+    ],
+    "skills": {
+     "languages": [
+      "Python"
+     ],
+     "frameworks": [],
+     "testing": [
+      "Regression Testing",
+      "Smoke & Sanity Testing",
+      "Functional & Non-Functional Testing",
+      "Game Testing",
+      "Playwright",
+      "API testing using Postman",
+      "End-to-End Testing"
+     ],
+     "databases": [],
+     "cloud": [
+      "Jenkins CI/CD"
+     ],
+     "ai_ml": [],
+     "tools": [
+      "Git",
+      "JIRA"
+     ],
+     "other": [
+      "SDLC",
+      "STLC",
+      "Bug Life Cycle",
+      "Test Plan creation",
+      "Testrail"
+     ]
+    },
+    "certifications": [
+     "Manual Testing and SQL – Besant Technologies",
+     "Automation Testing – Grotech"
+    ],
+    "experience": [
+     {
+      "title": "Agentic AI Automation Engineer",
+      "company": "Ascendion",
+      "period": "November 2025 – Present",
+      "highlights": [
+       "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+       "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+       "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "Working with Large Language Models (LLMs) to enable intelligent automation and natural language interactions.",
+       "Integrating and validating Knowledge Bases to ensure AI agents retrieve accurate and context-aware information."
+      ]
+     },
+     {
+      "title": "Manual Tester",
+      "company": "Fabzen Technologies",
+      "period": "March 2023 – November 2025",
+      "highlights": [
+       "Conducted functional, regression, and compliance testing for online casino games (slots & table games).",
+       "Identified, documented, and tracked bugs using JIRA.",
+       "Performed cross-platform testing (mobile, web, desktop).",
+       "Collaborated with developers/designers to resolve issues before deployment.",
+       "Reviewed and analyzed requirement specifications."
+      ]
+     }
+    ],
+    "projects": [
+     {
+      "name": "Agentic AI Automation Engineer — Ascendion",
+      "domain": "",
+      "technologies": [
+       "Playwright"
+      ],
+      "role": "Agentic AI Automation Engineer",
+      "responsibilities": [
+       "Working on the AAVA (Agentic AI Automation) platform to build and test AI-powered automation solutions.",
+       "Designing, testing, and validating AI Agents for different QA and business automation workflows.",
+       "Creating and optimizing multi-agent workflows where multiple AI agents collaborate to complete complex tasks.",
+       "Working with Large Language Models (LLMs) to enable intelligent automation and natural language interactions.",
+       "Integrating and validating Knowledge Bases to ensure AI agents retrieve accurate and context-aware information.",
+       "Configuring and testing Guardrails to enforce AI safety, response quality, validation rules, and compliance.",
+       "Developing and testing AI tools that enable intelligent agent interactions and workflow execution.",
+       "Automating end-to-end test scenarios using Playwright and Python."
+      ],
+      "achievements": [
+       "Troubleshooting automation failures, analyzing AI agent behavior, and optimizing workflow execution for improved reliability and performance."
+      ]
+     },
+     {
+      "name": "Manual Tester — Fabzen Technologies",
+      "domain": "",
+      "technologies": [],
+      "role": "Manual Tester",
+      "responsibilities": [
+       "Conducted functional, regression, and compliance testing for online casino games (slots & table games).",
+       "Identified, documented, and tracked bugs using JIRA.",
+       "Performed cross-platform testing (mobile, web, desktop).",
+       "Collaborated with developers/designers to resolve issues before deployment.",
+       "Reviewed and analyzed requirement specifications.",
+       "Created and executed test cases based on requirements.",
+       "Built maintenance test suites and dashboards in JIRA.",
+       "Produced task reports highlighting executions and major bugs."
+      ],
+      "achievements": []
+     }
+    ],
+    "achievements": [],
+    "leadership": [],
+    "domains": [
+     "Education",
+     "Gaming"
+    ],
+    "suggested": []
+   },
+   "jd_analysis": null,
+   "questions": [
+    {
+     "id": "q1",
+     "category": "hr",
+     "difficulty": "beginner",
+     "question": "What motivated your transition from manual game testing at Fabzen Technologies to building AI-powered automation agents at Ascendion?",
+     "basis": "",
+     "source": "role",
+     "follow_ups": [
+      "How do you evaluate whether a QA workflow is better served by a deterministic script versus an LLM-driven agent?",
+      "What gaps in your automation skill set did you identify during the transition, and how did you close them?"
+     ],
+     "answer": "The candidate should explain a clear driver — e.g., desire to scale repetitive regression work, interest in LLMs, or exposure to agentic frameworks — and show proactive upskilling (courses, certifications, side projects)."
+    },
+    {
+     "id": "q2",
+     "category": "behavioral",
+     "difficulty": "intermediate",
+     "question": "Describe a time when an AI agent you validated on the AAVA platform produced an incorrect action in production. How did you detect it, isolate the root cause, and prevent recurrence?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "What guardrail or evaluation metric would you add to catch that failure class earlier?",
+      "How did you communicate the risk and remediation to non-technical stakeholders?"
+     ],
+     "answer": "Expect a STAR response: situation (agent error), task (investigate & fix), action (log analysis, prompt tuning, guardrail update, regression suite), result (reduced error rate, documented playbook)."
+    },
+    {
+     "id": "q3",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "On the AAVA platform, you create multi-agent workflows. Walk me through the architecture of one workflow: how agents communicate, how state is shared, and why you chose Playwright for the end-to-end automation layer.",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "What alternatives to Playwright did you evaluate, and what trade-offs led to the final choice?",
+      "How do you handle flakiness when an agent’s LLM output changes the DOM structure Playwright relies on?"
+     ],
+     "answer": "Candidate should detail message bus / orchestrator, shared context store, Playwright’s role for deterministic UI steps, and mention evaluated tools (e.g., Selenium, Cypress) with reasoning."
+    },
+    {
+     "id": "q4",
+     "category": "project",
+     "difficulty": "intermediate",
+     "question": "At Fabzen Technologies you owned regression and compliance testing for casino games across mobile, web, and desktop. How did you structure the regression suite to maximize coverage while minimizing execution time?",
+     "basis": "Manual Tester — Fabzen Technologies",
+     "source": "resume",
+     "follow_ups": [
+      "Which metrics (defect escape rate, cycle time, flakiness) did you track to measure suite effectiveness?",
+      "If you could automate one slice of that suite today with your current Python/Playwright stack, which would it be and why?"
+     ],
+     "answer": "Look for risk-based prioritization, modular test cases, parallel execution via CI, tagging (smoke/sanity/full), and traceability to requirements in JIRA/TestRail."
+    },
+    {
+     "id": "q5",
+     "category": "technical",
+     "difficulty": "intermediate",
+     "question": "You list Python and Playwright for automation. Explain how you structure a Playwright test project: fixture strategy, page-object pattern, and handling async/await for reliable waits.",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How do you manage test data isolation when tests run in parallel across multiple browser contexts?",
+      "Show how you would implement a custom retry mechanism for flaky network calls without masking real failures."
+     ],
+     "answer": "Expect pytest fixtures for browser/context, page-object classes encapsulating locators/actions, explicit waits via expect() or wait_for_selector, and data factories for isolation."
+    },
+    {
+     "id": "q6",
+     "category": "technical",
+     "difficulty": "beginner",
+     "question": "Differentiate smoke, sanity, and regression testing. Give a concrete example from your casino-game project of when you would run each.",
+     "basis": "Smoke & Sanity Testing",
+     "source": "resume",
+     "follow_ups": [
+      "How do you decide the gate criteria to promote a build from smoke to sanity to full regression in your CI pipeline?",
+      "What happens when a smoke test fails — what is your team’s rollback or block process?"
+     ],
+     "answer": "Smoke = quick critical-path check on new build; Sanity = focused verification of a specific fix/change; Regression = broad suite. Example: smoke = game launches & spins; sanity = jackpot logic fix; regression = full game matrix."
+    },
+    {
+     "id": "q7",
+     "category": "advanced",
+     "difficulty": "advanced",
+     "question": "When integrating a Knowledge Base into an AI agent on AAVA, you face latency and hallucination risks. Describe your retrieval-augmented generation (RAG) pipeline: chunking strategy, embedding model, reranking, and how you measure answer faithfulness.",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "What latency budget do you allocate to retrieval vs. generation, and how do you enforce it in production?",
+      "How do you version and roll back the Knowledge Base without breaking agent behavior?"
+     ],
+     "answer": "Candidate should outline document chunking (size/overlap), embedding choice (e.g., text-embedding-3-small), vector DB, reranker (cross-encoder), evaluation harness (faithfulness, answer relevance), and CI gates for KB updates."
+    },
+    {
+     "id": "q8",
+     "category": "coding",
+     "difficulty": "intermediate",
+     "question": "Write a Python function `run_smoke_suite(test_cases: list[dict], max_workers: int) -> dict` that executes Playwright smoke tests in parallel, collects pass/fail/skip counts, and returns a summary dict. Assume each test_case dict has keys `name` and `func` (a zero-arg callable returning True/False/None).",
+     "basis": "Python",
+     "source": "resume",
+     "follow_ups": [
+      "How would you extend this to capture screenshots on failure and attach them to a JIRA ticket via REST API?",
+      "What changes are needed to make the runner resilient to a single test crashing the worker process?"
+     ],
+     "answer": "Use concurrent.futures.ThreadPoolExecutor, submit each func, map results to counters, handle exceptions as failures, return {'passed': int, 'failed': int, 'skipped': int, 'details': [{'name', 'status', 'error'}]}"
+    },
+    {
+     "id": "q9",
+     "category": "scenario",
+     "difficulty": "intermediate",
+     "question": "You are asked to design a regression test suite for the AAVA platform's multi-agent workflows where AI agents collaborate on complex QA tasks. Given the non-deterministic nature of LLM outputs, how would you structure the test cases in Playwright to ensure reliable validation of agent interactions and knowledge base retrieval accuracy?",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "How would you handle flaky tests caused by LLM response variability without sacrificing coverage of critical agent decision paths?",
+      "What strategy would you use to version and maintain test data for knowledge base validation as the underlying data evolves?"
+     ],
+     "answer": "Structure tests around deterministic checkpoints: validate agent-to-agent message contracts, tool invocation sequences, and knowledge base query parameters rather than full LLM responses. Use Playwright to mock LLM endpoints with fixed fixtures for CI stability, while running a smaller suite against live models nightly. Parameterize knowledge base tests with versioned datasets and snapshot expected retrieval results per version."
+    },
+    {
+     "id": "q10",
+     "category": "troubleshooting",
+     "difficulty": "intermediate",
+     "question": "During a production deployment of an AI agent workflow on the AAVA platform, the smoke test suite passes in Jenkins but the first real user request fails because an agent retrieves stale data from the knowledge base. Walk me through how you would debug this discrepancy between the smoke test environment and production.",
+     "basis": "Agentic AI Automation Engineer — Ascendion",
+     "source": "resume",
+     "follow_ups": [
+      "What specific checks would you add to the smoke test to catch knowledge base synchronization issues before they reach production?",
+      "How would you instrument the agent workflow to distinguish between a retrieval failure and a guardrail validation failure in real time?"
+     ],
+     "answer": "Compare environment configs: knowledge base index version, embedding model, and guardrail rules between smoke and prod. Verify the smoke test seeds a fresh index or mocks retrieval; if mocked, add an integration smoke test that hits the real knowledge base API. Add structured logs and metrics for each agent step (retrieve, validate, respond) with correlation IDs to trace the exact failure point."
+    }
+   ],
+   "answers": {},
+   "saved": [],
+   "status": "ready",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 4696,
+   "created_at": "2026-12-09T11:09:52.458Z",
+   "updated_at": "2026-12-09T11:09:52.458Z"
   }
  }
 }

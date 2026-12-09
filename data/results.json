@@ -1201,6 +1201,15 @@
    },
    "error": "",
    "created_at": "2026-12-09T10:35:47.704Z"
+  },
+  "95d514ae-db2f-4c7f-bd24-997d4045fc95": {
+   "id": "95d514ae-db2f-4c7f-bd24-997d4045fc95",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "kind": "ats",
+   "status": "running",
+   "result": null,
+   "error": "",
+   "created_at": "2026-12-09T10:51:32.471Z"
   }
  },
  "ai_log": [

@@ -271,6 +271,301 @@
    },
    "ai": true,
    "created_at": "2026-12-08T18:31:05.609Z"
+  },
+  "bb49afea-f198-4f18-8636-9f2fae7c9181": {
+   "id": "bb49afea-f198-4f18-8636-9f2fae7c9181",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "f46859d8-5201-4c87-9f66-521f19723fb6",
+   "mode": "basic",
+   "score": 86,
+   "report": {
+    "score": 86,
+    "mode": "general",
+    "categories": {
+     "parsing": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Readable text can be extracted",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "No garbled or unsupported characters",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Lines are a sensible length (no broken or merged text)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Resume is real text, not a scanned image",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Length is 1 to 3 pages",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "structure": {
+      "score": 14,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Has an Experience or Projects section",
+        "passed": false,
+        "points": 0,
+        "max": 6
+       },
+       {
+        "check": "Has an Education section",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Has a Skills section",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Has a Summary section",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Uses clearly labelled section headings (4 or more)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "completeness": {
+      "score": 18,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Email address present",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Phone number present",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Professional link (LinkedIn, GitHub or portfolio)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Dates are given for roles or education",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Summary is substantial (20+ words)",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Has projects, certifications or achievements",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Has extra sections that add context (languages, volunteering, publications, training)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Enough content overall (250+ words)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "clarity": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+       {
+        "check": "Uses bullet points for achievements",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Sentences are concise",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Avoids weak phrases ('responsible for', 'worked on', 'etc.')",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Avoids first-person phrasing",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "No long ALL-CAPS passages",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Concise: under about 1,100 words",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "keywords": {
+      "score": 19,
+      "max": 25,
+      "checks": [
+       {
+        "check": "Bullets start with strong action verbs",
+        "passed": false,
+        "points": 5.5,
+        "max": 8
+       },
+       {
+        "check": "Some achievements are quantified with real numbers",
+        "passed": false,
+        "points": 4.4,
+        "max": 8
+       },
+       {
+        "check": "Skills section lists 8+ distinct skills",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Enough achievement bullets (8+)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       }
+      ],
+      "label": "Content strength (general, not job-specific)"
+     }
+    },
+    "missing_sections": [
+     "experience",
+     "projects",
+     "certifications"
+    ],
+    "formatting_issues": [],
+    "keyword_detail": {},
+    "disclaimer": "This is an estimated compatibility score from ResumeNova AI's own rubric. It is not an official score from Naukri, Workday, Greenhouse or any other ATS vendor, and real systems may parse your resume differently.",
+    "rubric_version": "1.0"
+   },
+   "advice": {
+    "strengths": [
+     "Clear contact information including email, phone, and LinkedIn",
+     "Summary outlines transition from manual testing to automation engineering",
+     "Experience section lists roles at Ascendion and Fabzen Technologies",
+     "Skills section includes Playwright, Python, JIRA, Postman, and Jenkins",
+     "Education section lists Bachelor of Technology and institution",
+     "Achievements & Certificates section lists training from Besant Technologies and Grotech"
+    ],
+    "issues": [
+     "Experience bullets do not consistently start with strong action verbs",
+     "No quantified achievements with real numbers or metrics in experience bullets",
+     "Certifications lack issuing dates or credential details",
+     "Projects section is missing",
+     "Personal details such as home address are included"
+    ],
+    "keyword_suggestions": [
+     "Playwright",
+     "Python",
+     "JIRA",
+     "Postman",
+     "Jenkins",
+     "Agile",
+     "SDLC",
+     "STLC",
+     "API testing",
+     "TestRail",
+     "LLM",
+     "Guardrails",
+     "Knowledge Base",
+     "multi-agent workflows",
+     "functional testing",
+     "regression testing",
+     "game testing",
+     "automation framework",
+     "CI/CD"
+    ],
+    "recommendations": [
+     {
+      "area": "Experience",
+      "severity": "high",
+      "issue": "Experience bullets begin with phrases like \"Working on\" and \"Working with\" instead of strong action verbs",
+      "why": "Action verbs make contributions clearer and stronger to recruiters and ATS systems",
+      "how": "Rewrite each bullet to start with a verb such as Built, Designed, Automated, Validated, or Collaborated",
+      "suggested_wording": "[Built/Designed/Automated] [specific task or feature] using [tool/language] to [outcome]"
+     },
+     {
+      "area": "Experience",
+      "severity": "high",
+      "issue": "No achievements are quantified with real numbers, percentages, or metrics",
+      "why": "Quantified results demonstrate impact and help resumes stand out",
+      "how": "Add metrics such as number of test cases automated, bug reduction percentage, time saved, or platforms tested",
+      "suggested_wording": "Automated [number] manual test cases using Playwright and Python, reducing manual effort by [percentage]"
+     },
+     {
+      "area": "Certifications",
+      "severity": "medium",
+      "issue": "Certifications listed without dates, credential IDs, or issuing organizations beyond training center names",
+      "why": "Recruiters need verifiable credential details to assess relevance and recency",
+      "how": "Add completion dates and full certification names; use templates where details are missing",
+      "suggested_wording": "[Certification Name] – [Issuing Organization], [Month Year]"
+     },
+     {
+      "area": "Projects",
+      "severity": "medium",
+      "issue": "No Projects section is present to showcase hands-on automation or AI agent work",
+      "why": "Projects provide evidence of practical skills beyond job duties",
+      "how": "Add a Projects section with project title, tools used, and a short description of what was built or tested",
+      "suggested_wording": "[Project Name] – [Tools]: [Brief description of what was built, tested, or automated]"
+     }
+    ]
+   },
+   "ai": true,
+   "created_at": "2026-12-09T10:28:22.015Z"
   }
  },
  "matches": {},
@@ -754,8 +1049,12 @@
    "id": "18811336-f35c-4461-bd19-5655d19d3e42",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "ats",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "analysis_id": "bb49afea-f198-4f18-8636-9f2fae7c9181",
+    "score": 86,
+    "ai": true
+   },
    "error": "",
    "created_at": "2026-12-09T10:28:07.505Z"
   }

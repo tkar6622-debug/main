@@ -2509,6 +2509,20 @@
    "operation": "interview",
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "tokens": 2745
+  },
+  {
+   "at": "2026-12-09T11:09:51.301Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 1804
+  },
+  {
+   "at": "2026-12-09T11:09:51.301Z",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "operation": "interview",
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tokens": 2892
   }
  ]
 }

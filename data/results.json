@@ -566,6 +566,386 @@
    },
    "ai": true,
    "created_at": "2026-12-09T10:28:22.015Z"
+  },
+  "57039538-287b-4759-b5ad-2d7011158640": {
+   "id": "57039538-287b-4759-b5ad-2d7011158640",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "resume_id": "f46859d8-5201-4c87-9f66-521f19723fb6",
+   "mode": "detailed",
+   "score": 77,
+   "report": {
+    "score": 77,
+    "mode": "job_specific",
+    "categories": {
+     "parsing": {
+      "score": 20,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Readable text can be extracted",
+        "passed": true,
+        "points": 6,
+        "max": 6
+       },
+       {
+        "check": "No garbled or unsupported characters",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Lines are a sensible length (no broken or merged text)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Resume is real text, not a scanned image",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Length is 1 to 3 pages",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "structure": {
+      "score": 14,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Has an Experience or Projects section",
+        "passed": false,
+        "points": 0,
+        "max": 6
+       },
+       {
+        "check": "Has an Education section",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Has a Skills section",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Has a Summary section",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Uses clearly labelled section headings (4 or more)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "completeness": {
+      "score": 18,
+      "max": 20,
+      "checks": [
+       {
+        "check": "Email address present",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Phone number present",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Professional link (LinkedIn, GitHub or portfolio)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Dates are given for roles or education",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Summary is substantial (20+ words)",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Has projects, certifications or achievements",
+        "passed": false,
+        "points": 0,
+        "max": 2
+       },
+       {
+        "check": "Has extra sections that add context (languages, volunteering, publications, training)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Enough content overall (250+ words)",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       }
+      ]
+     },
+     "clarity": {
+      "score": 15,
+      "max": 15,
+      "checks": [
+       {
+        "check": "Uses bullet points for achievements",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Sentences are concise",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       },
+       {
+        "check": "Avoids weak phrases ('responsible for', 'worked on', 'etc.')",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       },
+       {
+        "check": "Avoids first-person phrasing",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "No long ALL-CAPS passages",
+        "passed": true,
+        "points": 2,
+        "max": 2
+       },
+       {
+        "check": "Concise: under about 1,100 words",
+        "passed": true,
+        "points": 3,
+        "max": 3
+       }
+      ]
+     },
+     "keywords": {
+      "score": 10,
+      "max": 25,
+      "checks": [
+       {
+        "check": "Required skills found: 0/8",
+        "passed": false,
+        "points": 0,
+        "max": 25
+       },
+       {
+        "check": "Bullets start with strong action verbs",
+        "passed": false,
+        "points": 5.5,
+        "max": 8
+       },
+       {
+        "check": "Some achievements are quantified with real numbers",
+        "passed": false,
+        "points": 4.4,
+        "max": 8
+       },
+       {
+        "check": "Skills section lists 8+ distinct skills",
+        "passed": true,
+        "points": 5,
+        "max": 5
+       },
+       {
+        "check": "Enough achievement bullets (8+)",
+        "passed": true,
+        "points": 4,
+        "max": 4
+       }
+      ],
+      "label": "Keywords & content (job-specific)",
+      "job_keyword_score": 0
+     }
+    },
+    "missing_sections": [
+     "experience",
+     "projects",
+     "certifications"
+    ],
+    "formatting_issues": [],
+    "keyword_detail": {
+     "matching": [],
+     "missing_required": [
+      "Banking Operations",
+      "Team Leadership",
+      "Customer Service",
+      "Risk Management",
+      "Regulatory Compliance",
+      "Financial Analysis",
+      "Budgeting",
+      "Sales Management"
+     ],
+     "missing_preferred": [
+      "Loan Underwriting",
+      "CRM Software",
+      "Microsoft Excel",
+      "Project Management",
+      "Conflict Resolution",
+      "Strategic Planning",
+      "Microsoft Excel",
+      "CRM Software",
+      "Core Banking Systems"
+     ],
+     "required_coverage": 0,
+     "weighted_total": 33,
+     "weighted_got": 0
+    },
+    "disclaimer": "This is an estimated compatibility score from ResumeNova AI's own rubric. It is not an official score from Naukri, Workday, Greenhouse or any other ATS vendor, and real systems may parse your resume differently.",
+    "rubric_version": "1.0",
+    "general_score": 86,
+    "job_title": "bank manager",
+    "requirements": {
+     "title": "Bank Manager",
+     "required_skills": [
+      "Banking Operations",
+      "Team Leadership",
+      "Customer Service",
+      "Risk Management",
+      "Regulatory Compliance",
+      "Financial Analysis",
+      "Budgeting",
+      "Sales Management"
+     ],
+     "preferred_skills": [
+      "Loan Underwriting",
+      "CRM Software",
+      "Microsoft Excel",
+      "Project Management",
+      "Conflict Resolution",
+      "Strategic Planning"
+     ],
+     "tools": [
+      "Microsoft Excel",
+      "CRM Software",
+      "Core Banking Systems"
+     ],
+     "domain": [],
+     "responsibilities": [],
+     "education": [],
+     "min_experience_years": null
+    },
+    "job_description": ""
+   },
+   "advice": {
+    "strengths": [
+     "Clear contact information including email, phone, LinkedIn, and address",
+     "Relevant work experience at Ascendion and Fabzen Technologies",
+     "Skills section lists automation tools and testing methodologies",
+     "Education details including degree, institution, and dates"
+    ],
+    "issues": [
+     "No quantified achievements with real numbers in experience bullets",
+     "Bullets do not consistently start with strong action verbs",
+     "Missing dedicated Projects section",
+     "Missing dedicated Certifications section",
+     "Required skills found: 0/8 based on the scoring engine",
+     "Experience section contains duplicate header entries for the current role"
+    ],
+    "keyword_suggestions": [
+     "Playwright",
+     "Python",
+     "Jenkins CI/CD",
+     "Postman",
+     "JIRA",
+     "TestRail",
+     "LLM",
+     "Knowledge Base",
+     "Guardrails",
+     "Multi-agent workflows",
+     "Agile testing",
+     "SDLC",
+     "STLC",
+     "API testing",
+     "Automation framework"
+    ],
+    "recommendations": [
+     {
+      "area": "Experience",
+      "severity": "high",
+      "issue": "Bullets do not start with strong action verbs and lack quantified achievements",
+      "why": "Action verbs and metrics make contributions clearer and demonstrate impact to hiring managers",
+      "how": "Rewrite each bullet to begin with a strong action verb such as Built, Automated, Reduced, or Collaborated. Add real numbers where available, such as percentage of test cases automated, number of bugs found, or time saved. If no numbers are available, use templates with [brackets] for the user to fill",
+      "suggested_wording": "Automated end-to-end test scenarios using Playwright and Python, converting [number] manual test cases into scalable automation test suites. Collaborated with QA, developers, and product teams to ensure the quality, accuracy, and efficiency of AI-powered automation solutions."
+     },
+     {
+      "area": "Projects",
+      "severity": "high",
+      "issue": "Missing Projects section",
+      "why": "Projects demonstrate practical application of skills, especially when transitioning into automation engineering",
+      "how": "Add a Projects section with 2-3 relevant projects. Include project name, tools used, your role, and outcomes. Use templates with [brackets] for missing facts",
+      "suggested_wording": "[Project Name] | [Tools] | [Role] • Built automation framework using Playwright and Python to test [application type]. • Integrated [number] test cases into CI/CD pipeline using Jenkins."
+     },
+     {
+      "area": "Certifications",
+      "severity": "high",
+      "issue": "Missing dedicated Certifications section",
+      "why": "Certifications validate skills and are explicitly checked by the scoring engine",
+      "how": "Create a standalone Certifications section listing each certification, issuer, and date if available. Use templates with [brackets] for missing dates",
+      "suggested_wording": "Manual Testing and SQL – Besant Technologies | Automation Testing – Grotech"
+     },
+     {
+      "area": "Skills",
+      "severity": "medium",
+      "issue": "Required skills found: 0/8 based on the scoring engine",
+      "why": "The resume may not match the specific keywords required for target automation engineering roles",
+      "how": "Review the job description for required skills and add any missing relevant skills you possess to the Skills section. Do not invent skills you do not have",
+      "suggested_wording": "Add missing required skills from the job description to the Skills & Tools section, such as [specific tool], [programming language], or [framework]."
+     },
+     {
+      "area": "Formatting",
+      "severity": "medium",
+      "issue": "Duplicate Experience header for the current role at Ascendion",
+      "why": "Duplicate section headers create confusion and reduce resume professionalism",
+      "how": "Remove the duplicate 'Experience November 2025 – Present Agentic AI Automation Engineer – Ascendion' line so each role appears only once under a single Experience section",
+      "suggested_wording": "Experience\nAgentic AI Automation Engineer – Ascendion | November 2025 – Present\nManual Tester – Fabzen Technologies | March 2023 – November 2025"
+     },
+     {
+      "area": "Achievements",
+      "severity": "medium",
+      "issue": "No achievements are quantified with real numbers",
+      "why": "Quantified results provide concrete evidence of impact and help pass ATS and human review",
+      "how": "Add metrics such as percentage of test coverage, number of bugs reported, time saved through automation, or number of test cases executed. Use [brackets] templates if exact numbers are not available",
+      "suggested_wording": "Increased test coverage by [X]% through automation. Reduced manual testing effort by [X] hours per sprint. Logged and tracked [X] bugs using JIRA."
+     },
+     {
+      "area": "Summary",
+      "severity": "low",
+      "issue": "Summary mentions transitioning into automation engineering but current role is already Automation Engineer",
+      "why": "The summary should reflect current role and target position clearly",
+      "how": "Update the summary to reflect current Automation Engineer role and highlight automation experience, tools, and years of experience",
+      "suggested_wording": "Automation Engineer with 3+ years of experience in functional and automation testing. Proficient in Playwright, Python, Jenkins CI/CD, and API testing using Postman. Experienced in building AI-powered automation solutions and multi-agent workflows using LLMs and Knowledge Bases."
+     }
+    ]
+   },
+   "ai": true,
+   "created_at": "2026-12-09T10:51:51.079Z"
   }
  },
  "matches": {},
@@ -1206,8 +1586,12 @@
    "id": "95d514ae-db2f-4c7f-bd24-997d4045fc95",
    "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
    "kind": "ats",
-   "status": "running",
-   "result": null,
+   "status": "done",
+   "result": {
+    "analysis_id": "57039538-287b-4759-b5ad-2d7011158640",
+    "score": 77,
+    "ai": true
+   },
    "error": "",
    "created_at": "2026-12-09T10:51:32.471Z"
   }

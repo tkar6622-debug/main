@@ -530,6 +530,15 @@
    "ref": "a5cc48bc-1d8e-4086-9ae2-d8e528c88506",
    "balance_after": 51,
    "at": "2026-12-09T11:00:02.278Z"
+  },
+  {
+   "id": "3fffa98e-2e7b-4c9a-a798-f3b36897de23",
+   "user_id": "e3cb471d-0ab5-47db-b347-0fa977ecb5b3",
+   "type": "download",
+   "change": 0,
+   "ref": "naukri-profile.txt",
+   "balance_after": 51,
+   "at": "2026-12-09T11:01:11.453Z"
   }
  ],
  "audit": [

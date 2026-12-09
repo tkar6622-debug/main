@@ -1468,13 +1468,35 @@
      ]
     }
    ],
-   "answers": {},
+   "answers": {
+    "q1": {
+     "text": "i have worked some other domain",
+     "feedback": {
+      "score": 0,
+      "verdict": "The answer does not address the question and provides no relevant content about the candidate's transition, gap, or goals.",
+      "strengths": [],
+      "improvements": [
+       "Explain the specific workflow gap at Fabzen Technologies that motivated the shift to AI agent development at Ascendion.",
+       "Describe a concrete 12-month outcome tied to automation efficiency or defect reduction.",
+       "Identify skill gaps and outline a learning plan to address them."
+      ],
+      "missing_points": [
+       "Clear articulation of the pain point that motivated the transition",
+       "Concrete 12-month goal tied to automation efficiency or defect reduction",
+       "Self-awareness about skill gaps and learning plan"
+      ],
+      "better_answer": "I have worked in some other domain.",
+      "follow_up": "Can you describe a specific manual testing bottleneck you encountered at Fabzen Technologies that led you to pursue AI agent development?",
+      "at": "2026-12-09T11:21:40.609Z"
+     }
+    }
+   },
    "saved": [],
-   "status": "ready",
+   "status": "in_progress",
    "model": "nvidia/nemotron-3-ultra-550b-a55b",
    "tokens": 2989,
    "created_at": "2026-12-09T11:20:39.230Z",
-   "updated_at": "2026-12-09T11:20:39.230Z"
+   "updated_at": "2026-12-09T11:21:40.842Z"
   }
  }
 }

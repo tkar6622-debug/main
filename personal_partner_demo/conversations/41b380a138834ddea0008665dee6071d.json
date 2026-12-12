@@ -4,7 +4,7 @@
       "conversation_id": "7e5cb47c4d7e4369afc0c5c94d43ec78",
       "title": "What are the three highlights of this trip?",
       "created_at": "2026-12-12T12:39:14+00:00",
-      "updated_at": "2026-12-12T12:40:09+00:00",
+      "updated_at": "2026-12-12T12:40:13+00:00",
       "messages": [
         {
           "message_id": "a99209a60d29405cab27093a1b8b9837",
@@ -48,6 +48,12 @@
           "role": "user",
           "content": "Good night! Talk tomorrow?",
           "created_at": "2026-12-12T12:40:09+00:00"
+        },
+        {
+          "message_id": "d226ab566742486caa72e28346e3a516",
+          "role": "assistant",
+          "content": "Good night to you too! Yep, talk tomorrow. Sweet dreams! ✨",
+          "created_at": "2026-12-12T12:40:13+00:00"
         }
       ]
     },

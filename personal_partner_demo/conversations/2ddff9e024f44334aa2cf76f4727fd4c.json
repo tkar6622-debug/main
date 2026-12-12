@@ -1,0 +1,24 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "a21c5662da8d4756ab11ceefa7d6353c",
+      "title": "Weekend hike",
+      "created_at": "2026-12-12T12:37:28+00:00",
+      "updated_at": "2026-12-12T12:37:28+00:00",
+      "messages": [
+        {
+          "message_id": "56175fb3798748599df6c42f65512c56",
+          "role": "user",
+          "content": "Suggest a short hike near the city for Saturday.",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        },
+        {
+          "message_id": "41a84904a539412ab020afe743bb9742",
+          "role": "assistant",
+          "content": "A sunrise trail with a lake view is perfect for a relaxed Saturday morning.",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}

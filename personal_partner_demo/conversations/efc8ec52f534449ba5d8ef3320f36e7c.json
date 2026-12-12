@@ -4,7 +4,7 @@
       "conversation_id": "e5139e93462f43fcacb2df41951f5b77",
       "title": "New conversation",
       "created_at": "2026-12-12T12:27:13+00:00",
-      "updated_at": "2026-12-12T12:30:02+00:00",
+      "updated_at": "2026-12-12T12:30:12+00:00",
       "messages": [
         {
           "message_id": "1ff0430b21fb425894bd5e7e60493ce4",
@@ -59,6 +59,13 @@
           "content": "**Correction:** Yesterday I went to the market and bought three apples.\n*What changed:* \"go\" -> \"went\"; \"buyed\" -> \"bought\"; added \"the\"\n---\nYeah, apples are super healthy, full of vitamins and fiber. What else did you grab at the market? 😊",
           "created_at": "2026-12-12T12:30:02+00:00",
           "mode": "English correction"
+        },
+        {
+          "message_id": "08a851e53e7e4cf99845cfb8007742c8",
+          "role": "user",
+          "content": "Say something sweet to cheer me up, in two short sentences.",
+          "created_at": "2026-12-12T12:30:12+00:00",
+          "mode": "Friend"
         }
       ]
     }

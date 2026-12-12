@@ -4,13 +4,26 @@
       "conversation_id": "3836b83af5674b788b4de6b0898a65e1",
       "title": "New conversation",
       "created_at": "2026-12-12T12:30:29+00:00",
-      "updated_at": "2026-12-12T12:30:29+00:00",
+      "updated_at": "2026-12-12T12:30:37+00:00",
       "messages": [
         {
           "message_id": "5ced211322cc4bec8b986272d67dbe07",
           "role": "assistant",
           "content": "Hey Priya Sharma! What’s on your mind today?",
           "created_at": "2026-12-12T12:30:29+00:00"
+        },
+        {
+          "message_id": "3f675a35620e43b9b457580d5d14014e",
+          "role": "user",
+          "content": "Summarise this trip plan in three short bullet points.",
+          "created_at": "2026-12-12T12:30:37+00:00",
+          "attachments": [
+            {
+              "name": "Goa_trip_plan.docx",
+              "kind": "document",
+              "text": "Goa trip plan (3 days)\nDay 1: Arrive, check in near Baga beach, sunset at Fort Aguada.\nDay 2: Old Goa churches in the morning, spice farm lunch, evening river cruise.\nDay 3: Breakfast in Fontainhas, Palolem beach, fly back at 8 pm.\nBudget: about 18,000 rupees per person including stay and food."
+            }
+          ]
         }
       ]
     },

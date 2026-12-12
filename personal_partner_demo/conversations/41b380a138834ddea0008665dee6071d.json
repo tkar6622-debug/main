@@ -1,6 +1,20 @@
 {
   "conversations": [
     {
+      "conversation_id": "7e5cb47c4d7e4369afc0c5c94d43ec78",
+      "title": "New conversation",
+      "created_at": "2026-12-12T12:39:14+00:00",
+      "updated_at": "2026-12-12T12:39:14+00:00",
+      "messages": [
+        {
+          "message_id": "a99209a60d29405cab27093a1b8b9837",
+          "role": "assistant",
+          "content": "Hey Priya Sharma! What’s on your mind today?",
+          "created_at": "2026-12-12T12:39:14+00:00"
+        }
+      ]
+    },
+    {
       "conversation_id": "265f61deb0b2477d834ef864d7a22109",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:37:51+00:00",

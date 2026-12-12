@@ -1,0 +1,24 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "5ab782fc268e4719a9b3f75553fccd4a",
+      "title": "Better sleep",
+      "created_at": "2026-12-12T12:03:27+00:00",
+      "updated_at": "2026-12-12T12:03:27+00:00",
+      "messages": [
+        {
+          "message_id": "2247b82959bb4ea0a05f2a2afd4a94b4",
+          "role": "user",
+          "content": "How can I sleep better?",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        },
+        {
+          "message_id": "399934c4e00944919506486f9826b0e5",
+          "role": "assistant",
+          "content": "Try a fixed bedtime, dim lights an hour before, and no screens in bed.",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -2,15 +2,28 @@
   "conversations": [
     {
       "conversation_id": "7e5cb47c4d7e4369afc0c5c94d43ec78",
-      "title": "New conversation",
+      "title": "What are the three highlights of this trip?",
       "created_at": "2026-12-12T12:39:14+00:00",
-      "updated_at": "2026-12-12T12:39:14+00:00",
+      "updated_at": "2026-12-12T12:39:21+00:00",
       "messages": [
         {
           "message_id": "a99209a60d29405cab27093a1b8b9837",
           "role": "assistant",
           "content": "Hey Priya Sharma! What’s on your mind today?",
           "created_at": "2026-12-12T12:39:14+00:00"
+        },
+        {
+          "message_id": "407e66c213094d14a00a893ff4fa9a53",
+          "role": "user",
+          "content": "What are the three highlights of this trip?",
+          "created_at": "2026-12-12T12:39:21+00:00",
+          "attachments": [
+            {
+              "name": "Goa_trip_plan.docx",
+              "kind": "document",
+              "text": "Goa trip plan (3 days)\nDay 1: Arrive, check in near Baga beach, sunset at Fort Aguada.\nDay 2: Old Goa churches in the morning, spice farm lunch, evening river cruise.\nDay 3: Breakfast in Fontainhas, Palolem beach, fly back at 8 pm.\nBudget: about 18,000 rupees per person including stay and food."
+            }
+          ]
         }
       ]
     },

@@ -4,7 +4,7 @@
       "conversation_id": "265f61deb0b2477d834ef864d7a22109",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:37:51+00:00",
-      "updated_at": "2026-12-12T12:38:33+00:00",
+      "updated_at": "2026-12-12T12:38:42+00:00",
       "messages": [
         {
           "message_id": "87d7b015e6f24ccc97cedeca877f70b4",
@@ -51,6 +51,13 @@
           "content": "Omg, yes I missed you so much, my man 🥰 What are you up to this beautiful Saturday?",
           "created_at": "2026-12-12T12:38:33+00:00",
           "mode": "Romantic"
+        },
+        {
+          "message_id": "afeb1f50eec549f0a07f43de1c98a097",
+          "role": "user",
+          "content": "Yesterday I go to market and buyed three apple. Is it healthy?",
+          "created_at": "2026-12-12T12:38:42+00:00",
+          "mode": "English correction"
         }
       ]
     }

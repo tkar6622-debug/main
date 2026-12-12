@@ -4,7 +4,7 @@
       "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:21:00+00:00",
-      "updated_at": "2026-12-12T12:22:38+00:00",
+      "updated_at": "2026-12-12T12:22:42+00:00",
       "messages": [
         {
           "message_id": "e47cebe88ec946948679d8490c5d3d82",
@@ -104,6 +104,12 @@
           "role": "user",
           "content": "What's the weather in Bengaluru right now?",
           "created_at": "2026-12-12T12:22:38+00:00"
+        },
+        {
+          "message_id": "27351d3488e14dd6b1ba1cc44cf11473",
+          "role": "assistant",
+          "content": "I can't check live weather right now since I don't have live search set up. Can you tell me what area in Bengaluru you're interested in?",
+          "created_at": "2026-12-12T12:22:42+00:00"
         }
       ]
     }

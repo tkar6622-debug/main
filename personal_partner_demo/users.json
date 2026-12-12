@@ -50,7 +50,8 @@
       "preferences": {
         "tone": "Warm",
         "response_length": "Brief",
-        "topics": []
+        "topics": [],
+        "mode": "Friend"
       },
       "active": true
     }

@@ -4,7 +4,7 @@
       "conversation_id": "fecb23fc396542b6a671cc43058c5024",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:03:53+00:00",
-      "updated_at": "2026-12-12T12:05:04+00:00",
+      "updated_at": "2026-12-12T12:05:22+00:00",
       "messages": [
         {
           "message_id": "260cfd1f88fc48b495265f43421a5efb",
@@ -79,6 +79,19 @@
           "content": "You're way more capable than one grumpy manager can see. Seriously, you've got this, and I'm here for you.",
           "created_at": "2026-12-12T12:05:04+00:00",
           "mode": "Friend"
+        },
+        {
+          "message_id": "376b51d4de2c42ffa80e6f5b0edb0d6f",
+          "role": "user",
+          "content": "Summarise this trip plan in three short bullet points.",
+          "created_at": "2026-12-12T12:05:22+00:00",
+          "attachments": [
+            {
+              "name": "Goa_trip_plan.docx",
+              "kind": "document",
+              "text": "Goa trip plan (3 days)\nDay 1: Arrive, check in near Baga beach, sunset at Fort Aguada.\nDay 2: Old Goa churches in the morning, spice farm lunch, evening river cruise.\nDay 3: Breakfast in Fontainhas, Palolem beach, fly back at 8 pm.\nBudget: about 18,000 rupees per person including stay and food."
+            }
+          ]
         }
       ]
     }

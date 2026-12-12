@@ -4,7 +4,7 @@
       "conversation_id": "7e5cb47c4d7e4369afc0c5c94d43ec78",
       "title": "What are the three highlights of this trip?",
       "created_at": "2026-12-12T12:39:14+00:00",
-      "updated_at": "2026-12-12T12:39:36+00:00",
+      "updated_at": "2026-12-12T12:40:09+00:00",
       "messages": [
         {
           "message_id": "a99209a60d29405cab27093a1b8b9837",
@@ -42,6 +42,12 @@
           "role": "assistant",
           "content": "It's Saturday, December 12, 2026, and the time is 6:09 PM in the Asia/Calcutta time zone. Hope your evening is going well!",
           "created_at": "2026-12-12T12:39:36+00:00"
+        },
+        {
+          "message_id": "4d2f01889baf49cfa93643aa77b65982",
+          "role": "user",
+          "content": "Good night! Talk tomorrow?",
+          "created_at": "2026-12-12T12:40:09+00:00"
         }
       ]
     },

@@ -12,7 +12,8 @@
         "response_length": "Brief",
         "topics": []
       },
-      "active": true
+      "active": true,
+      "failed_logins": 1
     }
   ]
 }

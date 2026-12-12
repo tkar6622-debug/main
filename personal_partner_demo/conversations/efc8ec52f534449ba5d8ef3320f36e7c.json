@@ -4,7 +4,7 @@
       "conversation_id": "3836b83af5674b788b4de6b0898a65e1",
       "title": "Summarise this trip plan in three short bullet poi",
       "created_at": "2026-12-12T12:30:29+00:00",
-      "updated_at": "2026-12-12T12:30:48+00:00",
+      "updated_at": "2026-12-12T12:30:52+00:00",
       "messages": [
         {
           "message_id": "5ced211322cc4bec8b986272d67dbe07",
@@ -36,6 +36,12 @@
           "role": "user",
           "content": "What's the weather in Bengaluru right now?",
           "created_at": "2026-12-12T12:30:48+00:00"
+        },
+        {
+          "message_id": "d146ba0e99544d11b138f1c4627b1e22",
+          "role": "assistant",
+          "content": "I'm sorry, I can't check live weather right now since I don't have live web access. Can you tell me what city you're interested in?",
+          "created_at": "2026-12-12T12:30:52+00:00"
         }
       ]
     },

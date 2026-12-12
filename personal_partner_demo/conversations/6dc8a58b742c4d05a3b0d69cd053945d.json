@@ -1,0 +1,18 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
+      "title": "New conversation",
+      "created_at": "2026-12-12T12:21:00+00:00",
+      "updated_at": "2026-12-12T12:21:00+00:00",
+      "messages": [
+        {
+          "message_id": "e47cebe88ec946948679d8490c5d3d82",
+          "role": "assistant",
+          "content": "Hey Priya Sharma! I’m WithYou, your AI companion. Ask me anything, think out loud, or just chat. What’s on your mind?",
+          "created_at": "2026-12-12T12:21:00+00:00"
+        }
+      ]
+    }
+  ]
+}

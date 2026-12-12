@@ -4,7 +4,7 @@
       "conversation_id": "7e5cb47c4d7e4369afc0c5c94d43ec78",
       "title": "What are the three highlights of this trip?",
       "created_at": "2026-12-12T12:39:14+00:00",
-      "updated_at": "2026-12-12T12:39:21+00:00",
+      "updated_at": "2026-12-12T12:39:26+00:00",
       "messages": [
         {
           "message_id": "a99209a60d29405cab27093a1b8b9837",
@@ -24,6 +24,12 @@
               "text": "Goa trip plan (3 days)\nDay 1: Arrive, check in near Baga beach, sunset at Fort Aguada.\nDay 2: Old Goa churches in the morning, spice farm lunch, evening river cruise.\nDay 3: Breakfast in Fontainhas, Palolem beach, fly back at 8 pm.\nBudget: about 18,000 rupees per person including stay and food."
             }
           ]
+        },
+        {
+          "message_id": "77514d044b4942bc8c934c7301d1b2d9",
+          "role": "assistant",
+          "content": "Sounds like a fun trip! The highlights are the sunset at Fort Aguada, exploring Old Goa and the spice farm, and chilling at Palolem beach. Hope you had a great time! 😊",
+          "created_at": "2026-12-12T12:39:26+00:00"
         }
       ]
     },

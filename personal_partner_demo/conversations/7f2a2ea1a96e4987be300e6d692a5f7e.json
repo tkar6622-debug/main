@@ -2,15 +2,21 @@
   "conversations": [
     {
       "conversation_id": "826b71bf78f64e3abf3de747f4baf808",
-      "title": "New conversation",
+      "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:10:35+00:00",
-      "updated_at": "2026-12-12T12:10:35+00:00",
+      "updated_at": "2026-12-12T12:10:40+00:00",
       "messages": [
         {
           "message_id": "3680870c67914a6080c6a62e7e651355",
           "role": "assistant",
           "content": "Hey Priya Sharma! I’m WithYou, your AI companion. Ask me anything, think out loud, or just chat. What’s on your mind?",
           "created_at": "2026-12-12T12:10:35+00:00"
+        },
+        {
+          "message_id": "7b4cd28cdb8a4887b6e984ea97dc9943",
+          "role": "user",
+          "content": "Hi! Plan a relaxing Sunday for me in Bengaluru on a small budget.",
+          "created_at": "2026-12-12T12:10:40+00:00"
         }
       ]
     }

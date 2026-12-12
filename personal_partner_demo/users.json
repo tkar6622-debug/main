@@ -1,58 +1,43 @@
 {
   "users": [
     {
-      "user_id": "def6f6dc662c45c58df05170b27e6a96",
+      "user_id": "0c1cfc281bff48088795c44941010c4b",
       "username": "arjun",
       "display_name": "Arjun Mehta",
       "email": "arjun@example.com",
-      "password_hash": "$2b$04$OgMUV3KX5JIz8.uXTSqxzOMe04lnqbLk4YQmfNWinF6heXF9cUfO2",
-      "created_at": "2026-12-12T12:03:27+00:00",
+      "password_hash": "$2b$04$xN7Z.yChSp8VopYQoMEX9OY5X9tKuIDsQLtZUniyF3ZUYE/7n2gL2",
+      "created_at": "2026-12-12T12:06:26+00:00",
       "preferences": {},
       "active": true
     },
     {
-      "user_id": "0b89701dd2cf403eb9900d57e4e69ec4",
+      "user_id": "249f541ab57348bda74b0a19aa05ea46",
       "username": "sara",
       "display_name": "Sara Lee",
       "email": "sara@example.com",
-      "password_hash": "$2b$04$zwrECsEm5du502zIj.H.q.eeakOCNE35yIDUKG08YOkjEQRzQLj7m",
-      "created_at": "2026-12-12T12:03:27+00:00",
+      "password_hash": "$2b$04$3drHfhwN35AjumcvDpv4ReubiNswro9xKRByHEpc.OQjAceSS5lta",
+      "created_at": "2026-12-12T12:06:26+00:00",
       "preferences": {},
       "active": true
     },
     {
-      "user_id": "610edad2b93248e49c276ed26738c58d",
+      "user_id": "8761aa8431534f2d85890ebcce9b925f",
       "username": "daniel",
       "display_name": "Daniel Kim",
       "email": "daniel@example.com",
-      "password_hash": "$2b$04$O2b80BHJIWcFsveHHSg6LuvcoZBxP.j1BffIvE65bl.DUd9kZ72yu",
-      "created_at": "2026-12-12T12:03:27+00:00",
+      "password_hash": "$2b$04$4erriTt2tWYPNRg9zhUSbeHkqnp4YiTBAl46MXg6vmtT4E5L/jh2S",
+      "created_at": "2026-12-12T12:06:26+00:00",
       "preferences": {},
       "active": true
     },
     {
-      "user_id": "1e5084fb9d5942eeb74857bb6b44d030",
+      "user_id": "48a4850bc2754a0b92514f6b446f2ccf",
       "username": "ananya",
       "display_name": "Ananya Iyer",
       "email": "ananya@example.com",
-      "password_hash": "$2b$04$INurdj3eBJmqPiD.bIt5fuVwxpiF1qpTQCcGfFSBWn7eoehKA4mXm",
-      "created_at": "2026-12-12T12:03:27+00:00",
+      "password_hash": "$2b$04$0RI36Tc0.J8zwsa/vwhznOkxOKflHiqQfKtQJZaqX2ItuVY3DiBdS",
+      "created_at": "2026-12-12T12:06:26+00:00",
       "preferences": {},
-      "active": true
-    },
-    {
-      "user_id": "e45dee145de64853a6fd53edc221f73f",
-      "username": "priya.sharma_81ef0b",
-      "display_name": "Priya Sharma",
-      "email": "priya.sharma@example.com",
-      "password_hash": "$2b$12$aeiSPbY0wIvduagpgu11oO4C9BrknjClMMpXff485WJsV5JVLAJmC",
-      "created_at": "2026-12-12T12:03:53+00:00",
-      "preferences": {
-        "tone": "Warm",
-        "response_length": "Brief",
-        "topics": [],
-        "mode": "Normal"
-      },
       "active": true
     }
   ]

@@ -4,7 +4,7 @@
       "conversation_id": "fecb23fc396542b6a671cc43058c5024",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:03:53+00:00",
-      "updated_at": "2026-12-12T12:05:00+00:00",
+      "updated_at": "2026-12-12T12:05:04+00:00",
       "messages": [
         {
           "message_id": "260cfd1f88fc48b495265f43421a5efb",
@@ -71,6 +71,13 @@
           "role": "user",
           "content": "Say something sweet to cheer me up, in two short sentences.",
           "created_at": "2026-12-12T12:05:00+00:00",
+          "mode": "Friend"
+        },
+        {
+          "message_id": "a873106e458f4e57a92ed4d38c43c194",
+          "role": "assistant",
+          "content": "You're way more capable than one grumpy manager can see. Seriously, you've got this, and I'm here for you.",
+          "created_at": "2026-12-12T12:05:04+00:00",
           "mode": "Friend"
         }
       ]

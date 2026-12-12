@@ -4,7 +4,7 @@
       "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:21:00+00:00",
-      "updated_at": "2026-12-12T12:23:17+00:00",
+      "updated_at": "2026-12-12T12:23:21+00:00",
       "messages": [
         {
           "message_id": "e47cebe88ec946948679d8490c5d3d82",
@@ -116,6 +116,12 @@
           "role": "user",
           "content": "Good night! Talk tomorrow?",
           "created_at": "2026-12-12T12:23:17+00:00"
+        },
+        {
+          "message_id": "a485eb6dd2bd49339522a868f891144d",
+          "role": "assistant",
+          "content": "Good night to you too! Rest up and we can totally chat tomorrow. Sweet dreams! ✨",
+          "created_at": "2026-12-12T12:23:21+00:00"
         }
       ]
     }

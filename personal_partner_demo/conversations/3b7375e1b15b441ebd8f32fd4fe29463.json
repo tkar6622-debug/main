@@ -1,0 +1,24 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "59ee59c29f394c33842a49344fc0bbda",
+      "title": "Interview tomorrow",
+      "created_at": "2026-12-12T11:59:33+00:00",
+      "updated_at": "2026-12-12T11:59:33+00:00",
+      "messages": [
+        {
+          "message_id": "308240cf65a44e92a0fb2f7b0a4d3ebb",
+          "role": "user",
+          "content": "I have a job interview tomorrow and I'm nervous.",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        },
+        {
+          "message_id": "7aa5141ec4184af880afdc15b7d65baf",
+          "role": "assistant",
+          "content": "That's completely normal. Let's practise a few answers together so you walk in feeling ready.",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}

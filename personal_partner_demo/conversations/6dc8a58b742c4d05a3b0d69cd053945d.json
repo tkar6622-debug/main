@@ -4,7 +4,7 @@
       "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:21:00+00:00",
-      "updated_at": "2026-12-12T12:21:55+00:00",
+      "updated_at": "2026-12-12T12:22:04+00:00",
       "messages": [
         {
           "message_id": "e47cebe88ec946948679d8490c5d3d82",
@@ -65,6 +65,13 @@
           "content": "**Correction:** Yesterday I went to the market and bought three apples.\n*What changed:* \"go\" -> \"went\"; \"buyed\" -> \"bought\"; added \"the\"\n---\nYeah, apples are super healthy, full of vitamins and fiber. What else did you get at the market?",
           "created_at": "2026-12-12T12:21:55+00:00",
           "mode": "English correction"
+        },
+        {
+          "message_id": "ca287acfc7eb4ad18ab0a221d6fe39b1",
+          "role": "user",
+          "content": "Say something sweet to cheer me up, in two short sentences.",
+          "created_at": "2026-12-12T12:22:04+00:00",
+          "mode": "Friend"
         }
       ]
     }

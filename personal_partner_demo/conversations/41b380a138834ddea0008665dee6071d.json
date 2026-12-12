@@ -4,7 +4,7 @@
       "conversation_id": "265f61deb0b2477d834ef864d7a22109",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:37:51+00:00",
-      "updated_at": "2026-12-12T12:37:56+00:00",
+      "updated_at": "2026-12-12T12:38:04+00:00",
       "messages": [
         {
           "message_id": "87d7b015e6f24ccc97cedeca877f70b4",
@@ -17,6 +17,12 @@
           "role": "user",
           "content": "Hi! Plan a relaxing Sunday for me in Bengaluru on a small budget.",
           "created_at": "2026-12-12T12:37:56+00:00"
+        },
+        {
+          "message_id": "79fe011bbe944c559567901f977064c2",
+          "role": "assistant",
+          "content": "You could start with a relaxed morning at a local park like Cubbon Park, then grab some affordable street food for lunch. An evening walk around Lal Bagh would be super chill too. Sound like a good, easy Sunday? 😊",
+          "created_at": "2026-12-12T12:38:04+00:00"
         }
       ]
     }

@@ -4,7 +4,7 @@
       "conversation_id": "fecb23fc396542b6a671cc43058c5024",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:03:53+00:00",
-      "updated_at": "2026-12-12T12:04:20+00:00",
+      "updated_at": "2026-12-12T12:04:24+00:00",
       "messages": [
         {
           "message_id": "260cfd1f88fc48b495265f43421a5efb",
@@ -29,6 +29,13 @@
           "role": "user",
           "content": "I had a rough day. My manager criticised my report in front of everyone.",
           "created_at": "2026-12-12T12:04:20+00:00",
+          "mode": "Friend"
+        },
+        {
+          "message_id": "00c8af85120e4e2bb1c94487870ace50",
+          "role": "assistant",
+          "content": "Omg, that sounds awful 😔 I'm so sorry your manager did that. What was the report about, and how are you feeling right now?",
+          "created_at": "2026-12-12T12:04:24+00:00",
           "mode": "Friend"
         }
       ]

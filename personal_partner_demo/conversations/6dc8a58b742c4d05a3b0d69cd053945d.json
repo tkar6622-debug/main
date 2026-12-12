@@ -4,7 +4,7 @@
       "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:21:00+00:00",
-      "updated_at": "2026-12-12T12:21:05+00:00",
+      "updated_at": "2026-12-12T12:21:12+00:00",
       "messages": [
         {
           "message_id": "e47cebe88ec946948679d8490c5d3d82",
@@ -17,6 +17,12 @@
           "role": "user",
           "content": "Hi! Plan a relaxing Sunday for me in Bengaluru on a small budget.",
           "created_at": "2026-12-12T12:21:05+00:00"
+        },
+        {
+          "message_id": "dc72a94d2498413c89713decd690431d",
+          "role": "assistant",
+          "content": "You could check out Lalbagh Botanical Garden for a chill morning and then find a nice local café for a low-cost afternoon treat. It should be super relaxing without breaking the bank. Wanna know a good spot near the garden? 😊",
+          "created_at": "2026-12-12T12:21:12+00:00"
         }
       ]
     }

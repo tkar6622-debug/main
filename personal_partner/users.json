@@ -1,3 +1,18 @@
 {
-  "users": []
+  "users": [
+    {
+      "user_id": "f2af8b94017944c5b651f6fc4aaee7cd",
+      "username": "ada.l",
+      "display_name": "Ada Lovelace",
+      "email": "ada@example.com",
+      "password_hash": "$2b$12$Mp/Yv884VgIJswmRMVYUf.RBiW35e9pjQp2IWPt83lYkMOGaXzunK",
+      "created_at": "2026-12-12T11:32:12+00:00",
+      "preferences": {
+        "tone": "Warm",
+        "response_length": "Brief",
+        "topics": []
+      },
+      "active": true
+    }
+  ]
 }

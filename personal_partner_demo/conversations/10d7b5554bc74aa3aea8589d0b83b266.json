@@ -1,0 +1,24 @@
+{
+  "conversations": [
+    {
+      "conversation_id": "4176f90629404a2aab8c193fa64788fd",
+      "title": "Learning Spanish",
+      "created_at": "2026-12-12T12:10:04+00:00",
+      "updated_at": "2026-12-12T12:10:04+00:00",
+      "messages": [
+        {
+          "message_id": "5f877810c0ab4e4fb22a5ce51c6c79b8",
+          "role": "user",
+          "content": "Can you teach me five Spanish greetings?",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        },
+        {
+          "message_id": "0a6311b7afc340fcbcae21b979fb9d32",
+          "role": "assistant",
+          "content": "Of course! Hola, Buenos días, Buenas tardes, Buenas noches and ¿Qué tal?",
+          "created_at": "2026-12-10T09:00:00+00:00"
+        }
+      ]
+    }
+  ]
+}

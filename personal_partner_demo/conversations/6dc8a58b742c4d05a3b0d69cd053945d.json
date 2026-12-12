@@ -4,7 +4,7 @@
       "conversation_id": "f127b724cfbe4f05ab0b79f90ece3dd1",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:21:00+00:00",
-      "updated_at": "2026-12-12T12:21:12+00:00",
+      "updated_at": "2026-12-12T12:21:24+00:00",
       "messages": [
         {
           "message_id": "e47cebe88ec946948679d8490c5d3d82",
@@ -23,6 +23,13 @@
           "role": "assistant",
           "content": "You could check out Lalbagh Botanical Garden for a chill morning and then find a nice local café for a low-cost afternoon treat. It should be super relaxing without breaking the bank. Wanna know a good spot near the garden? 😊",
           "created_at": "2026-12-12T12:21:12+00:00"
+        },
+        {
+          "message_id": "ee921be6baf04ba3942f40da9285a2f5",
+          "role": "user",
+          "content": "I had a rough day. My manager criticised my report in front of everyone.",
+          "created_at": "2026-12-12T12:21:24+00:00",
+          "mode": "Friend"
         }
       ]
     }

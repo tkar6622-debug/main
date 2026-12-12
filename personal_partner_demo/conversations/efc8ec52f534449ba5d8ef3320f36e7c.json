@@ -5,7 +5,14 @@
       "title": "New conversation",
       "created_at": "2026-12-12T12:30:29+00:00",
       "updated_at": "2026-12-12T12:30:29+00:00",
-      "messages": []
+      "messages": [
+        {
+          "message_id": "5ced211322cc4bec8b986272d67dbe07",
+          "role": "assistant",
+          "content": "Hey Priya Sharma! What’s on your mind today?",
+          "created_at": "2026-12-12T12:30:29+00:00"
+        }
+      ]
     },
     {
       "conversation_id": "e5139e93462f43fcacb2df41951f5b77",

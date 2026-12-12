@@ -4,7 +4,7 @@
       "conversation_id": "826b71bf78f64e3abf3de747f4baf808",
       "title": "Hi! Plan a relaxing Sunday for me in Bengaluru on",
       "created_at": "2026-12-12T12:10:35+00:00",
-      "updated_at": "2026-12-12T12:12:17+00:00",
+      "updated_at": "2026-12-12T12:12:50+00:00",
       "messages": [
         {
           "message_id": "3680870c67914a6080c6a62e7e651355",
@@ -110,6 +110,12 @@
           "role": "assistant",
           "content": "I can't check live weather right now since I don't have live search set up. Can you tell me what area in Bengaluru you're in? 😊",
           "created_at": "2026-12-12T12:12:17+00:00"
+        },
+        {
+          "message_id": "0a6f330cabe84f82948a3e4e30a12cf6",
+          "role": "user",
+          "content": "Good night! Talk tomorrow?",
+          "created_at": "2026-12-12T12:12:50+00:00"
         }
       ]
     }

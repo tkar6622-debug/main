@@ -4,7 +4,7 @@
       "conversation_id": "e5139e93462f43fcacb2df41951f5b77",
       "title": "New conversation",
       "created_at": "2026-12-12T12:27:13+00:00",
-      "updated_at": "2026-12-12T12:29:55+00:00",
+      "updated_at": "2026-12-12T12:30:02+00:00",
       "messages": [
         {
           "message_id": "1ff0430b21fb425894bd5e7e60493ce4",
@@ -51,6 +51,13 @@
           "role": "user",
           "content": "Yesterday I go to market and buyed three apple. Is it healthy?",
           "created_at": "2026-12-12T12:29:55+00:00",
+          "mode": "English correction"
+        },
+        {
+          "message_id": "1f2966f7a2e64180ab392fe746d73acb",
+          "role": "assistant",
+          "content": "**Correction:** Yesterday I went to the market and bought three apples.\n*What changed:* \"go\" -> \"went\"; \"buyed\" -> \"bought\"; added \"the\"\n---\nYeah, apples are super healthy, full of vitamins and fiber. What else did you grab at the market? 😊",
+          "created_at": "2026-12-12T12:30:02+00:00",
           "mode": "English correction"
         }
       ]
